@@ -1,0 +1,116 @@
+{
+  "LOI-001": {
+    "nombre": "Concepto de juego",
+    "valor": "La guía describe LOI como un videojuego de realidad aumentada. La plaza es un ejemplo hipotético.",
+    "fuente": "G",
+    "version": 1,
+    "terminos": [
+      "realidad aumentada",
+      "videojuego",
+      "objetos digitales"
+    ],
+    "estado": "provisional"
+  },
+  "LOI-002": {
+    "nombre": "Costo de jugar",
+    "valor": "Jugar como jugador es gratis. No generalizar a otras actividades. Falta la referencia oficial explícita.",
+    "fuente": "AG",
+    "version": 1,
+    "terminos": [
+      "gratis",
+      "gratuit",
+      "para jugar",
+      "sin costo",
+      "sin coste",
+      "free to play",
+      "poner plata"
+    ],
+    "estado": "confirmación del responsable"
+  },
+  "LOI-003": {
+    "nombre": "Roles de participación",
+    "valor": "El comunicado distingue jugadores, Maestros del Juego (MOG) y Creadores de Mercado.",
+    "fuente": "O11",
+    "version": 1,
+    "terminos": [
+      "maestro del juego",
+      "maestros del juego",
+      "mog",
+      "creador de mercado",
+      "creadores de mercado"
+    ],
+    "estado": "alcance documentado"
+  },
+  "LOI-004": {
+    "nombre": "Disponibilidad",
+    "valor": "El anuncio del 11/12/2026 describe preparativos para una versión de navegador. No acredita acceso público actual.",
+    "fuente": "O11",
+    "version": 1,
+    "terminos": [
+      "navegador",
+      "lanzamiento",
+      "disponib",
+      "acceso público",
+      "descargar"
+    ],
+    "estado": "alcance documentado"
+  },
+  "LOI-005": {
+    "nombre": "Funcionamiento técnico",
+    "valor": "El ejemplo ilustra una idea. No atribuir una implementación de GPS o cámara sin ficha técnica.",
+    "fuente": "G",
+    "version": 1,
+    "terminos": [
+      "gps",
+      "geolocaliza",
+      "cámara",
+      "ubicación"
+    ],
+    "estado": "provisional"
+  },
+  "SAI-001": {
+    "nombre": "Tareas de Álvaro",
+    "valor": "La difusión y organización de encuentros son acciones del personaje. No describen obligaciones de todos los socios.",
+    "fuente": "S",
+    "version": 1,
+    "terminos": [
+      "difusión",
+      "tareas",
+      "capacita",
+      "actividad comercial",
+      "funciones"
+    ],
+    "estado": "supuesto de escena"
+  },
+  "SAI-002": {
+    "nombre": "Condiciones comerciales",
+    "valor": "El guion no establece costos, requisitos ni remuneraciones para la actividad comercial.",
+    "fuente": "S",
+    "version": 1,
+    "terminos": [
+      "ingresos",
+      "remunera",
+      "comisión",
+      "comisiones",
+      "pago",
+      "costo",
+      "cobrar",
+      "inscripción",
+      "registro"
+    ],
+    "estado": "supuesto de escena"
+  },
+  "SAI-003": {
+    "nombre": "Participación en Gain Matrix",
+    "valor": "Modalidad Sai World Tour documentada el 4 de septiembre de 2026. La adquisición de un NFT no basta. Para optar a puntos se exigen dos nuevos propietarios invitados y condiciones de avance. Sin precio actual ni rentabilidad verificados.",
+    "fuente": "GM",
+    "version": 1,
+    "terminos": [
+      "matriz",
+      "gain matrix",
+      "nuevos propietarios",
+      "puntos"
+    ],
+    "estado": "referencia histórica"
+  }
+}

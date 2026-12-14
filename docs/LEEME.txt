@@ -1,0 +1,9 @@
+IMPERIUM · EDICIÓN ESPECIAL METAEDU
+
+Para la sala de Zoom solo se necesita Imperium-MetaEdu.html. Ábrelo desde Descargas con Chrome o Edge. No requiere servidor, Internet, cuenta ni carga previa de datos. Comparte únicamente la ventana del HTML. Inicio-rapido.pdf es la tarjeta privada del instructor. Guia-MetaEdu.pdf incluye el guion ramificado completo con enlaces internos.
+
+Elige una tarjeta y un perfil. El perfil cambia la reacción cuando el socio logra una apertura pertinente. Otras elecciones pueden eclipsar la predisposición inicial. El grupo vota en el chat de Zoom y el instructor pulsa A, B o C. No existe conexión automática a Zoom. La flecha derecha avanza desde la consecuencia. La izquierda retrocede una intervención. El reloj es opcional. Las explicaciones se muestran solo al solicitar la evaluación final. Antes de proyectar la sala, evita abrir el laboratorio editorial frente a los alumnos.
+
+Cada PR es un diálogo exportable del perfil imperium.puente/0.1. Centro-MetaEdu.json es una copia inicial de la edición especial con catálogo y referencias. El HTML contiene los mismos tres JSON en su bloque de datos. Las ediciones anteriores se mantienen separadas. Usa Guardar respaldo en el laboratorio editorial para conservar modificaciones antes de cerrar. Restaura copias de esta edición en esta edición. Para migrar a un Centro distinto, incorpora también la ficha SAI-003 y la fuente GM. No reemplaces un respaldo anterior sin conservar una copia.
+
+Pruebas.json contiene resultados del navegador. Validacion.json incluye por fila identificador, nodos, respuestas, secuencias únicas, ejecuciones por perfiles y distribución de profundidad. Las secuencias idénticas de elecciones compartidas por perfiles se cuentan una sola vez al calcular los recorridos distintos. Las simulaciones son pedagógicas. Verifica condiciones oficiales actuales antes de formular propuestas comerciales reales.

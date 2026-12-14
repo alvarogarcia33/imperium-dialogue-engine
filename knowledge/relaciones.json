@@ -1,0 +1,17 @@
+[
+  {
+    "origen": "LOI-002",
+    "tipo": "delimitar_por_rol",
+    "destino": "LOI-003"
+  },
+  {
+    "origen": "LOI-004",
+    "tipo": "revisar_disponibilidad_tecnica",
+    "destino": "LOI-005"
+  },
+  {
+    "origen": "SAI-002",
+    "tipo": "no_inferir_desde_tarea",
+    "destino": "SAI-001"
+  }
+]
