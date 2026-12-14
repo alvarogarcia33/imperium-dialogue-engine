@@ -1,0 +1,64 @@
+[
+  {
+    "id": "G",
+    "documento": "Guia_de_Presentacion_SAI_Corp.pdf · diapositivas 2 y 3",
+    "estado": "provisional",
+    "alcance": "Referencia secundaria para videojuego, realidad aumentada y celular. No acredita acceso, costos ni implementación actual."
+  },
+  {
+    "id": "S",
+    "documento": "Escena de entrenamiento · hipótesis del guion",
+    "estado": "ficcion",
+    "alcance": "Tareas y horarios de Álvaro, plaza, local y compromisos son ejemplos. Validar el rol con documentación oficial antes de publicar. No se afirma que existan pagos."
+  },
+  {
+    "id": "O11",
+    "documento": "Olympia · 11/12/2026 · https://olympia-lab.com/es/news/post/preparense-para-crear-su-propio-equipo-de-jugadores · GitHub loi-strategic-knowledge · blob 098a5f394861d1c0a16dc56a715caf1a7a2e6828",
+    "estado": "consultada",
+    "alcance": "Distingue jugadores, Maestros del Juego (MOG) y Creadores de Mercado. Disponibilidad futura para todos no implica por sí sola gratuidad.",
+    "repository": "alvarogarcia33/loi-strategic-knowledge",
+    "blob": "098a5f394861d1c0a16dc56a715caf1a7a2e6828"
+  },
+  {
+    "id": "AG",
+    "documento": "Aclaración de Álvaro García · 13/12/2026",
+    "estado": "confirmacion_del_responsable",
+    "alcance": "Jugar como jugador es gratis. Pendiente adjuntar mención oficial explícita. No extender a otros roles ni a todos los elementos del juego."
+  },
+  {
+    "id": "P02",
+    "documento": "Síntesis interna · 02/09/2026 · loi-strategic-knowledge / 03_Reuniones_Presidencia/conferencias_presidencia/2026-09-02_sai_corp_sais_team_comunicacion_presidencial.md · blob 1a1e8173a289bc30f7c2abc1bc8188cf044aab0d",
+    "estado": "referencia interna",
+    "alcance": "Promoción de LOI y desarrollo de comunidad. Las tareas concretas son ejemplos de Álvaro, sin atribuir un cargo oficial ni una remuneración.",
+    "repository": "alvarogarcia33/loi-strategic-knowledge",
+    "blob": "1a1e8173a289bc30f7c2abc1bc8188cf044aab0d"
+  },
+  {
+    "id": "GM",
+    "documento": "Olympia · 04/09/2026 · https://www.olympia-lab.com/es/sai-world-tours/message#collect · blob d61f3e6e3e56c83b692106b94836c4b6c22ce009",
+    "estado": "referencia histórica",
+    "alcance": "Modalidad Sai World Tour documentada el 4 de septiembre de 2026. La adquisición de un NFT no basta. Para optar a puntos se exigen dos nuevos propietarios invitados y condiciones de avance. Sin precio actual ni rentabilidad verificados.",
+    "repository": "alvarogarcia33/loi-strategic-knowledge",
+    "blob": "d61f3e6e3e56c83b692106b94836c4b6c22ce009"
+  },
+  {
+    "id": "ME",
+    "documento": "MetaEdu · práctica de prospección 0.4",
+    "estado": "simulación",
+    "alcance": "Nombres, experiencias, capacitación comercial, gratuidad de la conversación con Álvaro, agenda y lugares son supuestos del ejercicio. No representan condiciones de contratación."
+  },
+  {
+    "id": "R11",
+    "documento": "Resumen11.12.docx",
+    "estado": "referencia para revisión",
+    "alcance": "Resumen de tercero. Revisar vigencia y condiciones por rol.",
+    "sha256": "3448d476e38a1b1236036326c9764c2f718c62ab26e7229043cfdbcaa3716db5"
+  },
+  {
+    "id": "D11",
+    "documento": "111226_slides.pdf",
+    "estado": "referencia para revisión",
+    "alcance": "Material de conferencia. Contraste temático, sin validación de tarifas.",
+    "sha256": "60b549180c9dd1e8d4677f98714732ddd073edf28c1c187303a5d6adf8af890f"
+  }
+]
