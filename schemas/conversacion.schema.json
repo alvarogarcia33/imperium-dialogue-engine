@@ -1,0 +1,412 @@
+{
+  "type": "object",
+  "properties": {
+    "formato": {
+      "const": "imperium.conversacion/1.0"
+    },
+    "version": {
+      "type": "string"
+    },
+    "mision_id": {
+      "type": "string"
+    },
+    "conversacion_id": {
+      "type": "string"
+    },
+    "titulo": {
+      "type": "string"
+    },
+    "contexto": {
+      "type": "string"
+    },
+    "escenario": {
+      "type": "string"
+    },
+    "perfil": {
+      "type": "object",
+      "properties": {
+        "vinculo": {
+          "type": "string"
+        },
+        "actividad": {
+          "type": "string"
+        },
+        "registro": {
+          "type": "string"
+        },
+        "motivacion": {
+          "type": "string"
+        },
+        "limites": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "vinculo",
+        "actividad",
+        "registro",
+        "motivacion",
+        "limites"
+      ],
+      "additionalProperties": false
+    },
+    "variantes": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": {
+        "type": "string"
+      }
+    },
+    "inicio": {
+      "type": "string"
+    },
+    "evaluacion": {
+      "type": "object",
+      "properties": {
+        "minimo": {
+          "type": "integer"
+        },
+        "maximo": {
+          "type": "integer"
+        },
+        "escala": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1
+        },
+        "regla": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "minimo",
+        "maximo",
+        "escala",
+        "regla"
+      ],
+      "additionalProperties": false
+    },
+    "editorial": {
+      "type": "object",
+      "properties": {
+        "estado": {
+          "type": "string",
+          "enum": [
+            "en_revision",
+            "corregir",
+            "aprobado"
+          ]
+        },
+        "nota": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "estado",
+        "nota"
+      ],
+      "additionalProperties": false
+    },
+    "fuentes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "documento": {
+            "type": "string"
+          },
+          "estado": {
+            "type": "string"
+          },
+          "alcance": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "documento",
+          "estado",
+          "alcance"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 1
+    },
+    "nodos": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "titulo": {
+            "type": "string"
+          },
+          "emocion": {
+            "type": "string"
+          },
+          "intencion": {
+            "type": "string"
+          },
+          "gesto": {
+            "type": "string"
+          },
+          "competencia": {
+            "type": "string"
+          },
+          "intervencion": {
+            "type": "string"
+          },
+          "fuentes": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "minItems": 1
+          },
+          "editorial": {
+            "type": "object",
+            "properties": {
+              "estado": {
+                "type": "string",
+                "enum": [
+                  "en_revision",
+                  "corregir",
+                  "aprobado"
+                ]
+              },
+              "nota": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "estado",
+              "nota"
+            ],
+            "additionalProperties": false
+          },
+          "opciones": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "texto": {
+                  "type": "string"
+                },
+                "tecnica": {
+                  "type": "string"
+                },
+                "intencion": {
+                  "type": "string"
+                },
+                "puntos": {
+                  "type": "integer",
+                  "enum": [
+                    0,
+                    1,
+                    2
+                  ]
+                },
+                "feedback": {
+                  "type": "string"
+                },
+                "transiciones": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "si": {
+                        "type": "string"
+                      },
+                      "destino": {
+                        "type": "string"
+                      },
+                      "replica_final": {
+                        "type": "string"
+                      },
+                      "id": {
+                        "type": "string",
+                        "minLength": 1
+                      }
+                    },
+                    "required": [
+                      "si",
+                      "destino",
+                      "id"
+                    ],
+                    "additionalProperties": false
+                  },
+                  "minItems": 1
+                },
+                "conocimientos": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "required": [
+                      "id",
+                      "version"
+                    ],
+                    "properties": {
+                      "id": {
+                        "type": "string"
+                      },
+                      "version": {
+                        "type": "integer",
+                        "minimum": 1
+                      }
+                    },
+                    "additionalProperties": false
+                  }
+                },
+                "intencion_id": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "id",
+                "texto",
+                "tecnica",
+                "intencion",
+                "puntos",
+                "feedback",
+                "transiciones",
+                "intencion_id"
+              ],
+              "additionalProperties": false
+            },
+            "minItems": 3,
+            "maxItems": 3
+          },
+          "gesto_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "emocion_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "intensidad": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 3
+          },
+          "intencion_id": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "id",
+          "titulo",
+          "emocion",
+          "intencion",
+          "gesto",
+          "competencia",
+          "intervencion",
+          "fuentes",
+          "editorial",
+          "opciones",
+          "gesto_id",
+          "emocion_id",
+          "intensidad",
+          "intencion_id"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "desenlaces": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "resultado": {
+            "type": "string"
+          },
+          "emocion": {
+            "type": "string"
+          },
+          "gesto": {
+            "type": "string"
+          },
+          "gesto_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "emocion_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "intensidad": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 3
+          }
+        },
+        "required": [
+          "id",
+          "resultado",
+          "emocion",
+          "gesto",
+          "gesto_id",
+          "emocion_id",
+          "intensidad"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "escenario_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "personaje_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "protagonista_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "contrato": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "required": [
+    "formato",
+    "version",
+    "mision_id",
+    "conversacion_id",
+    "titulo",
+    "contexto",
+    "escenario",
+    "perfil",
+    "variantes",
+    "inicio",
+    "evaluacion",
+    "editorial",
+    "fuentes",
+    "nodos",
+    "desenlaces",
+    "escenario_id",
+    "personaje_id",
+    "protagonista_id",
+    "contrato"
+  ],
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}
