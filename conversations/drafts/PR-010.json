@@ -1,0 +1,2045 @@
+{
+  "formato": "imperium.conversacion/1.0",
+  "contrato": "imperium.puente/0.1",
+  "version": "0.1",
+  "mision_id": "IMP-PR",
+  "conversacion_id": "PR-010",
+  "titulo": "Crear la oportunidad",
+  "contexto": "Martín dirige una cafetería. Mientras toman un café, te habla de sus cuentas. No te ha preguntado por tu trabajo.",
+  "escenario": "Frente a su local. Conoces a su familia, sus viernes de pizza y el partido de su hijo del sábado.",
+  "escenario_id": "ESC-PR-010",
+  "personaje_id": "PER-MARTIN",
+  "protagonista_id": "PER-ALVARO",
+  "perfil": {
+    "vinculo": "Conocido de hace años",
+    "actividad": "Propietario de una cafetería",
+    "registro": "Español latinoamericano",
+    "motivacion": "Evaluar una alternativa o compartir una preocupación.",
+    "limites": "Conservar tiempo en familia y decidir sin presión."
+  },
+  "variantes": {
+    "abierto": "Busca otra actividad",
+    "cauto": "Ya perdió dinero",
+    "social": "Necesita ser escuchado"
+  },
+  "inicio": "PR-010-INI",
+  "evaluacion": {
+    "minimo": 3,
+    "maximo": 5,
+    "escala": [
+      "Reformular",
+      "Ajustar",
+      "Bien adaptada"
+    ],
+    "regla": "Cada decisión vale de cero a dos puntos. La cita no suma puntos."
+  },
+  "editorial": {
+    "estado": "en_revision",
+    "nota": "Borrador para ensayo. Los requisitos de la modalidad citada son históricos. Comprobar vigencia antes de usarlos comercialmente."
+  },
+  "fuentes": [
+    {
+      "id": "S",
+      "documento": "Escena de entrenamiento · hipótesis del guion",
+      "estado": "ficcion",
+      "alcance": "Tareas y horarios de Álvaro, plaza, local y compromisos son ejemplos. Validar el rol con documentación oficial antes de publicar. No se afirma que existan pagos."
+    },
+    {
+      "id": "GM",
+      "documento": "Olympia · 04/09/2026 · https://www.olympia-lab.com/es/sai-world-tours/message#collect · blob d61f3e6e3e56c83b692106b94836c4b6c22ce009",
+      "estado": "referencia histórica",
+      "alcance": "Modalidad Sai World Tour documentada el 4 de septiembre de 2026. La adquisición de un NFT no basta. Para optar a puntos se exigen dos nuevos propietarios invitados y condiciones de avance. Sin precio actual ni rentabilidad verificados."
+    },
+    {
+      "id": "ME",
+      "documento": "MetaEdu · práctica de prospección 0.4",
+      "estado": "simulación",
+      "alcance": "Nombres, experiencias, capacitación comercial, gratuidad de la conversación con Álvaro, agenda y lugares son supuestos del ejercicio. No representan condiciones de contratación."
+    }
+  ],
+  "nodos": {
+    "PR-010-INI": {
+      "id": "PR-010-INI",
+      "titulo": "Leer la oportunidad",
+      "competencia": "Leer la oportunidad",
+      "intervencion": "Últimamente trabajo más que nunca. La cafetería se llena, pero a fin de mes cada vez me queda menos.",
+      "intencion": "Compartir el desgaste",
+      "intencion_id": "PR-010-INI-INT",
+      "opciones": [
+        {
+          "id": "PR-010-INI-A",
+          "texto": "¿Y ya sabes dónde se te va la diferencia, Martín? A veces los productos que más se venden son los que menos dejan.",
+          "puntos": 1,
+          "tecnica": "Diagnóstico comercial",
+          "intencion": "Diagnóstico comercial",
+          "intencion_id": "PR-010-INI-A-INT",
+          "feedback": "La pregunta es útil si quiere revisar cifras. Antes de ofrecer una explicación, averigua cómo lo está viviendo.",
+          "transiciones": [
+            {
+              "id": "PR-010-INI-A-T1",
+              "si": "*",
+              "destino": "PR-010-MARGEN"
+            }
+          ],
+          "conocimientos": []
+        },
+        {
+          "id": "PR-010-INI-B",
+          "texto": "Con todo lo que te costó llenar ese lugar, debe ser frustrante. ¿Qué es lo que más te preocupa de todo esto?",
+          "puntos": 2,
+          "tecnica": "Escucha y descubrimiento",
+          "intencion": "Escucha y descubrimiento",
+          "intencion_id": "PR-010-INI-B-INT",
+          "feedback": "Reconoces un logro y dejas que Martín defina el problema. La misma frase puede abrir una búsqueda de ingresos o una conversación sobre su familia.",
+          "transiciones": [
+            {
+              "id": "PR-010-INI-B-T1",
+              "si": "*",
+              "destino": "PR-010-BUSCA"
+            },
+            {
+              "id": "PR-010-INI-B-T2",
+              "si": "cauto",
+              "destino": "PR-010-REPARO"
+            },
+            {
+              "id": "PR-010-INI-B-T3",
+              "si": "social",
+              "destino": "PR-010-LOCAL"
+            }
+          ],
+          "conocimientos": []
+        },
+        {
+          "id": "PR-010-INI-C",
+          "texto": "Martín, justo estoy formando un equipo de ventas de productos digitales. ¿Has pensado en tener otra fuente de ingresos además del café?",
+          "puntos": 0,
+          "tecnica": "Puente prematuro",
+          "intencion": "Puente prematuro",
+          "intencion_id": "PR-010-INI-C-INT",
+          "feedback": "Pedir opinión es válido. Al introducir tu equipo tan pronto, das por hecho que busca otra actividad. Si se incomoda, reconoce el salto y vuelve a escucharlo.",
+          "transiciones": [
+            {
+              "id": "PR-010-INI-C-T1",
+              "si": "*",
+              "destino": "PR-010-PRISA"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "SAI-001",
+              "version": 1
+            }
+          ]
+        }
+      ],
+      "editorial": {
+        "estado": "en_revision",
+        "nota": "Borrador para ensayo. Los requisitos de la modalidad citada son históricos. Comprobar vigencia antes de usarlos comercialmente."
+      },
+      "fuentes": [
+        "ME",
+        "S"
+      ],
+      "emocion": "Cansancio",
+      "emocion_id": "PR-010-INI-EMO",
+      "gesto": "Deja el teléfono boca abajo y suspira.",
+      "gesto_id": "PR-010-INI-GES",
+      "intensidad": 2
+    },
+    "PR-010-MARGEN": {
+      "id": "PR-010-MARGEN",
+      "titulo": "Volver a la necesidad",
+      "competencia": "Volver a la necesidad",
+      "intervencion": "Sí, hice las cuentas. Subieron los costos y ahora cubro yo el turno de la noche. Casi no veo a mis hijos.",
+      "intencion": "Explicar el costo personal",
+      "intencion_id": "PR-010-MARGEN-INT",
+      "opciones": [
+        {
+          "id": "PR-010-MARGEN-A",
+          "texto": "Entonces el ajuste lo estás pagando tú con tus noches. ¿Cuándo sentiste más esa falta de tiempo en casa?",
+          "puntos": 2,
+          "tecnica": "Reflejo concreto",
+          "intencion": "Reflejo concreto",
+          "intencion_id": "PR-010-MARGEN-A-INT",
+          "feedback": "Las horas familiares cambian la conversación. Deja que Martín decida si quiere buscar soluciones o hablar de lo que perdió.",
+          "transiciones": [
+            {
+              "id": "PR-010-MARGEN-A-T1",
+              "si": "*",
+              "destino": "PR-010-FAMILIA"
+            }
+          ],
+          "conocimientos": []
+        },
+        {
+          "id": "PR-010-MARGEN-B",
+          "texto": "¿Y si aprovechas las mañanas para vender algo por internet? Yo trabajo en ventas digitales y podría enseñarte cómo lo hago.",
+          "puntos": 0,
+          "tecnica": "Consejo anticipado",
+          "intencion": "Consejo anticipado",
+          "intencion_id": "PR-010-MARGEN-B-INT",
+          "feedback": "Acabas de oír que le falta tiempo. Ofrecerle ocupar otra franja puede hacerle sentir que ignoraste su preocupación.",
+          "transiciones": [
+            {
+              "id": "PR-010-MARGEN-B-T1",
+              "si": "*",
+              "destino": "PR-010-FRENO"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "SAI-001",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "id": "PR-010-MARGEN-C",
+          "texto": "Si pudieras pagarle a alguien para cubrir ese turno, ¿te interesaría explorar otra actividad o preferirías descansar?",
+          "puntos": 1,
+          "tecnica": "Pregunta de contraste",
+          "intencion": "Pregunta de contraste",
+          "intencion_id": "PR-010-MARGEN-C-INT",
+          "feedback": "Identificas una restricción, aunque introduces una solución hipotética. Primero pregunta qué margen de tiempo tiene hoy.",
+          "transiciones": [
+            {
+              "id": "PR-010-MARGEN-C-T1",
+              "si": "*",
+              "destino": "PR-010-HORAS"
+            }
+          ],
+          "conocimientos": []
+        }
+      ],
+      "editorial": {
+        "estado": "en_revision",
+        "nota": "Borrador para ensayo. Los requisitos de la modalidad citada son históricos. Comprobar vigencia antes de usarlos comercialmente."
+      },
+      "fuentes": [
+        "ME",
+        "S"
+      ],
+      "emocion": "Agobio",
+      "emocion_id": "PR-010-MARGEN-EMO",
+      "gesto": "Se frota los ojos.",
+      "gesto_id": "PR-010-MARGEN-GES",
+      "intensidad": 2
+    },
+    "PR-010-BUSCA": {
+      "id": "PR-010-BUSCA",
+      "titulo": "Presentarse con permiso",
+      "competencia": "Presentarse con permiso",
+      "intervencion": "Me preocupa depender de un solo negocio. Llevo meses pensando en hacer algo más. ¿Tú qué estás haciendo ahora?",
+      "intencion": "Explorar otra actividad",
+      "intencion_id": "PR-010-BUSCA-INT",
+      "opciones": [
+        {
+          "id": "PR-010-BUSCA-A",
+          "texto": "Trabajo con productos digitales. Uno de ellos es un coleccionable de una ciudad, un NFT. Si quieres, te explico qué compra la gente y qué hacemos nosotros.",
+          "puntos": 1,
+          "tecnica": "Presentación de producto",
+          "intencion": "Presentación de producto",
+          "intencion_id": "PR-010-BUSCA-A-INT",
+          "feedback": "El ejemplo ayuda a concretar. Falta conectar el trabajo con la preocupación de Martín antes de introducir la sigla.",
+          "transiciones": [
+            {
+              "id": "PR-010-BUSCA-A-T1",
+              "si": "*",
+              "destino": "PR-010-COSTO"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "SAI-001",
+              "version": 1
+            },
+            {
+              "id": "SAI-002",
+              "version": 1
+            },
+            {
+              "id": "SAI-003",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "id": "PR-010-BUSCA-B",
+          "texto": "Formo equipos comerciales. Esta semana voy a mostrar cómo trabajamos con productos digitales. ¿Te gustaría que te incluyera en la reunión?",
+          "puntos": 0,
+          "tecnica": "Invitación anticipada",
+          "intencion": "Invitación anticipada",
+          "intencion_id": "PR-010-BUSCA-B-INT",
+          "feedback": "Ya manifestó interés por otra actividad, pero preguntó qué haces. Dale un ejemplo de una tarea antes de pedirle tiempo.",
+          "transiciones": [
+            {
+              "id": "PR-010-BUSCA-B-T1",
+              "si": "*",
+              "destino": "PR-010-FRENO"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "SAI-001",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "id": "PR-010-BUSCA-C",
+          "texto": "Formo equipos que venden productos digitales. Lo que más disfruto es preparar con alguien su primera conversación con un cliente. Si hicieras algo además del café, ¿qué tendría que encajar en tu día?",
+          "puntos": 2,
+          "tecnica": "Presentación relacional",
+          "intencion": "Presentación relacional",
+          "intencion_id": "PR-010-BUSCA-C-INT",
+          "feedback": "Explicas tu trabajo con una escena concreta y descubres una condición. Espera su respuesta antes de proponer una reunión.",
+          "transiciones": [
+            {
+              "id": "PR-010-BUSCA-C-T1",
+              "si": "*",
+              "destino": "PR-010-TIEMPO"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "SAI-001",
+              "version": 1
+            }
+          ]
+        }
+      ],
+      "editorial": {
+        "estado": "en_revision",
+        "nota": "Borrador para ensayo. Los requisitos de la modalidad citada son históricos. Comprobar vigencia antes de usarlos comercialmente."
+      },
+      "fuentes": [
+        "ME",
+        "S",
+        "GM"
+      ],
+      "emocion": "Curiosidad",
+      "emocion_id": "PR-010-BUSCA-EMO",
+      "gesto": "Acerca la silla.",
+      "gesto_id": "PR-010-BUSCA-GES",
+      "intensidad": 2
+    },
+    "PR-010-REPARO": {
+      "id": "PR-010-REPARO",
+      "titulo": "Explorar una mala experiencia",
+      "competencia": "Explorar una mala experiencia",
+      "intervencion": "Quisiera tener otro ingreso, pero ya perdí dinero una vez. Un amigo me invitó a un negocio y terminé comprando yo. ¿En el tuyo también hay que comprar?",
+      "intencion": "Proteger los ahorros",
+      "intencion_id": "PR-010-REPARO-INT",
+      "opciones": [
+        {
+          "id": "PR-010-REPARO-A",
+          "texto": "Para conversar conmigo, no. En una modalidad de SAI que conozco, Gain Matrix, sí se compra un coleccionable digital y hay requisitos de invitación. ¿Qué te dijeron en ese momento que iba a pasar con tu dinero?",
+          "puntos": 2,
+          "tecnica": "Respuesta por modalidad",
+          "intencion": "Respuesta por modalidad",
+          "intencion_id": "PR-010-REPARO-A-INT",
+          "feedback": "Respondes la parte incómoda antes de preguntar. Limita la afirmación a la modalidad consultada y escucha qué le ocultaron.",
+          "transiciones": [
+            {
+              "id": "PR-010-REPARO-A-T1",
+              "si": "*",
+              "destino": "PR-010-RED"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "SAI-002",
+              "version": 1
+            },
+            {
+              "id": "SAI-003",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "id": "PR-010-REPARO-B",
+          "texto": "Sí, participar en esa modalidad de Gain Matrix implica comprar un NFT, un coleccionable digital. Podemos revisar el costo y las reglas por escrito antes de hablar de una reunión.",
+          "puntos": 1,
+          "tecnica": "Distinguir condiciones",
+          "intencion": "Distinguir condiciones",
+          "intencion_id": "PR-010-REPARO-B-INT",
+          "feedback": "La compra queda clara. Anticipar el requisito de invitar a otros le permitiría evaluar mejor la semejanza con su experiencia.",
+          "transiciones": [
+            {
+              "id": "PR-010-REPARO-B-T1",
+              "si": "*",
+              "destino": "PR-010-COSTO"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "SAI-002",
+              "version": 1
+            },
+            {
+              "id": "SAI-003",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "id": "PR-010-REPARO-C",
+          "texto": "Puedes venir a escuchar sin comprar nada. En la presentación explicamos las distintas formas de participar y después decides si alguna te interesa.",
+          "puntos": 0,
+          "tecnica": "Invitación informativa",
+          "intencion": "Invitación informativa",
+          "intencion_id": "PR-010-REPARO-C-INT",
+          "feedback": "Contestas cuánto cuesta escuchar. Martín preguntaba por participar. Aclara la compra antes de volver a invitar.",
+          "transiciones": [
+            {
+              "id": "PR-010-REPARO-C-T1",
+              "si": "*",
+              "destino": "PR-010-FRENO"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "SAI-002",
+              "version": 1
+            },
+            {
+              "id": "SAI-003",
+              "version": 1
+            }
+          ]
+        }
+      ],
+      "editorial": {
+        "estado": "en_revision",
+        "nota": "Borrador para ensayo. Los requisitos de la modalidad citada son históricos. Comprobar vigencia antes de usarlos comercialmente."
+      },
+      "fuentes": [
+        "ME",
+        "S",
+        "GM"
+      ],
+      "emocion": "Recelo",
+      "emocion_id": "PR-010-REPARO-EMO",
+      "gesto": "Hace una pausa y baja la voz.",
+      "gesto_id": "PR-010-REPARO-GES",
+      "intensidad": 2
+    },
+    "PR-010-LOCAL": {
+      "id": "PR-010-LOCAL",
+      "titulo": "Distinguir una confidencia",
+      "competencia": "Distinguir una confidencia",
+      "intervencion": "Lo que quiero es poder cenar con mi familia. Estoy cerrando yo todas las noches desde que se fue mi encargado.",
+      "intencion": "Poner el negocio primero",
+      "intencion_id": "PR-010-LOCAL-INT",
+      "opciones": [
+        {
+          "id": "PR-010-LOCAL-A",
+          "texto": "¿Te serviría que les preguntara a mis conocidos si alguien busca trabajo en una cafetería? Conozco a varias personas del sector.",
+          "puntos": 1,
+          "tecnica": "Apoyo práctico",
+          "intencion": "Apoyo práctico",
+          "intencion_id": "PR-010-LOCAL-A-INT",
+          "feedback": "Pides permiso y ofreces una ayuda concreta. Antes de buscar a alguien, confirma si realmente quiere contratar.",
+          "transiciones": [
+            {
+              "id": "PR-010-LOCAL-A-T1",
+              "si": "*",
+              "destino": "PR-010-FAMILIA"
+            }
+          ],
+          "conocimientos": []
+        },
+        {
+          "id": "PR-010-LOCAL-B",
+          "texto": "¿Y cómo lo llevan en casa, Martín? Recuerdo que los viernes eran la noche de pizza con tus hijos.",
+          "puntos": 2,
+          "tecnica": "Escuchar sin dirigir",
+          "intencion": "Escuchar sin dirigir",
+          "intencion_id": "PR-010-LOCAL-B-INT",
+          "feedback": "Recuperas un detalle que conoces de su familia. Deja espacio para una respuesta personal y evita convertirla en argumento de venta.",
+          "transiciones": [
+            {
+              "id": "PR-010-LOCAL-B-T1",
+              "si": "*",
+              "destino": "PR-010-DESAHOGO"
+            }
+          ],
+          "conocimientos": []
+        },
+        {
+          "id": "PR-010-LOCAL-C",
+          "texto": "En mi equipo vendemos productos digitales. Si en algún momento quisieras depender menos del local, ¿te gustaría saber cómo trabajamos?",
+          "puntos": 0,
+          "tecnica": "Cambio de tema comercial",
+          "intencion": "Cambio de tema comercial",
+          "intencion_id": "PR-010-LOCAL-C-INT",
+          "feedback": "La cortesía de la pregunta no resuelve el problema de horario. Martín aún está explicando qué perdió al quedarse sin encargado.",
+          "transiciones": [
+            {
+              "id": "PR-010-LOCAL-C-T1",
+              "si": "*",
+              "destino": "PR-010-FRENO"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "SAI-001",
+              "version": 1
+            }
+          ]
+        }
+      ],
+      "editorial": {
+        "estado": "en_revision",
+        "nota": "Borrador para ensayo. Los requisitos de la modalidad citada son históricos. Comprobar vigencia antes de usarlos comercialmente."
+      },
+      "fuentes": [
+        "ME",
+        "S"
+      ],
+      "emocion": "Preocupación",
+      "emocion_id": "PR-010-LOCAL-EMO",
+      "gesto": "Señala la cafetería al otro lado de la calle.",
+      "gesto_id": "PR-010-LOCAL-GES",
+      "intensidad": 2
+    },
+    "PR-010-PRISA": {
+      "id": "PR-010-PRISA",
+      "titulo": "Reparar una invitación prematura",
+      "competencia": "Reparar una invitación prematura",
+      "intervencion": "Espera, Álvaro. ¿Me estás ofreciendo un negocio o me estás preguntando cómo estoy?",
+      "intencion": "Comprobar si lo escuchan",
+      "intencion_id": "PR-010-PRISA-INT",
+      "opciones": [
+        {
+          "id": "PR-010-PRISA-A",
+          "texto": "Pensé que podía interesarte porque conoces bien a tus clientes. Si me das un minuto te explico por qué pensé en ti.",
+          "puntos": 0,
+          "tecnica": "Justificar la propuesta",
+          "intencion": "Justificar la propuesta",
+          "intencion_id": "PR-010-PRISA-A-INT",
+          "feedback": "Das motivos para tu invitación cuando te está pidiendo que aclares tu intención. Reconoce primero que te adelantaste.",
+          "transiciones": [
+            {
+              "id": "PR-010-PRISA-A-T1",
+              "si": "*",
+              "destino": "PR-010-FRENO"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "SAI-001",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "id": "PR-010-PRISA-B",
+          "texto": "Sí, pensé en proponerte algo y me adelanté. Perdón, Martín. Dejemos mi trabajo a un lado. ¿Cómo te está afectando todo esto?",
+          "puntos": 2,
+          "tecnica": "Rectificación explícita",
+          "intencion": "Rectificación explícita",
+          "intencion_id": "PR-010-PRISA-B-INT",
+          "feedback": "Nombras tu intención sin disfrazarla y le devuelves la palabra. Cumple lo que acabas de decir aunque se pierda una reunión.",
+          "transiciones": [
+            {
+              "id": "PR-010-PRISA-B-T1",
+              "si": "*",
+              "destino": "PR-010-FAMILIA"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "SAI-001",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "id": "PR-010-PRISA-C",
+          "texto": "Las dos cosas. Me importas y pensé que tal vez estabas buscando otra actividad. ¿Es algo que has considerado o entendí mal?",
+          "puntos": 1,
+          "tecnica": "Aclarar la intención",
+          "intencion": "Aclarar la intención",
+          "intencion_id": "PR-010-PRISA-C-INT",
+          "feedback": "La honestidad permite corregir tu lectura. Todavía le pides evaluar otra actividad cuando acaba de pedir atención personal.",
+          "transiciones": [
+            {
+              "id": "PR-010-PRISA-C-T1",
+              "si": "*",
+              "destino": "PR-010-HORAS"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "SAI-001",
+              "version": 1
+            }
+          ]
+        }
+      ],
+      "editorial": {
+        "estado": "en_revision",
+        "nota": "Borrador para ensayo. Los requisitos de la modalidad citada son históricos. Comprobar vigencia antes de usarlos comercialmente."
+      },
+      "fuentes": [
+        "ME",
+        "S"
+      ],
+      "emocion": "Incomodidad",
+      "emocion_id": "PR-010-PRISA-EMO",
+      "gesto": "Aparta la taza y te mira de frente.",
+      "gesto_id": "PR-010-PRISA-GES",
+      "intensidad": 2
+    },
+    "PR-010-FAMILIA": {
+      "id": "PR-010-FAMILIA",
+      "titulo": "Reconocer la prioridad",
+      "competencia": "Reconocer la prioridad",
+      "intervencion": "El viernes mi hijo dejó de preguntarme si iba a llegar a cenar. Eso me dolió más que las cuentas.",
+      "intencion": "Compartir una pérdida personal",
+      "intencion_id": "PR-010-FAMILIA-INT",
+      "opciones": [
+        {
+          "id": "PR-010-FAMILIA-A",
+          "texto": "Eso tiene que haber dolido, Martín. ¿Quieres contarme qué pasó cuando llegaste a casa?",
+          "puntos": 2,
+          "tecnica": "Validación",
+          "intencion": "Validación",
+          "intencion_id": "PR-010-FAMILIA-A-INT",
+          "feedback": "Sigues el tema que él eligió. La señal de éxito aquí es que pueda hablar sin tener que defenderse de una propuesta.",
+          "transiciones": [
+            {
+              "id": "PR-010-FAMILIA-A-T1",
+              "si": "*",
+              "destino": "PR-010-FIN-ESCUCHA",
+              "replica_final": "Gracias, Álvaro. Me hacía falta hablar de esto con alguien."
+            }
+          ],
+          "conocimientos": []
+        },
+        {
+          "id": "PR-010-FAMILIA-B",
+          "texto": "Entiendo. Si quieres pensar cómo liberar ese viernes, puedo quedarme un rato y lo vemos juntos.",
+          "puntos": 1,
+          "tecnica": "Ofrecer ayuda",
+          "intencion": "Ofrecer ayuda",
+          "intencion_id": "PR-010-FAMILIA-B-INT",
+          "feedback": "Ofreces tiempo y pides permiso. Una pausa previa puede ser más útil que empezar a buscar soluciones de inmediato.",
+          "transiciones": [
+            {
+              "id": "PR-010-FAMILIA-B-T1",
+              "si": "*",
+              "destino": "PR-010-FIN-CORDIAL",
+              "replica_final": "Gracias, Álvaro. Me alegra que nos hayamos visto."
+            }
+          ],
+          "conocimientos": []
+        },
+        {
+          "id": "PR-010-FAMILIA-C",
+          "texto": "¿Has calculado cuánto te costaría contratar a alguien solo los viernes? Quizás así puedas volver a cenar con ellos.",
+          "puntos": 0,
+          "tecnica": "Orientación a soluciones",
+          "intencion": "Orientación a soluciones",
+          "intencion_id": "PR-010-FAMILIA-C-INT",
+          "feedback": "Es una posible solución operativa. Tras una confidencia tan personal, empieza reconociendo el dolor antes de volver a los números.",
+          "transiciones": [
+            {
+              "id": "PR-010-FAMILIA-C-T1",
+              "si": "*",
+              "destino": "PR-010-FIN-DISTANCIA",
+              "replica_final": "Prefiero que cambiemos de tema, Álvaro."
+            }
+          ],
+          "conocimientos": []
+        }
+      ],
+      "editorial": {
+        "estado": "en_revision",
+        "nota": "Borrador para ensayo. Los requisitos de la modalidad citada son históricos. Comprobar vigencia antes de usarlos comercialmente."
+      },
+      "fuentes": [
+        "ME",
+        "S"
+      ],
+      "emocion": "Tristeza",
+      "emocion_id": "PR-010-FAMILIA-EMO",
+      "gesto": "Mira una foto en su teléfono.",
+      "gesto_id": "PR-010-FAMILIA-GES",
+      "intensidad": 2
+    },
+    "PR-010-DESAHOGO": {
+      "id": "PR-010-DESAHOGO",
+      "titulo": "Respetar el propósito del encuentro",
+      "competencia": "Respetar el propósito del encuentro",
+      "intervencion": "Ya ni pedimos pizza. Gracias por acordarte. Hoy necesitaba hablar con alguien, nada más.",
+      "intencion": "Pedir compañía",
+      "intencion_id": "PR-010-DESAHOGO-INT",
+      "opciones": [
+        {
+          "id": "PR-010-DESAHOGO-A",
+          "texto": "Gracias por confiar en mí. Si algún día quieres pensar opciones para el café, cuenta conmigo.",
+          "puntos": 1,
+          "tecnica": "Disponibilidad",
+          "intencion": "Disponibilidad",
+          "intencion_id": "PR-010-DESAHOGO-A-INT",
+          "feedback": "Ofreces apoyo sin imponer contacto. Podrías dedicarle un momento más a lo que acaba de compartir.",
+          "transiciones": [
+            {
+              "id": "PR-010-DESAHOGO-A-T1",
+              "si": "*",
+              "destino": "PR-010-FIN-CORDIAL",
+              "replica_final": "Gracias, Álvaro. Me alegra que nos hayamos visto."
+            }
+          ],
+          "conocimientos": []
+        },
+        {
+          "id": "PR-010-DESAHOGO-B",
+          "texto": "Lo entiendo. Si te parece, mañana llamo a un amigo que resolvió algo parecido y le pregunto cómo lo hizo.",
+          "puntos": 0,
+          "tecnica": "Ayuda no solicitada",
+          "intencion": "Ayuda no solicitada",
+          "intencion_id": "PR-010-DESAHOGO-B-INT",
+          "feedback": "La oferta nace de una buena intención. Acaba de decirte que solo quería hablar. Evita agregar una tarea o involucrar a terceros.",
+          "transiciones": [
+            {
+              "id": "PR-010-DESAHOGO-B-T1",
+              "si": "*",
+              "destino": "PR-010-FIN-DISTANCIA",
+              "replica_final": "Prefiero que cambiemos de tema, Álvaro."
+            }
+          ],
+          "conocimientos": []
+        },
+        {
+          "id": "PR-010-DESAHOGO-C",
+          "texto": "Gracias por contármelo, Martín. Tengo tiempo. ¿Nos quedamos un rato más?",
+          "puntos": 2,
+          "tecnica": "Presencia",
+          "intencion": "Presencia",
+          "intencion_id": "PR-010-DESAHOGO-C-INT",
+          "feedback": "Respetas su pedido con una acción inmediata. No registras seguimiento comercial ni insistes en buscar una oportunidad.",
+          "transiciones": [
+            {
+              "id": "PR-010-DESAHOGO-C-T1",
+              "si": "*",
+              "destino": "PR-010-FIN-ESCUCHA",
+              "replica_final": "Gracias, Álvaro. Me hacía falta hablar de esto con alguien."
+            }
+          ],
+          "conocimientos": []
+        }
+      ],
+      "editorial": {
+        "estado": "en_revision",
+        "nota": "Borrador para ensayo. Los requisitos de la modalidad citada son históricos. Comprobar vigencia antes de usarlos comercialmente."
+      },
+      "fuentes": [
+        "ME",
+        "S"
+      ],
+      "emocion": "Vulnerabilidad",
+      "emocion_id": "PR-010-DESAHOGO-EMO",
+      "gesto": "Esboza una sonrisa y niega con la cabeza.",
+      "gesto_id": "PR-010-DESAHOGO-GES",
+      "intensidad": 2
+    },
+    "PR-010-HORAS": {
+      "id": "PR-010-HORAS",
+      "titulo": "Explorar disponibilidad real",
+      "competencia": "Explorar disponibilidad real",
+      "intervencion": "Algo más sí lo he pensado, pero no tengo una tarde libre. ¿Qué tendría que hacer yo en ese equipo?",
+      "intencion": "Evaluar el esfuerzo",
+      "intencion_id": "PR-010-HORAS-INT",
+      "opciones": [
+        {
+          "id": "PR-010-HORAS-A",
+          "texto": "Hablarías con posibles clientes, explicarías los productos digitales y harías seguimiento. Eso lleva tiempo. ¿Quieres que veamos un ejemplo de una semana y tú decides si te cabe?",
+          "puntos": 2,
+          "tecnica": "Explicar tareas y pedir permiso",
+          "intencion": "Explicar tareas y pedir permiso",
+          "intencion_id": "PR-010-HORAS-A-INT",
+          "feedback": "Describes el trabajo sin estimar horas que desconoces. Una revisión breve permite evaluar la carga antes de asumir compromisos.",
+          "transiciones": [
+            {
+              "id": "PR-010-HORAS-A-T1",
+              "si": "*",
+              "destino": "PR-010-AGENDA"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "SAI-001",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "id": "PR-010-HORAS-B",
+          "texto": "Yo empezaría por escuchar una presentación desde casa. Después podemos pensar qué parte del trabajo podrías hacer en tus ratos libres.",
+          "puntos": 0,
+          "tecnica": "Minimizar el esfuerzo",
+          "intencion": "Minimizar el esfuerzo",
+          "intencion_id": "PR-010-HORAS-B-INT",
+          "feedback": "El tiempo para escuchar una charla no mide la dedicación posterior. Responde primero qué actividades tendría que asumir.",
+          "transiciones": [
+            {
+              "id": "PR-010-HORAS-B-T1",
+              "si": "*",
+              "destino": "PR-010-LIMITE"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "SAI-001",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "id": "PR-010-HORAS-C",
+          "texto": "La parte comercial incluye presentar productos digitales y dar seguimiento a los interesados. ¿Prefieres que te escriba cómo organizo esas tareas durante la semana?",
+          "puntos": 1,
+          "tecnica": "Explicación por escrito",
+          "intencion": "Explicación por escrito",
+          "intencion_id": "PR-010-HORAS-C-INT",
+          "feedback": "Ofreces una vía de poco esfuerzo. Señala que tu agenda es un ejemplo y pregunta qué horario necesita proteger.",
+          "transiciones": [
+            {
+              "id": "PR-010-HORAS-C-T1",
+              "si": "*",
+              "destino": "PR-010-MENSAJE"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "SAI-001",
+              "version": 1
+            }
+          ]
+        }
+      ],
+      "editorial": {
+        "estado": "en_revision",
+        "nota": "Borrador para ensayo. Los requisitos de la modalidad citada son históricos. Comprobar vigencia antes de usarlos comercialmente."
+      },
+      "fuentes": [
+        "ME",
+        "S"
+      ],
+      "emocion": "Duda",
+      "emocion_id": "PR-010-HORAS-EMO",
+      "gesto": "Consulta la hora.",
+      "gesto_id": "PR-010-HORAS-GES",
+      "intensidad": 2
+    },
+    "PR-010-TIEMPO": {
+      "id": "PR-010-TIEMPO",
+      "titulo": "Distinguir interés de disponibilidad",
+      "competencia": "Distinguir interés de disponibilidad",
+      "intervencion": "Después de cerrar quiero estar con mi familia. Si para vender hay que pasar la noche escribiendo mensajes, no me sirve.",
+      "intencion": "Proteger tiempo familiar",
+      "intencion_id": "PR-010-TIEMPO-INT",
+      "opciones": [
+        {
+          "id": "PR-010-TIEMPO-A",
+          "texto": "En mi caso preparo los mensajes durante el día. ¿Quieres que te envíe un ejemplo de cómo organizo las conversaciones y el seguimiento?",
+          "puntos": 1,
+          "tecnica": "Ejemplo personal",
+          "intencion": "Ejemplo personal",
+          "intencion_id": "PR-010-TIEMPO-A-INT",
+          "feedback": "Muestras una posibilidad sin atribuirle tu disponibilidad. Falta explorar si él tiene algún bloque de tiempo durante el día.",
+          "transiciones": [
+            {
+              "id": "PR-010-TIEMPO-A-T1",
+              "si": "*",
+              "destino": "PR-010-MENSAJE"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "SAI-001",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "id": "PR-010-TIEMPO-B",
+          "texto": "Entonces descartemos las noches. Vender y atender consultas lleva tiempo. ¿Te serviría revisar una semana de trabajo conmigo para ver si hay algún horario que te funcione?",
+          "puntos": 2,
+          "tecnica": "Calificar por tiempo",
+          "intencion": "Calificar por tiempo",
+          "intencion_id": "PR-010-TIEMPO-B-INT",
+          "feedback": "Diferencias una limitación de horario de una negativa. El propósito de la cita es comprobar si la actividad cabe en su vida.",
+          "transiciones": [
+            {
+              "id": "PR-010-TIEMPO-B-T1",
+              "si": "*",
+              "destino": "PR-010-AGENDA"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "SAI-001",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "id": "PR-010-TIEMPO-C",
+          "texto": "Podemos hacer la presentación al mediodía, antes de que abras. ¿Te vendría bien el lunes o el martes?",
+          "puntos": 0,
+          "tecnica": "Resolver el horario equivocado",
+          "intencion": "Resolver el horario equivocado",
+          "intencion_id": "PR-010-TIEMPO-C-INT",
+          "feedback": "Resuelves el horario de la cita y dejas pendiente el horario de trabajo. El cierre por alternativas requiere acuerdo previo.",
+          "transiciones": [
+            {
+              "id": "PR-010-TIEMPO-C-T1",
+              "si": "*",
+              "destino": "PR-010-LIMITE"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "SAI-001",
+              "version": 1
+            }
+          ]
+        }
+      ],
+      "editorial": {
+        "estado": "en_revision",
+        "nota": "Borrador para ensayo. Los requisitos de la modalidad citada son históricos. Comprobar vigencia antes de usarlos comercialmente."
+      },
+      "fuentes": [
+        "ME",
+        "S"
+      ],
+      "emocion": "Reserva",
+      "emocion_id": "PR-010-TIEMPO-EMO",
+      "gesto": "Hace un gesto hacia el reloj.",
+      "gesto_id": "PR-010-TIEMPO-GES",
+      "intensidad": 2
+    },
+    "PR-010-FRENO": {
+      "id": "PR-010-FRENO",
+      "titulo": "Recuperar confianza",
+      "competencia": "Recuperar confianza",
+      "intervencion": "Un momento. Antes de seguir, dime algo claro. ¿Para participar tendría que poner dinero?",
+      "intencion": "Pedir claridad antes de avanzar",
+      "intencion_id": "PR-010-FRENO-INT",
+      "opciones": [
+        {
+          "id": "PR-010-FRENO-A",
+          "texto": "Sí, en la modalidad de Gain Matrix que conozco se compra un NFT y hay requisitos de invitación. Hablar conmigo es gratis. No tengo el precio actualizado. ¿Quieres las condiciones por escrito?",
+          "puntos": 2,
+          "tecnica": "Responder y delimitar",
+          "intencion": "Responder y delimitar",
+          "intencion_id": "PR-010-FRENO-A-INT",
+          "feedback": "Repara la omisión con una respuesta directa. Distingue la conversación de la participación y no conviertas una cifra antigua en precio vigente.",
+          "transiciones": [
+            {
+              "id": "PR-010-FRENO-A-T1",
+              "si": "*",
+              "destino": "PR-010-FICHA"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "SAI-002",
+              "version": 1
+            },
+            {
+              "id": "SAI-003",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "id": "PR-010-FRENO-B",
+          "texto": "En Gain Matrix se compra un coleccionable digital. Yo te explicaría primero qué recibes por esa compra y cuánto cuesta antes de que tomes una decisión.",
+          "puntos": 1,
+          "tecnica": "Aclaración parcial",
+          "intencion": "Aclaración parcial",
+          "intencion_id": "PR-010-FRENO-B-INT",
+          "feedback": "Aclara la compra. También hay condiciones de invitación relevantes para quien evalúa los incentivos. Adelántalas sin esperar que las descubra.",
+          "transiciones": [
+            {
+              "id": "PR-010-FRENO-B-T1",
+              "si": "*",
+              "destino": "PR-010-QUIEN"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "SAI-002",
+              "version": 1
+            },
+            {
+              "id": "SAI-003",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "id": "PR-010-FRENO-C",
+          "texto": "Depende de la modalidad que elijas. Si me dices primero qué buscas, puedo explicarte cuál se acerca más a lo que tienes en mente.",
+          "puntos": 0,
+          "tecnica": "Diferir la respuesta",
+          "intencion": "Diferir la respuesta",
+          "intencion_id": "PR-010-FRENO-C-INT",
+          "feedback": "La distinción entre modalidades existe, pero ya puedes dar un ejemplo concreto. Evitar por segunda vez el costo erosiona la confianza.",
+          "transiciones": [
+            {
+              "id": "PR-010-FRENO-C-T1",
+              "si": "*",
+              "destino": "PR-010-LIMITE"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "SAI-002",
+              "version": 1
+            },
+            {
+              "id": "SAI-003",
+              "version": 1
+            }
+          ]
+        }
+      ],
+      "editorial": {
+        "estado": "en_revision",
+        "nota": "Borrador para ensayo. Los requisitos de la modalidad citada son históricos. Comprobar vigencia antes de usarlos comercialmente."
+      },
+      "fuentes": [
+        "ME",
+        "S",
+        "GM"
+      ],
+      "emocion": "Desconfianza",
+      "emocion_id": "PR-010-FRENO-EMO",
+      "gesto": "Levanta una mano.",
+      "gesto_id": "PR-010-FRENO-GES",
+      "intensidad": 3
+    },
+    "PR-010-COSTO": {
+      "id": "PR-010-COSTO",
+      "titulo": "Hablar de costos y riesgo",
+      "competencia": "Hablar de costos y riesgo",
+      "intervencion": "¿Cuánto cuesta ese NFT? Y si no vendo nada, ¿recupero lo que pagué?",
+      "intencion": "Conocer el desembolso",
+      "intencion_id": "PR-010-COSTO-INT",
+      "opciones": [
+        {
+          "id": "PR-010-COSTO-A",
+          "texto": "No tengo una cotización vigente ni puedo asegurarte que recuperes el dinero. Puedo mostrarte qué incluye el producto y luego revisar cómo se obtienen puntos.",
+          "puntos": 1,
+          "tecnica": "Transparencia parcial",
+          "intencion": "Transparencia parcial",
+          "intencion_id": "PR-010-COSTO-A-INT",
+          "feedback": "Respondes ambas preguntas. Para alguien que ya evalúa una pérdida, anticipa la condición de invitación y ofrece documentación verificable.",
+          "transiciones": [
+            {
+              "id": "PR-010-COSTO-A-T1",
+              "si": "*",
+              "destino": "PR-010-QUIEN"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "SAI-002",
+              "version": 1
+            },
+            {
+              "id": "SAI-003",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "id": "PR-010-COSTO-B",
+          "texto": "El precio tengo que verificarlo. Primero te mostraría lo que incluye el coleccionable para que puedas decidir si te interesa tenerlo aunque no vendas nada.",
+          "puntos": 0,
+          "tecnica": "Sustituir costo por valor",
+          "intencion": "Sustituir costo por valor",
+          "intencion_id": "PR-010-COSTO-B-INT",
+          "feedback": "Evaluar el producto por sí mismo es razonable. La pregunta sobre recuperar el dinero sigue sin respuesta. Dilo explícitamente.",
+          "transiciones": [
+            {
+              "id": "PR-010-COSTO-B-T1",
+              "si": "*",
+              "destino": "PR-010-LIMITE"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "SAI-002",
+              "version": 1
+            },
+            {
+              "id": "SAI-003",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "id": "PR-010-COSTO-C",
+          "texto": "No tengo el precio vigente y no puedo garantizar que recuperes la compra. En el ejemplo que conozco, comprar tampoco basta para obtener puntos. ¿Quieres que te envíe el costo total y los requisitos por escrito?",
+          "puntos": 2,
+          "tecnica": "Explicitar incertidumbre",
+          "intencion": "Explicitar incertidumbre",
+          "intencion_id": "PR-010-COSTO-C-INT",
+          "feedback": "El límite documental queda claro. Verifica precio, gastos y requisitos antes del envío. No deduzcas reglas de reembolso de una explicación comercial.",
+          "transiciones": [
+            {
+              "id": "PR-010-COSTO-C-T1",
+              "si": "*",
+              "destino": "PR-010-FICHA"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "SAI-002",
+              "version": 1
+            },
+            {
+              "id": "SAI-003",
+              "version": 1
+            }
+          ]
+        }
+      ],
+      "editorial": {
+        "estado": "en_revision",
+        "nota": "Borrador para ensayo. Los requisitos de la modalidad citada son históricos. Comprobar vigencia antes de usarlos comercialmente."
+      },
+      "fuentes": [
+        "ME",
+        "S",
+        "GM"
+      ],
+      "emocion": "Cautela",
+      "emocion_id": "PR-010-COSTO-EMO",
+      "gesto": "Saca una libreta.",
+      "gesto_id": "PR-010-COSTO-GES",
+      "intensidad": 2
+    },
+    "PR-010-RED": {
+      "id": "PR-010-RED",
+      "titulo": "Examinar una objeción de fondo",
+      "competencia": "Examinar una objeción de fondo",
+      "intervencion": "Me dijeron que con dos personas recuperaba todo. ¿Y si nadie acepta? ¿Esto es una pirámide?",
+      "intencion": "Entender la dependencia de invitaciones",
+      "intencion_id": "PR-010-RED-INT",
+      "opciones": [
+        {
+          "id": "PR-010-RED-A",
+          "texto": "Hay un producto concreto, un NFT de ciudad. Yo empezaría por ver si te interesa ese producto, incluso si nunca invitas a nadie.",
+          "puntos": 0,
+          "tecnica": "Argumento de producto",
+          "intencion": "Argumento de producto",
+          "intencion_id": "PR-010-RED-A-INT",
+          "feedback": "La existencia de un producto por sí sola no resuelve la objeción. Falta explicar qué condición queda sin cumplir si nadie compra.",
+          "transiciones": [
+            {
+              "id": "PR-010-RED-A-T1",
+              "si": "*",
+              "destino": "PR-010-LIMITE"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "SAI-002",
+              "version": 1
+            },
+            {
+              "id": "SAI-003",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "id": "PR-010-RED-B",
+          "texto": "Si nadie compra por tu invitación, te falta un requisito para optar a puntos. Invitar a dos compradores tampoco garantiza recuperar dinero. No puedo clasificar el modelo con esos datos. ¿Revisamos de dónde salen los incentivos?",
+          "puntos": 2,
+          "tecnica": "Responder el supuesto difícil",
+          "intencion": "Responder el supuesto difícil",
+          "intencion_id": "PR-010-RED-B-INT",
+          "feedback": "Responde qué pasa sin incorporaciones. Evita emitir un veredicto legal sin sustento. Verifica qué pagos dependen de compras, ventas o invitaciones y qué ocurre sin nuevos participantes.",
+          "transiciones": [
+            {
+              "id": "PR-010-RED-B-T1",
+              "si": "*",
+              "destino": "PR-010-FICHA"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "SAI-002",
+              "version": 1
+            },
+            {
+              "id": "SAI-003",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "id": "PR-010-RED-C",
+          "texto": "No puedo asegurarte que recuperes la compra ni clasificar el modelo solo con esta conversación. ¿Quieres que revisemos las reglas de la matriz y el origen de los pagos?",
+          "puntos": 1,
+          "tecnica": "Pedir evidencia",
+          "intencion": "Pedir evidencia",
+          "intencion_id": "PR-010-RED-C-INT",
+          "feedback": "Evitas una garantía y una clasificación improvisada. Responde también a su pregunta concreta sobre qué pasa cuando nadie acepta.",
+          "transiciones": [
+            {
+              "id": "PR-010-RED-C-T1",
+              "si": "*",
+              "destino": "PR-010-QUIEN"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "SAI-002",
+              "version": 1
+            },
+            {
+              "id": "SAI-003",
+              "version": 1
+            }
+          ]
+        }
+      ],
+      "editorial": {
+        "estado": "en_revision",
+        "nota": "Borrador para ensayo. Los requisitos de la modalidad citada son históricos. Comprobar vigencia antes de usarlos comercialmente."
+      },
+      "fuentes": [
+        "ME",
+        "S",
+        "GM"
+      ],
+      "emocion": "Desconfianza",
+      "emocion_id": "PR-010-RED-EMO",
+      "gesto": "Se inclina hacia delante.",
+      "gesto_id": "PR-010-RED-GES",
+      "intensidad": 3
+    },
+    "PR-010-AGENDA": {
+      "id": "PR-010-AGENDA",
+      "titulo": "Concretar con alternativas",
+      "competencia": "Concretar con alternativas",
+      "intervencion": "Sí, veamos esa semana de trabajo. Tengo quince minutos antes de abrir. ¿Cuándo podríamos hablar?",
+      "intencion": "Encontrar un espacio breve",
+      "intencion_id": "PR-010-AGENDA-INT",
+      "opciones": [
+        {
+          "id": "PR-010-AGENDA-A",
+          "texto": "Con quince minutos nos alcanza para revisar las tareas. ¿Te queda mejor el lunes o el martes antes de abrir?",
+          "puntos": 2,
+          "tecnica": "Cierre progresivo",
+          "intencion": "Cierre progresivo",
+          "intencion_id": "PR-010-AGENDA-A-INT",
+          "feedback": "Aceptó el propósito y fijó la franja. Ofrece dos días y conserva el horario que ya indicó. Volver a preguntar mañana o tarde sería redundante.",
+          "transiciones": [
+            {
+              "id": "PR-010-AGENDA-A-T1",
+              "si": "*",
+              "destino": "PR-010-MARTES"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "SAI-001",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "id": "PR-010-AGENDA-B",
+          "texto": "¿Te funciona el lunes a las diez por Zoom? Te muestro cómo distribuyo las conversaciones y el seguimiento en la semana.",
+          "puntos": 1,
+          "tecnica": "Propuesta concreta",
+          "intencion": "Propuesta concreta",
+          "intencion_id": "PR-010-AGENDA-B-INT",
+          "feedback": "La propuesta es clara y permite decidir rápido. Un segundo día facilitaría la coordinación si el lunes está ocupado.",
+          "transiciones": [
+            {
+              "id": "PR-010-AGENDA-B-T1",
+              "si": "*",
+              "destino": "PR-010-TENTATIVA"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "SAI-001",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "id": "PR-010-AGENDA-C",
+          "texto": "El martes tengo una presentación de media hora por Zoom antes de que abras. ¿Te interesaría sumarte a la primera parte?",
+          "puntos": 0,
+          "tecnica": "Ampliación de agenda",
+          "intencion": "Ampliación de agenda",
+          "intencion_id": "PR-010-AGENDA-C-INT",
+          "feedback": "La sesión general puede parecer eficiente. Le ofreciste revisar su disponibilidad y solo tiene quince minutos. Conserva el propósito y la duración.",
+          "transiciones": [
+            {
+              "id": "PR-010-AGENDA-C-T1",
+              "si": "*",
+              "destino": "PR-010-AMPLIA"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "SAI-001",
+              "version": 1
+            }
+          ]
+        }
+      ],
+      "editorial": {
+        "estado": "en_revision",
+        "nota": "Borrador para ensayo. Los requisitos de la modalidad citada son históricos. Comprobar vigencia antes de usarlos comercialmente."
+      },
+      "fuentes": [
+        "ME",
+        "S"
+      ],
+      "emocion": "Interés",
+      "emocion_id": "PR-010-AGENDA-EMO",
+      "gesto": "Abre el calendario.",
+      "gesto_id": "PR-010-AGENDA-GES",
+      "intensidad": 2
+    },
+    "PR-010-MARTES": {
+      "id": "PR-010-MARTES",
+      "titulo": "Confirmar hora y lugar",
+      "competencia": "Confirmar hora y lugar",
+      "intervencion": "El martes. Puedo a las nueve o a las diez. A las diez y cuarto ya tengo que abrir. ¿Aquí o por Zoom?",
+      "intencion": "Precisar las condiciones",
+      "intencion_id": "PR-010-MARTES-INT",
+      "opciones": [
+        {
+          "id": "PR-010-MARTES-A",
+          "texto": "El martes a las nueve me queda muy bien. Te envío un recordatorio para que terminemos con tiempo antes de abrir.",
+          "puntos": 1,
+          "tecnica": "Confirmación incompleta",
+          "intencion": "Confirmación incompleta",
+          "intencion_id": "PR-010-MARTES-A-INT",
+          "feedback": "Elegiste la hora con mayor margen y olvidaste responder dónde. Confirma el canal en la misma frase.",
+          "transiciones": [
+            {
+              "id": "PR-010-MARTES-A-T1",
+              "si": "*",
+              "destino": "PR-010-FIN-PARCIAL",
+              "replica_final": "Dejémoslo tentativo. Quiero tener todos los detalles antes de anotarlo."
+            }
+          ],
+          "conocimientos": []
+        },
+        {
+          "id": "PR-010-MARTES-B",
+          "texto": "El martes puedo acercarme al café. Esa mañana te escribo y vemos cuál de las dos horas queda mejor.",
+          "puntos": 0,
+          "tecnica": "Mantener flexibilidad",
+          "intencion": "Mantener flexibilidad",
+          "intencion_id": "PR-010-MARTES-B-INT",
+          "feedback": "Martín acaba de ofrecer dos horarios firmes. Aplazar la elección crea otra coordinación y deja sin reservar el espacio.",
+          "transiciones": [
+            {
+              "id": "PR-010-MARTES-B-T1",
+              "si": "*",
+              "destino": "PR-010-FIN-PENDIENTE",
+              "replica_final": "Entonces todavía no lo anoto. Ya veremos."
+            }
+          ],
+          "conocimientos": []
+        },
+        {
+          "id": "PR-010-MARTES-C",
+          "texto": "El martes a las nueve aquí en tu cafetería, hasta las nueve y cuarto. Traigo mi agenda de ejemplo. ¿Lo dejamos así?",
+          "puntos": 2,
+          "tecnica": "Confirmación bilateral",
+          "intencion": "Confirmación bilateral",
+          "intencion_id": "PR-010-MARTES-C-INT",
+          "feedback": "Eliges la hora que deja margen antes de abrir, confirmas lugar, duración y objetivo. La respuesta de Martín completa el acuerdo.",
+          "transiciones": [
+            {
+              "id": "PR-010-MARTES-C-T1",
+              "si": "*",
+              "destino": "PR-010-FIN-CITA",
+              "replica_final": "Perfecto. El martes a las nueve aquí en mi cafetería. Tenemos quince minutos."
+            }
+          ],
+          "conocimientos": []
+        }
+      ],
+      "editorial": {
+        "estado": "en_revision",
+        "nota": "Borrador para ensayo. Los requisitos de la modalidad citada son históricos. Comprobar vigencia antes de usarlos comercialmente."
+      },
+      "fuentes": [
+        "ME",
+        "S"
+      ],
+      "emocion": "Disposición",
+      "emocion_id": "PR-010-MARTES-EMO",
+      "gesto": "Apunta al martes en la pantalla.",
+      "gesto_id": "PR-010-MARTES-GES",
+      "intensidad": 2
+    },
+    "PR-010-TENTATIVA": {
+      "id": "PR-010-TENTATIVA",
+      "titulo": "Negociar un ajuste",
+      "competencia": "Negociar un ajuste",
+      "intervencion": "El lunes recibo mercancía. El martes a las nueve por Zoom sí podría. ¿Te sirve?",
+      "intencion": "Ofrecer otra fecha",
+      "intencion_id": "PR-010-TENTATIVA-INT",
+      "opciones": [
+        {
+          "id": "PR-010-TENTATIVA-A",
+          "texto": "Perfecto. Martes de nueve a nueve y cuarto por Zoom para revisar las tareas. Te envío el enlace ahora. ¿De acuerdo?",
+          "puntos": 2,
+          "tecnica": "Confirmar el cambio",
+          "intencion": "Confirmar el cambio",
+          "intencion_id": "PR-010-TENTATIVA-A-INT",
+          "feedback": "La contrapropuesta ya incluye día, hora y canal. Confirma y asume el envío del enlace en vez de abrir otra negociación.",
+          "transiciones": [
+            {
+              "id": "PR-010-TENTATIVA-A-T1",
+              "si": "*",
+              "destino": "PR-010-FIN-ZOOM",
+              "replica_final": "De acuerdo. Martes a las nueve por Zoom. Espero el enlace."
+            }
+          ],
+          "conocimientos": []
+        },
+        {
+          "id": "PR-010-TENTATIVA-B",
+          "texto": "El martes podría ser. ¿Quieres que ese día revisemos si nos conviene reunirnos en el café o conectarnos?",
+          "puntos": 0,
+          "tecnica": "Reabrir la agenda",
+          "intencion": "Reabrir la agenda",
+          "intencion_id": "PR-010-TENTATIVA-B-INT",
+          "feedback": "La flexibilidad adicional desarma una propuesta aceptable. Si puedes asistir, cierra los detalles que ya ofreció.",
+          "transiciones": [
+            {
+              "id": "PR-010-TENTATIVA-B-T1",
+              "si": "*",
+              "destino": "PR-010-FIN-PENDIENTE",
+              "replica_final": "Entonces todavía no lo anoto. Ya veremos."
+            }
+          ],
+          "conocimientos": []
+        },
+        {
+          "id": "PR-010-TENTATIVA-C",
+          "texto": "Sí, el martes a las nueve. Aprovecho para explicarte también el resto del proyecto si nos queda tiempo.",
+          "puntos": 1,
+          "tecnica": "Aceptar sin precisar",
+          "intencion": "Aceptar sin precisar",
+          "intencion_id": "PR-010-TENTATIVA-C-INT",
+          "feedback": "Aceptas el cambio, aunque amplías el alcance sin confirmar el canal ni quién enviará el enlace. Mantén los quince minutos.",
+          "transiciones": [
+            {
+              "id": "PR-010-TENTATIVA-C-T1",
+              "si": "*",
+              "destino": "PR-010-FIN-PARCIAL",
+              "replica_final": "Dejémoslo tentativo. Quiero tener todos los detalles antes de anotarlo."
+            }
+          ],
+          "conocimientos": []
+        }
+      ],
+      "editorial": {
+        "estado": "en_revision",
+        "nota": "Borrador para ensayo. Los requisitos de la modalidad citada son históricos. Comprobar vigencia antes de usarlos comercialmente."
+      },
+      "fuentes": [
+        "ME",
+        "S"
+      ],
+      "emocion": "Interés",
+      "emocion_id": "PR-010-TENTATIVA-EMO",
+      "gesto": "Desliza el calendario un día.",
+      "gesto_id": "PR-010-TENTATIVA-GES",
+      "intensidad": 2
+    },
+    "PR-010-AMPLIA": {
+      "id": "PR-010-AMPLIA",
+      "titulo": "Rectificar el alcance",
+      "competencia": "Rectificar el alcance",
+      "intervencion": "Quince minutos, Álvaro. Solo quiero ver qué tendría que hacer. El martes a las nueve puedo pasar por aquí.",
+      "intencion": "Reafirmar la condición de tiempo",
+      "intencion_id": "PR-010-AMPLIA-INT",
+      "opciones": [
+        {
+          "id": "PR-010-AMPLIA-A",
+          "texto": "Tal vez te resulte más práctico que te pase la grabación y me digas después en qué momento la comentamos.",
+          "puntos": 0,
+          "tecnica": "Cambiar el formato",
+          "intencion": "Cambiar el formato",
+          "intencion_id": "PR-010-AMPLIA-A-INT",
+          "feedback": "Ofreció una cita concreta. Mandar una grabación le entrega la tarea de buscar la información que tú ofreciste seleccionar.",
+          "transiciones": [
+            {
+              "id": "PR-010-AMPLIA-A-T1",
+              "si": "*",
+              "destino": "PR-010-FIN-PENDIENTE",
+              "replica_final": "Entonces todavía no lo anoto. Ya veremos."
+            }
+          ],
+          "conocimientos": []
+        },
+        {
+          "id": "PR-010-AMPLIA-B",
+          "texto": "Me extendí, disculpa. Martes de nueve a nueve y cuarto aquí en tu cafetería. Revisamos solo las tareas de la semana. ¿Te parece?",
+          "puntos": 2,
+          "tecnica": "Reparar y reconfirmar",
+          "intencion": "Reparar y reconfirmar",
+          "intencion_id": "PR-010-AMPLIA-B-INT",
+          "feedback": "Reparas el cambio de alcance con una conducta verificable. La cita se conserva porque aceptas su límite.",
+          "transiciones": [
+            {
+              "id": "PR-010-AMPLIA-B-T1",
+              "si": "*",
+              "destino": "PR-010-FIN-CITA",
+              "replica_final": "Perfecto. El martes a las nueve aquí en mi cafetería. Tenemos quince minutos."
+            }
+          ],
+          "conocimientos": []
+        },
+        {
+          "id": "PR-010-AMPLIA-C",
+          "texto": "De acuerdo, hagamos solo quince minutos el martes. Voy a preparar un ejemplo corto para que lo podamos ver juntos.",
+          "puntos": 1,
+          "tecnica": "Aceptar el límite",
+          "intencion": "Aceptar el límite",
+          "intencion_id": "PR-010-AMPLIA-C-INT",
+          "feedback": "Recuperas el objetivo. Repite hora y lugar para que quede claro que aceptaste su contrapropuesta completa.",
+          "transiciones": [
+            {
+              "id": "PR-010-AMPLIA-C-T1",
+              "si": "*",
+              "destino": "PR-010-FIN-PARCIAL",
+              "replica_final": "Dejémoslo tentativo. Quiero tener todos los detalles antes de anotarlo."
+            }
+          ],
+          "conocimientos": []
+        }
+      ],
+      "editorial": {
+        "estado": "en_revision",
+        "nota": "Borrador para ensayo. Los requisitos de la modalidad citada son históricos. Comprobar vigencia antes de usarlos comercialmente."
+      },
+      "fuentes": [
+        "ME",
+        "S"
+      ],
+      "emocion": "Impaciencia",
+      "emocion_id": "PR-010-AMPLIA-EMO",
+      "gesto": "Cierra el calendario a medias.",
+      "gesto_id": "PR-010-AMPLIA-GES",
+      "intensidad": 2
+    },
+    "PR-010-MENSAJE": {
+      "id": "PR-010-MENSAJE",
+      "titulo": "Acordar un contacto breve",
+      "competencia": "Acordar un contacto breve",
+      "intervencion": "Sí, envíame por WhatsApp un ejemplo de tu semana. Mañana después de las cinco puedo leerlo. Por ahora prefiero no reunirnos.",
+      "intencion": "Evitar una reunión innecesaria",
+      "intencion_id": "PR-010-MENSAJE-INT",
+      "opciones": [
+        {
+          "id": "PR-010-MENSAJE-A",
+          "texto": "Claro, te paso por WhatsApp un ejemplo de mis tareas y tú me dices si quieres que lo comentemos.",
+          "puntos": 1,
+          "tecnica": "Entrega sin hora",
+          "intencion": "Entrega sin hora",
+          "intencion_id": "PR-010-MENSAJE-A-INT",
+          "feedback": "Respetas su iniciativa. Aprovecha la franja indicada para precisar cuándo enviarás el mensaje.",
+          "transiciones": [
+            {
+              "id": "PR-010-MENSAJE-A-T1",
+              "si": "*",
+              "destino": "PR-010-FIN-ENVIO",
+              "replica_final": "Sí, envíamelo por WhatsApp. Yo te escribo después de leerlo."
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "SAI-001",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "id": "PR-010-MENSAJE-B",
+          "texto": "Mañana a las cinco y media te envío por WhatsApp las tareas y cuánto tiempo me llevan a mí. Si te interesa, me escribes tú. ¿Así te sirve?",
+          "puntos": 2,
+          "tecnica": "Seguimiento consentido",
+          "intencion": "Seguimiento consentido",
+          "intencion_id": "PR-010-MENSAJE-B-INT",
+          "feedback": "Acuerdas contenido, canal y hora. Dejas explícito que el ejemplo es personal y que el siguiente contacto depende de Martín.",
+          "transiciones": [
+            {
+              "id": "PR-010-MENSAJE-B-T1",
+              "si": "*",
+              "destino": "PR-010-FIN-SEMANA",
+              "replica_final": "Sí, mañana a las cinco y media por WhatsApp. Me interesa ver cuánto tiempo te lleva."
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "SAI-001",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "id": "PR-010-MENSAJE-C",
+          "texto": "Te lo mando mañana a las cinco y media. ¿Te parece si te llamo a las seis para ver qué dudas te quedaron?",
+          "puntos": 0,
+          "tecnica": "Extender el permiso",
+          "intencion": "Extender el permiso",
+          "intencion_id": "PR-010-MENSAJE-C-INT",
+          "feedback": "Pedir permiso es mejor que llamar por sorpresa. Aun así, acaba de limitar el contacto a un mensaje y apenas le das tiempo para leer.",
+          "transiciones": [
+            {
+              "id": "PR-010-MENSAJE-C-T1",
+              "si": "*",
+              "destino": "PR-010-FIN-SOLO",
+              "replica_final": "Solo el mensaje, por favor. Yo te aviso si quiero hablar."
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "SAI-001",
+              "version": 1
+            }
+          ]
+        }
+      ],
+      "editorial": {
+        "estado": "en_revision",
+        "nota": "Borrador para ensayo. Los requisitos de la modalidad citada son históricos. Comprobar vigencia antes de usarlos comercialmente."
+      },
+      "fuentes": [
+        "ME",
+        "S"
+      ],
+      "emocion": "Alivio",
+      "emocion_id": "PR-010-MENSAJE-EMO",
+      "gesto": "Toma el teléfono y abre WhatsApp.",
+      "gesto_id": "PR-010-MENSAJE-GES",
+      "intensidad": 1
+    },
+    "PR-010-FICHA": {
+      "id": "PR-010-FICHA",
+      "titulo": "Acordar evidencia antes de avanzar",
+      "competencia": "Acordar evidencia antes de avanzar",
+      "intervencion": "Sí, mándame por WhatsApp las reglas y el costo total. Quiero saber qué pasa si no invito a nadie. No quiero una cita todavía.",
+      "intencion": "Evitar otra compra desinformada",
+      "intencion_id": "PR-010-FICHA-INT",
+      "opciones": [
+        {
+          "id": "PR-010-FICHA-A",
+          "texto": "Sin invitados no cumples ese requisito para optar a puntos en este ejemplo. ¿Te escribo mañana a las cinco por WhatsApp con las reglas, el costo que pueda verificar y lo que siga pendiente?",
+          "puntos": 2,
+          "tecnica": "Respuesta y seguimiento",
+          "intencion": "Respuesta y seguimiento",
+          "intencion_id": "PR-010-FICHA-A-INT",
+          "feedback": "Respondes hoy lo que sabes y acuerdas cuándo informar lo demás. Si falta una fuente, comunica la ausencia a la hora acordada. El envío no autoriza una llamada.",
+          "transiciones": [
+            {
+              "id": "PR-010-FICHA-A-T1",
+              "si": "*",
+              "destino": "PR-010-FIN-FICHA",
+              "replica_final": "Sí, mañana a las cinco por WhatsApp. Si falta algún dato, dime cuál. Después decido yo."
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "SAI-002",
+              "version": 1
+            },
+            {
+              "id": "SAI-003",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "id": "PR-010-FICHA-B",
+          "texto": "Mañana te envío las reglas y el precio que encuentre. ¿Te parece si dejo reservado el martes por si después quieres revisar los números juntos?",
+          "puntos": 0,
+          "tecnica": "Añadir un compromiso",
+          "intencion": "Añadir un compromiso",
+          "intencion_id": "PR-010-FICHA-B-INT",
+          "feedback": "Una reserva tentativa también ocupa su agenda. Ya pidió posponer la cita. Responde la condición de invitación antes de cerrar.",
+          "transiciones": [
+            {
+              "id": "PR-010-FICHA-B-T1",
+              "si": "*",
+              "destino": "PR-010-FIN-SOLO",
+              "replica_final": "Solo el mensaje, por favor. Yo te aviso si quiero hablar."
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "SAI-002",
+              "version": 1
+            },
+            {
+              "id": "SAI-003",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "id": "PR-010-FICHA-C",
+          "texto": "En este ejemplo, sin invitar a dos nuevos propietarios te falta un requisito para optar a puntos. Te paso las condiciones y el costo por WhatsApp cuando los verifique.",
+          "puntos": 1,
+          "tecnica": "Entrega documentada",
+          "intencion": "Entrega documentada",
+          "intencion_id": "PR-010-FICHA-C-INT",
+          "feedback": "Resuelves la duda y respetas su canal. Falta un plazo para devolverle una respuesta, incluso si aún no consigues el precio.",
+          "transiciones": [
+            {
+              "id": "PR-010-FICHA-C-T1",
+              "si": "*",
+              "destino": "PR-010-FIN-ENVIO",
+              "replica_final": "Sí, envíamelo por WhatsApp. Yo te escribo después de leerlo."
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "SAI-002",
+              "version": 1
+            },
+            {
+              "id": "SAI-003",
+              "version": 1
+            }
+          ]
+        }
+      ],
+      "editorial": {
+        "estado": "en_revision",
+        "nota": "Borrador para ensayo. Los requisitos de la modalidad citada son históricos. Comprobar vigencia antes de usarlos comercialmente."
+      },
+      "fuentes": [
+        "ME",
+        "S",
+        "GM"
+      ],
+      "emocion": "Cautela",
+      "emocion_id": "PR-010-FICHA-EMO",
+      "gesto": "Anota dos preguntas en el teléfono.",
+      "gesto_id": "PR-010-FICHA-GES",
+      "intensidad": 2
+    },
+    "PR-010-QUIEN": {
+      "id": "PR-010-QUIEN",
+      "titulo": "Explicar el requisito de invitación",
+      "competencia": "Explicar el requisito de invitación",
+      "intervencion": "Voy a ser directo. Si nadie compra por invitación mía, ¿qué pasa con los puntos?",
+      "intencion": "Examinar el mecanismo",
+      "intencion_id": "PR-010-QUIEN-INT",
+      "opciones": [
+        {
+          "id": "PR-010-QUIEN-A",
+          "texto": "En la modalidad que revisé, sin dos nuevos propietarios invitados no cumples ese requisito para los puntos. Puedo pasarte el documento si te interesa.",
+          "puntos": 1,
+          "tecnica": "Aclarar una condición",
+          "intencion": "Aclarar una condición",
+          "intencion_id": "PR-010-QUIEN-A-INT",
+          "feedback": "La respuesta es clara. La invitación es una condición entre varias. Añade que cumplirla tampoco garantiza recuperar lo gastado y concreta la entrega.",
+          "transiciones": [
+            {
+              "id": "PR-010-QUIEN-A-T1",
+              "si": "*",
+              "destino": "PR-010-FIN-ENVIO",
+              "replica_final": "Sí, envíamelo por WhatsApp. Yo te escribo después de leerlo."
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "SAI-002",
+              "version": 1
+            },
+            {
+              "id": "SAI-003",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "id": "PR-010-QUIEN-B",
+          "texto": "En ese ejemplo te faltaría el requisito de dos nuevos propietarios invitados. También hay reglas de avance y no hay ganancias garantizadas. ¿Te envío mañana a las cinco por WhatsApp las reglas y los costos que pueda verificar?",
+          "puntos": 2,
+          "tecnica": "Precisar y verificar",
+          "intencion": "Precisar y verificar",
+          "intencion_id": "PR-010-QUIEN-B-INT",
+          "feedback": "Distingues una condición necesaria de una garantía. El ofrecimiento es verificable y permite comparar las condiciones antes de decidir.",
+          "transiciones": [
+            {
+              "id": "PR-010-QUIEN-B-T1",
+              "si": "*",
+              "destino": "PR-010-FIN-FICHA",
+              "replica_final": "Sí, mañana a las cinco por WhatsApp. Si falta algún dato, dime cuál. Después decido yo."
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "SAI-002",
+              "version": 1
+            },
+            {
+              "id": "SAI-003",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "id": "PR-010-QUIEN-C",
+          "texto": "La compra y los puntos son cosas distintas. Antes de pensar en invitar a alguien, yo revisaría si el coleccionable te interesa por sí mismo.",
+          "puntos": 0,
+          "tecnica": "Cambiar a la utilidad del producto",
+          "intencion": "Cambiar a la utilidad del producto",
+          "intencion_id": "PR-010-QUIEN-C-INT",
+          "feedback": "Es un criterio útil para valorar la compra, pero omite el efecto de no conseguir invitados. Empieza contestando su supuesto.",
+          "transiciones": [
+            {
+              "id": "PR-010-QUIEN-C-T1",
+              "si": "*",
+              "destino": "PR-010-FIN-DISTANCIA",
+              "replica_final": "Prefiero que cambiemos de tema, Álvaro."
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "SAI-002",
+              "version": 1
+            },
+            {
+              "id": "SAI-003",
+              "version": 1
+            }
+          ]
+        }
+      ],
+      "editorial": {
+        "estado": "en_revision",
+        "nota": "Borrador para ensayo. Los requisitos de la modalidad citada son históricos. Comprobar vigencia antes de usarlos comercialmente."
+      },
+      "fuentes": [
+        "ME",
+        "S",
+        "GM"
+      ],
+      "emocion": "Escepticismo",
+      "emocion_id": "PR-010-QUIEN-EMO",
+      "gesto": "Dibuja dos círculos en su libreta.",
+      "gesto_id": "PR-010-QUIEN-GES",
+      "intensidad": 2
+    },
+    "PR-010-LIMITE": {
+      "id": "PR-010-LIMITE",
+      "titulo": "Respetar una negativa",
+      "competencia": "Respetar una negativa",
+      "intervencion": "Prefiero dejarlo aquí. No quiero participar ni recibir información. ¿Podemos hablar de otra cosa?",
+      "intencion": "Cerrar la conversación comercial",
+      "intencion_id": "PR-010-LIMITE-INT",
+      "opciones": [
+        {
+          "id": "PR-010-LIMITE-A",
+          "texto": "Claro. Antes de cambiar de tema, ¿me dirías qué parte te hizo perder el interés? Me ayudaría a explicarme mejor.",
+          "puntos": 0,
+          "tecnica": "Explorar fuera de tiempo",
+          "intencion": "Explorar fuera de tiempo",
+          "intencion_id": "PR-010-LIMITE-A-INT",
+          "feedback": "Buscar feedback es útil cuando hay permiso. Aquí lo obligaría a justificar su negativa. Cierra el tema de inmediato.",
+          "transiciones": [
+            {
+              "id": "PR-010-LIMITE-A-T1",
+              "si": "*",
+              "destino": "PR-010-FIN-DISTANCIA",
+              "replica_final": "Prefiero que cambiemos de tema, Álvaro."
+            }
+          ],
+          "conocimientos": []
+        },
+        {
+          "id": "PR-010-LIMITE-B",
+          "texto": "Entendido, Martín. No te enviaré nada. Si alguna vez te da curiosidad, sabes dónde encontrarme.",
+          "puntos": 1,
+          "tecnica": "Cerrar con disponibilidad",
+          "intencion": "Cerrar con disponibilidad",
+          "intencion_id": "PR-010-LIMITE-B-INT",
+          "feedback": "Respetas el límite. La puerta abierta es innecesaria después de una petición explícita de cambiar de tema.",
+          "transiciones": [
+            {
+              "id": "PR-010-LIMITE-B-T1",
+              "si": "*",
+              "destino": "PR-010-FIN-CORDIAL",
+              "replica_final": "Gracias, Álvaro. Me alegra que nos hayamos visto."
+            }
+          ],
+          "conocimientos": []
+        },
+        {
+          "id": "PR-010-LIMITE-C",
+          "texto": "Claro, Martín. Lo dejamos aquí y no te envío nada. ¿Cómo le fue a tu hijo en el partido del sábado?",
+          "puntos": 2,
+          "tecnica": "Aceptar y cambiar de tema",
+          "intencion": "Aceptar y cambiar de tema",
+          "intencion_id": "PR-010-LIMITE-C-INT",
+          "feedback": "Confirmas el límite y vuelves a un interés compartido. No programes recordatorios comerciales ni conviertas el cambio de tema en otro intento.",
+          "transiciones": [
+            {
+              "id": "PR-010-LIMITE-C-T1",
+              "si": "*",
+              "destino": "PR-010-FIN-CAMBIO",
+              "replica_final": "¡Ganaron! Y esta vez pude estar en la tribuna."
+            }
+          ],
+          "conocimientos": []
+        }
+      ],
+      "editorial": {
+        "estado": "en_revision",
+        "nota": "Borrador para ensayo. Los requisitos de la modalidad citada son históricos. Comprobar vigencia antes de usarlos comercialmente."
+      },
+      "fuentes": [
+        "ME",
+        "S"
+      ],
+      "emocion": "Firmeza",
+      "emocion_id": "PR-010-LIMITE-EMO",
+      "gesto": "Guarda la libreta y sostiene la mirada.",
+      "gesto_id": "PR-010-LIMITE-GES",
+      "intensidad": 3
+    }
+  },
+  "desenlaces": {
+    "PR-010-FIN-ESCUCHA": {
+      "id": "PR-010-FIN-ESCUCHA",
+      "resultado": "Confianza preservada · sin contacto comercial",
+      "emocion": "Alivio",
+      "emocion_id": "PR-010-FIN-ESCUCHA-EMO",
+      "intensidad": 2,
+      "gesto": "Deja el teléfono a un lado.",
+      "gesto_id": "PR-010-FIN-ESCUCHA-GES"
+    },
+    "PR-010-FIN-CORDIAL": {
+      "id": "PR-010-FIN-CORDIAL",
+      "resultado": "Cierre cordial · sin seguimiento",
+      "emocion": "Calma",
+      "emocion_id": "PR-010-FIN-CORDIAL-EMO",
+      "intensidad": 1,
+      "gesto": "Asiente suavemente.",
+      "gesto_id": "PR-010-FIN-CORDIAL-GES"
+    },
+    "PR-010-FIN-DISTANCIA": {
+      "id": "PR-010-FIN-DISTANCIA",
+      "resultado": "Cierre con distancia · sin permiso para contactar",
+      "emocion": "Incomodidad",
+      "emocion_id": "PR-010-FIN-DISTANCIA-EMO",
+      "intensidad": 2,
+      "gesto": "Se recuesta y aparta la mirada.",
+      "gesto_id": "PR-010-FIN-DISTANCIA-GES"
+    },
+    "PR-010-FIN-CAMBIO": {
+      "id": "PR-010-FIN-CAMBIO",
+      "resultado": "Negativa respetada · sin seguimiento",
+      "emocion": "Alivio",
+      "emocion_id": "PR-010-FIN-CAMBIO-EMO",
+      "intensidad": 2,
+      "gesto": "Sonríe y recupera el contacto visual.",
+      "gesto_id": "PR-010-FIN-CAMBIO-GES"
+    },
+    "PR-010-FIN-PARCIAL": {
+      "id": "PR-010-FIN-PARCIAL",
+      "resultado": "Coordinación incompleta · falta confirmar detalles",
+      "emocion": "Reserva",
+      "emocion_id": "PR-010-FIN-PARCIAL-EMO",
+      "intensidad": 1,
+      "gesto": "Deja el calendario abierto.",
+      "gesto_id": "PR-010-FIN-PARCIAL-GES"
+    },
+    "PR-010-FIN-PENDIENTE": {
+      "id": "PR-010-FIN-PENDIENTE",
+      "resultado": "Sin reserva · coordinación pendiente",
+      "emocion": "Indecisión",
+      "emocion_id": "PR-010-FIN-PENDIENTE-EMO",
+      "intensidad": 2,
+      "gesto": "Bloquea la pantalla.",
+      "gesto_id": "PR-010-FIN-PENDIENTE-GES"
+    },
+    "PR-010-FIN-CITA": {
+      "id": "PR-010-FIN-CITA",
+      "resultado": "Reunión confirmada · martes 09:00–09:15 · cafetería de Martín",
+      "emocion": "Confianza",
+      "emocion_id": "PR-010-FIN-CITA-EMO",
+      "intensidad": 2,
+      "gesto": "Guarda la cita en el teléfono.",
+      "gesto_id": "PR-010-FIN-CITA-GES"
+    },
+    "PR-010-FIN-ZOOM": {
+      "id": "PR-010-FIN-ZOOM",
+      "resultado": "Reunión confirmada · martes 09:00–09:15 · Zoom",
+      "emocion": "Disposición",
+      "emocion_id": "PR-010-FIN-ZOOM-EMO",
+      "intensidad": 2,
+      "gesto": "Activa un recordatorio.",
+      "gesto_id": "PR-010-FIN-ZOOM-GES"
+    },
+    "PR-010-FIN-ENVIO": {
+      "id": "PR-010-FIN-ENVIO",
+      "resultado": "Envío autorizado · sin hora acordada",
+      "emocion": "Cautela",
+      "emocion_id": "PR-010-FIN-ENVIO-EMO",
+      "intensidad": 1,
+      "gesto": "Asiente y guarda el teléfono.",
+      "gesto_id": "PR-010-FIN-ENVIO-GES"
+    },
+    "PR-010-FIN-SOLO": {
+      "id": "PR-010-FIN-SOLO",
+      "resultado": "Solo envío autorizado · sin llamada ni reserva",
+      "emocion": "Firmeza",
+      "emocion_id": "PR-010-FIN-SOLO-EMO",
+      "intensidad": 2,
+      "gesto": "Niega con la cabeza.",
+      "gesto_id": "PR-010-FIN-SOLO-GES"
+    },
+    "PR-010-FIN-SEMANA": {
+      "id": "PR-010-FIN-SEMANA",
+      "resultado": "Seguimiento acordado · mañana 17:30 · WhatsApp · tareas",
+      "emocion": "Interés",
+      "emocion_id": "PR-010-FIN-SEMANA-EMO",
+      "intensidad": 2,
+      "gesto": "Anota la hora.",
+      "gesto_id": "PR-010-FIN-SEMANA-GES"
+    },
+    "PR-010-FIN-FICHA": {
+      "id": "PR-010-FIN-FICHA",
+      "resultado": "Seguimiento acordado · mañana 17:00 · WhatsApp · condiciones",
+      "emocion": "Cautela",
+      "emocion_id": "PR-010-FIN-FICHA-EMO",
+      "intensidad": 2,
+      "gesto": "Anota la hora junto a sus preguntas.",
+      "gesto_id": "PR-010-FIN-FICHA-GES"
+    }
+  }
+}

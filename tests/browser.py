@@ -8,7 +8,21 @@ with sync_playwright() as pw:
  t.on('pageerror', lambda e:errors.append(str(e)))
  t.goto(Path('updates/2026-12-11/Imperium-Revision-1112.html' if preview else 'lab/Imperium-MetaEdu.html').resolve().as_uri())
  if preview:t.get_by_text("Ensayar propuestas en MetaEdu",exact=True).click()
- assert t.locator('#stage .tile').count()==3
+ assert t.locator('#stage .tile').count()==(3 if preview else 4)
+ if not preview:
+  t.select_option('#v3','sorpresa')
+  t.locator('#stage .go').nth(3).click()
+  assert t.evaluate("Object.hasOwn(scene.variantes,mode)")
+  t.evaluate("vote(1);advance();undo();again()")
+  assert t.evaluate("selected[3]==='sorpresa' && !room.innerText.includes(scene.variantes[mode])")
+  t.evaluate("lobby()")
+  assert t.input_value('#v3')=='sorpresa'
+  for profile,route,result,points in [('abierto','BCBAC','CITA',10),('cauto','BABA','FICHA',8),('social','BBC','ESCUCHA',6),('cauto','BAAC','CAMBIO',6),('cauto','BAAA','DISTANCIA',4),('abierto','CBA','ESCUCHA',4)]:
+   t.evaluate("([p,r])=>{begin(3,p);for(let c of r){vote('ABC'.indexOf(c));advance()}}",[profile,route])
+   assert t.evaluate("phase==='end' && trail.at(-1).t.destino")==('PR-010-FIN-'+result)
+   assert t.evaluate("trail.reduce((s,x)=>s+x.a.puntos,0)")==points
+   if route=='BAAA':assert 'Revisen si ampliaron' in t.locator('#stage').inner_text()
+  t.evaluate('lobby()')
  t.locator('#stage .go').nth(1).click();t.locator('#stage .choice').nth(2).click()
  t.locator('#stage button',has_text='Comparar alternativas').click()
  assert t.locator('#stage .row').count()==3
@@ -25,7 +39,7 @@ with sync_playwright() as pw:
  t.evaluate('lobby()');t.locator('#stage button',has_text='Laboratorio editorial').click()
  assert t.evaluate("!document.body.classList.contains('room')")
  t.evaluate("home();previewChanges()" if preview else "home();lobby()")
- r=t.evaluate('''()=>{let result=[];for(let i=0;i<3;i++){let uniq=new Set(),depths={},profiles={}
+ r=t.evaluate('''()=>{let result=[];for(let i=0;i<scripts().length;i++){let uniq=new Set(),depths={},profiles={}
  for(let v of Object.keys(scripts()[i].variantes)){begin(i,v);profiles[v]=0;
  function run(){if(!nodeNow()){if(trail.length<3||trail.length>5)throw Error('turn');profiles[v]++;let key=trail.map(x=>x.a.id).join('/');if(!uniq.has(key))depths[trail.length]=(depths[trail.length]||0)+1;uniq.add(key);if(!room.querySelector('.score'))throw Error('score');return}
  if(phase!=='ask'||room.querySelectorAll('.choice').length!==3||room.querySelector('.score'))throw Error('choices')
@@ -34,7 +48,7 @@ with sync_playwright() as pw:
  result.push({id:scene.conversacion_id,profiles,depths,unique:uniq.size})}return result}''')
  for w,h in [(1280,720),(1366,768),(1920,1080),(1024,660)]:
   t.set_viewport_size(dict(width=w,height=h))
-  view=t.evaluate('''()=>{let worst=0,overflow=[];for(let i=0;i<3;i++){begin(i,'abierto');for(let k in scene.nodos){trail=k===scene.inicio?[]:[{t:{destino:k}}];ask();let s=room.querySelectorAll('.choice')[2].getBoundingClientRect().bottom;worst=Math.max(s,worst);if(s>innerHeight||room.scrollWidth>innerWidth)overflow.push(k)}}return [worst,overflow]}''')
+  view=t.evaluate('''()=>{let worst=0,overflow=[];for(let i=0;i<scripts().length;i++){begin(i,'abierto');for(let k in scene.nodos){trail=k===scene.inicio?[]:[{t:{destino:k}}];ask();let s=room.querySelectorAll('.choice')[2].getBoundingClientRect().bottom;worst=Math.max(s,worst);if(s>innerHeight||room.scrollWidth>innerWidth)overflow.push(k)}}return [worst,overflow]}''')
   assert not view[1],(w,view)
  assert not errors,errors
  print(r)

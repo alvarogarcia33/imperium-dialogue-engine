@@ -2,6 +2,10 @@
 
 Fuente central de conversaciones, conocimiento y evaluación de Imperium. La edición MetaEdu entrena prospección en 30 segundos. El motor cinematográfico mantiene sus propios recursos y su dirección audiovisual.
 
+## Nuevo ensayo · PR-010
+
+[Crear la oportunidad](conversations/drafts/PR-010.json) entrena cómo responder a una confidencia, explorar una objeción de fondo y reconocer una negativa. [Guía del instructor y rutas](docs/PR-010.md). En el laboratorio, elegir «Ya perdió dinero» para trabajar las invitaciones o «Perfil sorpresa» para descubrir la predisposición durante la conversación. Para el motor usar python tools/consume.py PR-010 --preview.
+
 ## Integración prioritaria de Juan
 
 [PR-002 · El reencuentro](conversations/drafts/PR-002.json) está disponible para ensayo con el perfil imperium.puente/0.1. La aprobación de la dirección editorial 0.4 no equivale a aprobar las tres conversaciones completas. Los cambios de la conferencia del 11 de diciembre están en revisión separada.
@@ -11,6 +15,7 @@ Fuente central de conversaciones, conocimiento y evaluación de Imperium. La edi
 | [PR-001 · Vi tu publicación](conversations/drafts/PR-001.json) | 27 | 81 | 129 | 237 |
 | [PR-002 · El reencuentro](conversations/drafts/PR-002.json) | 27 | 81 | 159 | 315 |
 | [PR-003 · Un nuevo contacto](conversations/drafts/PR-003.json) | 25 | 75 | 129 | 237 |
+| [PR-010 · Crear la oportunidad](conversations/drafts/PR-010.json) | 21 | 63 | 129 | 237 |
 
 ## Procedimiento para Codex en Cinematic Studio
 

@@ -15,8 +15,8 @@ for p in sorted(Path('conversations').glob('*/*.json'),key=lambda p:p.name):
  assert (state=='aprobado')==(p.parent.name=='approved')
  if state=='aprobado':assert all(n['editorial']['estado']=='aprobado' for n in m['nodos'].values())
  items[cid]=dict(path=p.as_posix(),status=state,version=m['version'],sha256=hashlib.sha256(p.read_bytes()).hexdigest())
- if cid in ['PR-001','PR-002','PR-003']:scripts.append(m)
-assert len(scripts)==3
+ if cid in ['PR-001','PR-002','PR-003','PR-010']:scripts.append(m)
+assert len(scripts)==4
 save('index.json',index)
 c='knowledge/Centro-MetaEdu.json'
 db=read(c)

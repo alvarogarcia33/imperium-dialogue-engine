@@ -19,6 +19,12 @@
       "status": "en_revision",
       "version": "1.0",
       "sha256": "01118aa27822fa797efbd3a0edd63a4cc512d2297fef10eb3a077b4404918e36"
+    },
+    "PR-010": {
+      "path": "conversations/drafts/PR-010.json",
+      "status": "en_revision",
+      "version": "0.1",
+      "sha256": "8650e40072c366515113110f472f8a90e9ebd2e653c8ba6cf80a3ff06e3eb949"
     }
   }
 }
