@@ -1,0 +1,63 @@
+<!doctype html><html lang=es><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Imperium · Laboratorio</title>
+<style>
+body{margin:auto;background:#f5f4ef;color:#183b42;font:17px/1.5 system-ui}header{background:#11363e;color:white;padding:20px 5%}main{max-width:940px;margin:auto;padding:20px}button,select,.file{font:inherit;padding:9px 14px;border:1px solid #9db5b5;background:white;color:#15474b;border-radius:8px;margin:4px;cursor:pointer}button:hover,.file:hover{background:#e0efec}article,aside{margin:14px 0;background:white;border-radius:12px;padding:16px}aside{background:#f4e5ca}h1,blockquote{font:normal 1.65em Georgia;margin:18px 0}h2{font-size:1.15em}textarea{font:inherit;width:100%;box-sizing:border-box;min-height:78px;border:1px solid #99acac;border-radius:6px;padding:8px;color:inherit}small{font-weight:bold;letter-spacing:.04em}.choice{display:block;text-align:left;width:100%;margin:9px 0;padding:15px}#status{color:#ffdc9b}p{margin:9px 0}summary{cursor:pointer}svg{min-width:640px;width:100%}g{cursor:pointer}label{display:inline-block}nav{margin-bottom:15px}.map{overflow:auto}hr{border:0;border-top:1px solid #ddd}
+</style>
+<header><small>IMPERIUM　/　LABORATORIO DE CONVERSACIONES</small><p><label class=file>Abrir JSON<input hidden type=file accept=".json" id=file></label><button id=exp disabled>Exportar JSON</button> <span id=status>Seleccioná el archivo de la conversación.</span></p></header>
+<main><nav hidden id=nav><button onclick="play()">Practicar</button><button onclick="graph()">Grafo</button><button onclick="review()">Revisar</button><button onclick="sources()">Fuentes y aprobación</button><button onclick="reset()">Reiniciar</button></nav><div id=panel><h1>Elegí una conversación</h1>Abrí el JSON de la misión desde tu equipo. Podés trabajar sin conexión. Exportá tus cambios antes de salir.</div></main>
+<script>
+const $=id=>document.getElementById(id),esc=v=>String(v).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'","&#39;")
+let m,N,F,v,path=[],dirty=false,current,focusId
+const tr=(a,r)=>a.transiciones.find(t=>t.si===r)||a.transiciones.find(t=>t.si==='*')
+function check(d){
+ const ok=x=>{if(!x)throw Error('Revisá el formato, las ramas y la cantidad de turnos.')},ids=new Set(),seen=new Set(),valid=s=>typeof s==='string'&&/^[A-Za-z0-9_-]+$/.test(s),unique=s=>{ok(valid(s)&&!ids.has(s));ids.add(s)}
+ ok(d.formato==='imperium.conversacion/1.0'&&d.editorial&&d.fuentes.length&&d.perfil&&d.evaluacion.escala.length===3)
+ unique(d.mision_id);unique(d.conversacion_id)
+ const ns=d.nodos,fs=d.desenlaces,rs=Object.keys(d.variantes)
+ ok(rs.length&&rs.every(valid)&&d.evaluacion.maximo<=5&&d.evaluacion.minimo>=3)
+ for(let [k,f] of Object.entries(fs)){unique(k);ok(k===f.id&&f.resultado&&f.gesto&&f.emocion)}
+ for(let [k,n] of Object.entries(ns)){
+ unique(k);ok(k===n.id&&n.intervencion&&n.editorial&&n.competencia&&n.gesto&&n.emocion&&n.intencion&&n.fuentes.every(s=>d.fuentes.some(f=>f.id===s))&&n.opciones.map(a=>a.puntos).sort().join()==='0,1,2')
+ for(let a of n.opciones){unique(a.id);ok(a.texto&&a.feedback&&a.tecnica&&a.intencion&&a.transiciones.some(t=>t.si==='*')&&new Set(a.transiciones.map(t=>t.si)).size===a.transiciones.length)
+ for(let t of a.transiciones)ok((t.si==='*'||rs.includes(t.si))&&(Object.hasOwn(ns,t.destino)||Object.hasOwn(fs,t.destino)&&t.replica_final))}
+ }
+ function walk(k,i,r){seen.add(k);ok(i<=d.evaluacion.maximo)
+ if(Object.hasOwn(fs,k)){ok(i>=d.evaluacion.minimo);return}
+ ok(Object.hasOwn(ns,k));for(let a of ns[k].opciones)walk(tr(a,r).destino,i+1,r)}
+ rs.forEach(r=>walk(d.inicio,0,r));ok(seen.size===Object.keys(ns).length+Object.keys(fs).length)
+}
+function load(d){check(d);m=d;N=m.nodos;F=m.desenlaces;v=Object.keys(m.variantes)[0];dirty=false;focusId=m.inicio;$('nav').hidden=false;$('exp').disabled=false;reset()}
+function statusLine(){$('status').textContent=m.conversacion_id+' · '+m.version+' · '+m.editorial.estado+(dirty?' · Cambios sin exportar':'')}
+function output(){check(m);return JSON.stringify(m,null,2)}
+$('exp').onclick=()=>{let url=URL.createObjectURL(new Blob([output()],{type:'application/json'})),a=document.createElement('a');a.href=url;a.download=m.conversacion_id+'-revision.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),2000);dirty=false;statusLine()}
+$('file').onchange=async e=>{let f=e.target.files[0];e.target.value='';if(!f||dirty&&!confirm('¿Descartar los cambios sin exportar?'))return;try{load(JSON.parse(await f.text()))}catch(err){alert('No se pudo abrir. '+err.message)}}
+window.onbeforeunload=e=>{if(dirty){e.preventDefault();e.returnValue=''}}
+function show(s){statusLine();$('panel').innerHTML=s;window.scrollTo(0,0)}
+function reset(){path=[];play()}
+function selector(){return '<select aria-label="Perfil" onchange="v=this.value;reset()">'+Object.entries(m.variantes).map(([k,t])=>'<option value="'+k+'" '+(k===v?'selected':'')+'>'+esc(t)+'</option>').join('')+'</select>'}
+function choose(i){let a=N[current].opciones[i];path.push({k:current,a,t:tr(a,v)});play()}
+function feedback(a){return '<b>'+a.puntos+'/2 · '+esc(m.evaluacion.escala[a.puntos])+' · '+esc(a.tecnica)+'</b><p>'+esc(a.feedback)+'</p>'}
+function play(){
+ current=path.at(-1)?.t.destino||m.inicio
+ let n=N[current],s='<h1>'+esc(m.titulo)+'</h1>'+(path.length?esc(m.variantes[v]):selector()+'<p>'+esc(m.contexto)+'</p>')+'<aside>Entrenamiento · Revisá las fuentes provisionales antes de usar el contenido comercialmente.</aside>'
+ if(path.length)s+='<details><summary>Conversación hasta ahora</summary>'+path.map(x=>'<p>Él · '+esc(N[x.k].intervencion)+'</p><p>Vos · '+esc(x.a.texto)+'</p>').join('')+'</details>'
+ if(n)s+='<article><small>TURNO '+(path.length+1)+' / '+m.evaluacion.maximo+'</small><p><i>'+esc(n.gesto)+'</i></p><blockquote>«'+esc(n.intervencion)+'»</blockquote></article>'+n.opciones.map((a,i)=>'<button class=choice onclick="choose('+i+')"><b>'+'ABC'[i]+'</b>　'+esc(a.texto)+'</button>').join('')
+ else {let f=F[current];s+='<article>'+esc(f.gesto)+'<blockquote>«'+esc(path.at(-1).t.replica_final)+'»</blockquote>Resultado comercial · '+esc(f.resultado)+'<h2>Desempeño profesional · '+path.reduce((s,x)=>s+x.a.puntos,0)+' / '+2*path.length+'</h2>'+esc(m.evaluacion.regla)+'</article>'+path.map(x=>'<article>'+link(x.k)+' '+esc(N[x.k].competencia)+'<p>'+esc(x.a.texto)+'</p>'+feedback(x.a)+'</article>').join('')}
+ show(s+(path.length?'<button onclick="path.pop();play()">Volver un turno</button>':''))
+}
+function link(k){return N[k]?'<button onclick="review(\''+k+'\')">'+k.split('-').at(-1)+' · '+esc(N[k].titulo)+'</button>':esc(k.split('-').at(-1)+' · '+F[k].resultado)}
+function change(obj,key,val){if(!val.trim()&&key!=='nota'){alert('No puede quedar vacío.');review(focusId);return}
+ obj[key]=val;dirty=true;if(obj!==m.editorial)m.editorial.estado='en_revision';if(!obj.estado)N[focusId].editorial.estado='en_revision';statusLine()}
+function editor(where,o){return '<select onchange="change('+where+',\'estado\',this.value);'+(o===m.editorial?'sources()':'review(focusId)')+'">'+['en_revision','corregir','aprobado'].map(x=>'<option '+(o.estado===x?'selected':'')+' '+(x==='aprobado'&&o===m.editorial&&Object.values(N).some(n=>n.editorial.estado!=='aprobado')?'disabled':'')+'>'+x+'</option>').join('')+'</select><textarea placeholder="Nota editorial" oninput="change('+where+',\'nota\',this.value)">'+esc(o.nota)+'</textarea>'}
+function review(k=focusId){
+ focusId=k;let n=N[k],s='<details><summary>Todos los nodos</summary>'+Object.keys(N).map(link).join('')+'</details><h1>'+k+' · '+esc(n.titulo)+'</h1><p>'+esc([n.emocion,n.intencion,n.gesto].join(' · '))+'</p><b>'+esc(n.competencia)+'</b> · Fuentes '+esc(n.fuentes.join(', '))+'<p>Intervención</p><textarea onchange="change(N[focusId],\'intervencion\',this.value);review(focusId)">'+esc(n.intervencion)+'</textarea>'
+ s+=n.opciones.map((a,i)=>'<article><small>'+a.id+' · '+esc(a.intencion)+'</small><textarea onchange="change(N[focusId].opciones['+i+'],\'texto\',this.value);review(focusId)">'+esc(a.texto)+'</textarea>'+feedback(a)+a.transiciones.map(t=>'<hr><b>'+esc(t.si==='*'?(a.transiciones.length===1?'Siempre':'Otros perfiles'):m.variantes[t.si])+'</b> → '+link(t.destino)+'<p>«'+esc(t.replica_final||N[t.destino].intervencion)+'»</p><i>'+esc((N[t.destino]||F[t.destino]).gesto)+'</i>').join('')+'</article>').join('')
+ show(s+'<h2>Revisión del nodo</h2>'+editor('N[focusId].editorial',n.editorial)+'<p>Exportá el JSON para conservar la revisión.</p>'+Object.keys(N).map(link).join(''))
+}
+function sources(){show('<h1>Validación editorial</h1>'+esc(m.escenario)+'<p>'+esc(Object.values(m.perfil).join(' · '))+'</p>'+m.fuentes.map(f=>'<article>'+esc([f.id,f.documento,f.estado].join(' · '))+'<p>'+esc(f.alcance)+'</p></article>').join('')+'<p>La aprobación editorial se habilita al aprobar todos los nodos. El estado documental se conserva por separado.</p>'+editor('m.editorial',m.editorial)+Object.values(N).map(n=>'<p>'+link(n.id)+esc(n.editorial.estado)+'</p>').join(''))}
+function graph(k=m.inicio){
+ let n=N[k],rows=n.opciones.flatMap(a=>a.transiciones.map(t=>[a,t])),h=rows.length*90,mid=h/2
+ let s='<svg viewBox="0 0 820 '+h+'"><rect x="4" y="'+(mid-25)+'" width="100" height="50" rx="8" fill="#16454b"/><text x="54" y="'+(mid+6)+'" text-anchor="middle" fill="white">'+k.split('-').at(-1)+'</text>'
+ rows.forEach(([a,t],i)=>{let y=i*90+45,d=t.destino;s+='<path d="M104 '+mid+' C150 '+mid+' 140 '+y+' 194 '+y+'" fill="none" stroke="#47666b"/><text x="198" y="'+(y+5)+'">'+a.id.at(-1)+' · '+esc(t.si==='*'?(a.transiciones.length>1?'resto':'todos'):t.si)+' →</text><g '+(N[d]?'onclick="graph(\''+d+'\')"':'')+'><rect x="350" y="'+(y-32)+'" width="460" height="64" rx="8" fill="'+(N[d]?'#d1e8e3':'#f4e5ca')+'"/><text x="365" y="'+(y-6)+'">'+d.split('-').at(-1)+'</text><text font-size="13" x="365" y="'+(y+16)+'">'+esc(N[d]?.titulo||F[d].resultado)+'</text></g>'})
+ show('<h1>'+esc(n.titulo)+'</h1>Entradas · '+(Object.keys(N).filter(j=>N[j].opciones.some(a=>a.transiciones.some(t=>t.destino===k))).map(j=>'<button onclick="graph(\''+j+'\')">'+j.split('-').at(-1)+'</button>').join('')||'Inicio')+'<p>'+esc(n.intervencion)+'</p><div class=map>'+s+'</svg></div>Ver ficha '+link(k)+'<p>Verde · continuar por esa rama. Arena · final.</p>'+Object.keys(N).map(j=>'<button onclick="graph(\''+j+'\')">'+j.split('-').at(-1)+'</button>').join(''))
+}
+</script></html>

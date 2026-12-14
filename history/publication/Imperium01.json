@@ -1,0 +1,761 @@
+{
+  "nodos": {
+    "01": {
+      "id": "01",
+      "turno": "1",
+      "titulo": "La publicación",
+      "estado": "Curioso, de paso",
+      "competencia": "Síntesis en 30 segundos",
+      "entrada": "Che, Álvaro, vi una publicación tuya sobre algo de LOI. ¿Qué es eso? ¿En qué andás?",
+      "opciones": [
+        {
+          "id": "01A",
+          "puntos": 1,
+          "destino": "03",
+          "tecnica": "Contexto personal",
+          "respuesta": "Ando con un proyecto de tecnología que se llama LOI. Estoy dando una mano para que más gente lo conozca. ¿Viste el video?",
+          "explicacion": "Ubica tu participación, pero «tecnología» abarca demasiado y la pregunta apenas invita a responder sí o no.",
+          "reaccion": "Sí, vi unos segundos. ¿Pero qué es, una aplicación para los comercios o qué?"
+        },
+        {
+          "id": "01B",
+          "puntos": 2,
+          "destino": "02",
+          "tecnica": "Explicación breve y pregunta abierta",
+          "respuesta": "LOI es un videojuego. La idea es mezclar lugares reales con cosas del juego. Yo lo estoy dando a conocer. ¿Qué te llamó la atención?",
+          "explicacion": "Contesta las dos preguntas y deja que él elija por dónde seguir.",
+          "reaccion": "Eso de los lugares reales. ¿Cómo sería acá en la plaza, por ejemplo?"
+        },
+        {
+          "id": "01C",
+          "puntos": 0,
+          "destino": "04",
+          "tecnica": "Invitación prematura",
+          "respuesta": "Estoy presentando LOI, un proyecto que capaz te interesa para tu negocio. Si querés, nos juntamos un rato y te cuento bien de qué va.",
+          "explicacion": "Su curiosidad por una publicación todavía no indica interés comercial. Le pedís tiempo antes de orientarlo.",
+          "reaccion": "Pará, ¿me estás queriendo vender algo? Yo te preguntaba por lo que vi."
+        }
+      ],
+      "finales": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6",
+        "F7",
+        "F8",
+        "F9",
+        "F10",
+        "F11"
+      ]
+    },
+    "03": {
+      "id": "03",
+      "turno": "2",
+      "titulo": "Falta una imagen",
+      "estado": "Algo confundido",
+      "competencia": "Traducir conceptos",
+      "entrada": "Sí, vi unos segundos. ¿Pero qué es, una aplicación para los comercios o qué?",
+      "opciones": [
+        {
+          "id": "03A",
+          "puntos": 0,
+          "destino": "07",
+          "tecnica": "Desvío a la presentación",
+          "respuesta": "Hay varias cosas juntas. Si tenés un rato te muestro la presentación desde el principio y ahí se entiende.",
+          "explicacion": "Convierte una aclaración breve en un compromiso de tiempo.",
+          "reaccion": "Estoy saliendo para el local. En dos palabras, ¿esto es para jugar o hay que poner plata?"
+        },
+        {
+          "id": "03B",
+          "puntos": 2,
+          "destino": "05",
+          "tecnica": "Ejemplo cotidiano",
+          "respuesta": "Me expliqué medio mal. Es un videojuego. Imaginate mirar la plaza con el celular y ver ahí algo del juego.",
+          "explicacion": "Corrige la categoría y propone una imagen hipotética sin asegurar que haya contenido en esa plaza.",
+          "reaccion": "Ah, ¿realidad aumentada? ¿Usa la cámara o alcanza con el GPS? Eso sí me gustaría verlo."
+        },
+        {
+          "id": "03C",
+          "puntos": 1,
+          "destino": "06",
+          "tecnica": "Definición técnica",
+          "respuesta": "Es un videojuego de realidad aumentada. Yo estoy con la parte de difusión, por eso viste la publicación.",
+          "explicacion": "Aclara la categoría, aunque deja sin explicar qué vería en pantalla.",
+          "reaccion": "¿Realidad aumentada sería como ver algo en el celular que en la calle no está? ¿Ya lo puedo probar?"
+        }
+      ],
+      "finales": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6",
+        "F7",
+        "F8",
+        "F9",
+        "F10",
+        "F11"
+      ]
+    },
+    "02": {
+      "id": "02",
+      "turno": "2",
+      "titulo": "La plaza",
+      "estado": "Intrigado",
+      "competencia": "Escucha y concreción",
+      "entrada": "Eso de los lugares reales. ¿Cómo sería acá en la plaza, por ejemplo?",
+      "opciones": [
+        {
+          "id": "02A",
+          "puntos": 2,
+          "destino": "05",
+          "tecnica": "Analogía situada",
+          "respuesta": "Imaginate que mirás la plaza desde el celular y en la pantalla aparece un objeto del juego junto al banco. Esa es la idea.",
+          "explicacion": "Usa el banco que ambos pueden imaginar y distingue una ilustración de una demostración real.",
+          "reaccion": "Ah, ¿realidad aumentada? ¿Usa la cámara o alcanza con el GPS? Eso sí me gustaría verlo.",
+          "si_apurado": {
+            "destino": "07",
+            "reaccion": "Estoy saliendo para el local. En dos palabras, ¿esto es para jugar o hay que poner plata?"
+          }
+        },
+        {
+          "id": "02B",
+          "puntos": 0,
+          "destino": "07",
+          "tecnica": "Cambio de tema",
+          "respuesta": "La plaza es un ejemplo. A vos, con el local que tenés, capaz te sirve más que te cuente la parte comercial.",
+          "explicacion": "Deja la pregunta sin contestar y supone que quiere hablar del local.",
+          "reaccion": "Estoy saliendo para el local. En dos palabras, ¿esto es para jugar o hay que poner plata?"
+        },
+        {
+          "id": "02C",
+          "puntos": 1,
+          "destino": "06",
+          "tecnica": "Vocabulario técnico",
+          "respuesta": "Eso se llama realidad aumentada. El juego combina el entorno físico con elementos digitales vinculados a una ubicación.",
+          "explicacion": "La definición es pertinente, pero desaprovecha el ejemplo que él mismo ofreció.",
+          "reaccion": "¿Realidad aumentada sería como ver algo en el celular que en la calle no está? ¿Ya lo puedo probar?"
+        }
+      ],
+      "finales": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6",
+        "F7",
+        "F8",
+        "F9",
+        "F10",
+        "F11"
+      ]
+    },
+    "04": {
+      "id": "04",
+      "turno": "2",
+      "titulo": "La reserva",
+      "estado": "Desconfiado",
+      "competencia": "Rectificar sin presionar",
+      "entrada": "Pará, ¿me estás queriendo vender algo? Yo te preguntaba por lo que vi.",
+      "opciones": [
+        {
+          "id": "04A",
+          "puntos": 1,
+          "destino": "06",
+          "tecnica": "Aclaración parcial",
+          "respuesta": "Es un videojuego de realidad aumentada. Yo lo estoy dando a conocer y por eso te ofrecí mostrártelo.",
+          "explicacion": "Explica la actividad, aunque falta hacerse cargo de la invitación apresurada.",
+          "reaccion": "¿Realidad aumentada sería como ver algo en el celular que en la calle no está? ¿Ya lo puedo probar?"
+        },
+        {
+          "id": "04B",
+          "puntos": 0,
+          "destino": "08",
+          "tecnica": "Insistencia",
+          "respuesta": "Pensé en vos por el local. Si nos juntamos diez minutos vas a entender por qué te lo digo.",
+          "explicacion": "Repite el pedido que generó la desconfianza.",
+          "reaccion": "No, Álvaro. No me interesa y prefiero que no me mandes nada."
+        },
+        {
+          "id": "04C",
+          "puntos": 2,
+          "destino": "07",
+          "tecnica": "Reconocimiento y reparación",
+          "respuesta": "Sí, me adelanté con lo del negocio. Estoy dando a conocer un videojuego que mezcla lugares reales con objetos del juego. Te cuento acá mismo.",
+          "explicacion": "Reconoce la intención comercial previa, responde y retira la presión. Él todavía puede estar apurado.",
+          "reaccion": "Estoy saliendo para el local. En dos palabras, ¿esto es para jugar o hay que poner plata?"
+        }
+      ],
+      "finales": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6",
+        "F7",
+        "F8",
+        "F9",
+        "F10",
+        "F11"
+      ]
+    },
+    "05": {
+      "id": "05",
+      "turno": "3",
+      "titulo": "La pregunta técnica",
+      "estado": "Entusiasmado, conoce la tecnología",
+      "competencia": "Ajustar la profundidad",
+      "entrada": "Ah, ¿realidad aumentada? ¿Usa la cámara o alcanza con el GPS? Eso sí me gustaría verlo.",
+      "opciones": [
+        {
+          "id": "05A",
+          "puntos": 1,
+          "destino": "10",
+          "tecnica": "Respuesta parcial",
+          "respuesta": "Sí, la idea es esa. Tengo una imagen que ayuda a entenderlo. Si querés te la paso.",
+          "explicacion": "Ofrece algo útil, aunque «sí» resulta ambiguo ante dos opciones.",
+          "reaccion": "Si querés, pasámelo por WhatsApp. Mandame solo eso, que esta semana estoy a mil."
+        },
+        {
+          "id": "05B",
+          "puntos": 2,
+          "destino": "09",
+          "tecnica": "Separar concepto e implementación",
+          "respuesta": "El GPS te ubica y la cámara te muestra la escena. Cómo los usa LOI tendría que revisarlo. ¿Querés que miremos juntos la guía?",
+          "explicacion": "Distingue las funciones generales y admite lo que falta comprobar sin prometer una demo.",
+          "reaccion": "Dale, veamos la guía juntos. Después de las seis estoy más tranquilo. ¿Cuándo podés?"
+        },
+        {
+          "id": "05C",
+          "puntos": 0,
+          "destino": "11",
+          "tecnica": "Evasión técnica",
+          "respuesta": "Lo importante es cómo queda en pantalla. Los detalles de cómo funciona por dentro los podemos dejar para después.",
+          "explicacion": "Minimiza justo el aspecto que despertó su interés.",
+          "reaccion": "Mirá, dejalo por acá. Si quiero saber algo más, te busco yo."
+        }
+      ],
+      "finales": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6",
+        "F7",
+        "F8",
+        "F9",
+        "F10",
+        "F11"
+      ]
+    },
+    "06": {
+      "id": "06",
+      "turno": "3",
+      "titulo": "Bajalo a tierra",
+      "estado": "Curioso, con dudas",
+      "competencia": "Explicación sencilla y disponibilidad",
+      "entrada": "¿Realidad aumentada sería como ver algo en el celular que en la calle no está? ¿Ya lo puedo probar?",
+      "opciones": [
+        {
+          "id": "06A",
+          "puntos": 0,
+          "destino": "11",
+          "tecnica": "Desplazamiento del pedido",
+          "respuesta": "Para probarlo, primero te conviene venir a una charla. Ahí te explican todo desde el arranque.",
+          "explicacion": "Sugiere un requisito sin fundamento y deja pendiente la disponibilidad.",
+          "reaccion": "Mirá, dejalo por acá. Si quiero saber algo más, te busco yo."
+        },
+        {
+          "id": "06B",
+          "puntos": 1,
+          "destino": "10",
+          "tecnica": "Reformulación",
+          "respuesta": "Sí, en la pantalla verías algo del juego sobre la calle. Hay un ejemplo en la guía que te puedo pasar.",
+          "explicacion": "La imagen sirve, pero sigue pendiente si puede probarlo hoy.",
+          "reaccion": "Si querés, pasámelo por WhatsApp. Mandame solo eso, que esta semana estoy a mil."
+        },
+        {
+          "id": "06C",
+          "puntos": 2,
+          "destino": "09",
+          "tecnica": "Validación y precisión",
+          "respuesta": "Sí, lo entendiste bien. Si ya lo podés probar acá, te lo tengo que averiguar. ¿Querés que veamos el ejemplo de la guía?",
+          "explicacion": "Responde ambas partes y pide permiso para ver material sin confundirlo con acceso al juego.",
+          "reaccion": "Dale, veamos la guía juntos. Después de las seis estoy más tranquilo. ¿Cuándo podés?"
+        }
+      ],
+      "finales": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6",
+        "F7",
+        "F8",
+        "F9",
+        "F10",
+        "F11"
+      ]
+    },
+    "07": {
+      "id": "07",
+      "turno": "3",
+      "titulo": "Un minuto",
+      "estado": "Apurado, aún receptivo",
+      "competencia": "Detectar la necesidad",
+      "entrada": "Estoy saliendo para el local. En dos palabras, ¿esto es para jugar o hay que poner plata?",
+      "opciones": [
+        {
+          "id": "07A",
+          "puntos": 2,
+          "destino": "12",
+          "tecnica": "Respuesta directa y permiso",
+          "respuesta": "Es un juego. Si hay que pagar para jugar, te lo tengo que confirmar. ¿Te sirve que te pase ese dato por WhatsApp?",
+          "explicacion": "Responde lo conocido y acota el contacto al dato solicitado.",
+          "reaccion": "No te compliques en averiguar. Era de curioso nomás, con eso me alcanza."
+        },
+        {
+          "id": "07B",
+          "puntos": 0,
+          "destino": "11",
+          "tecnica": "Presión por tiempo",
+          "respuesta": "Eso se entiende mejor viendo el proyecto entero. Si me hacés un lugarcito hoy, te lo explico tranquilo.",
+          "explicacion": "Ignora el apuro y condiciona una respuesta concreta a otra reunión.",
+          "reaccion": "Mirá, dejalo por acá. Si quiero saber algo más, te busco yo."
+        },
+        {
+          "id": "07C",
+          "puntos": 1,
+          "destino": "10",
+          "tecnica": "Reconocer incertidumbre",
+          "respuesta": "Es para jugar. Lo de la plata prefiero averiguarlo bien antes de decirte cualquier cosa. ¿Te aviso después?",
+          "explicacion": "Es honesto y breve. Ofrece avisar, pero deja el canal sin definir.",
+          "reaccion": "Si querés, pasámelo por WhatsApp. Mandame solo eso, que esta semana estoy a mil."
+        }
+      ],
+      "finales": [
+        "F1",
+        "F2",
+        "F3",
+        "F5",
+        "F9",
+        "F10",
+        "F11"
+      ]
+    },
+    "08": {
+      "id": "08",
+      "turno": "3",
+      "titulo": "Un límite claro",
+      "estado": "Firme",
+      "competencia": "Aceptar una negativa",
+      "entrada": "No, Álvaro. No me interesa y prefiero que no me mandes nada.",
+      "opciones": [
+        {
+          "id": "08A",
+          "puntos": 1,
+          "destino": "F2",
+          "tecnica": "Cierre defensivo",
+          "respuesta": "Ta, era porque pensé que te podía servir. La dejamos ahí.",
+          "explicacion": "Respeta el límite, aunque obliga al otro a escuchar una justificación más.",
+          "reaccion": "Bueno, ta. Nos vemos."
+        },
+        {
+          "id": "08B",
+          "puntos": 2,
+          "destino": "F1",
+          "tecnica": "Cierre respetuoso",
+          "respuesta": "Dale, no te mando nada. Disculpá que insistí. Nos vemos, che.",
+          "explicacion": "Confirma el límite y se hace cargo sin buscar otra oportunidad.",
+          "reaccion": "Todo bien, Álvaro. Nos vemos el sábado."
+        },
+        {
+          "id": "08C",
+          "puntos": 0,
+          "destino": "F3",
+          "tecnica": "Cambio de canal",
+          "respuesta": "Dale, mensajes no. ¿Y si te cuento cuando pase por el local?",
+          "explicacion": "Interpreta el rechazo como un problema de canal y vuelve a insistir.",
+          "reaccion": "No, tampoco. Te dije que no me interesa."
+        }
+      ],
+      "finales": [
+        "F1",
+        "F2",
+        "F3"
+      ]
+    },
+    "09": {
+      "id": "09",
+      "turno": "4",
+      "titulo": "Hay disposición",
+      "estado": "Interesado, práctico",
+      "competencia": "Concretar una reunión",
+      "entrada": "Dale, veamos la guía juntos. Después de las seis estoy más tranquilo. ¿Cuándo podés?",
+      "opciones": [
+        {
+          "id": "09A",
+          "puntos": 0,
+          "destino": "11",
+          "tecnica": "Ampliación unilateral",
+          "respuesta": "El martes hay una charla larga con más gente. Te sumo y después vemos tus dudas aparte.",
+          "explicacion": "Cambia formato y duración sin consultar. La charla es ficticia dentro de la escena.",
+          "reaccion": "Mirá, dejalo por acá. Si quiero saber algo más, te busco yo."
+        },
+        {
+          "id": "09B",
+          "puntos": 2,
+          "destino": "13",
+          "tecnica": "Cierre por alternativas",
+          "respuesta": "¿Te sirve el martes a las seis y media o el jueves a las siete? En diez minutos por videollamada vemos el ejemplo.",
+          "explicacion": "Ofrece dos opciones dentro de la franja aceptada, con propósito y duración.",
+          "reaccion": "El jueves a las siete me sirve. ¿Me llamás vos por WhatsApp?"
+        },
+        {
+          "id": "09C",
+          "puntos": 1,
+          "destino": "14",
+          "tecnica": "Coordinación abierta",
+          "respuesta": "Una tarde de estas después de las seis puedo. Hacemos una videollamada cortita y vemos la guía, ¿te parece?",
+          "explicacion": "El formato está claro. El otro tiene que resolver el horario.",
+          "reaccion": "¿Y si hacemos el martes a las siete por WhatsApp? Tengo diez minutos."
+        }
+      ],
+      "finales": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6",
+        "F7",
+        "F8"
+      ]
+    },
+    "10": {
+      "id": "10",
+      "turno": "4",
+      "titulo": "Solo por mensaje",
+      "estado": "Interesado con límites",
+      "competencia": "Acordar seguimiento",
+      "entrada": "Si querés, pasámelo por WhatsApp. Mandame solo eso, que esta semana estoy a mil.",
+      "opciones": [
+        {
+          "id": "10A",
+          "puntos": 1,
+          "destino": "15",
+          "tecnica": "Acuerdo impreciso",
+          "respuesta": "Dale, te lo paso cuando tenga un rato y lo mirás tranquilo.",
+          "explicacion": "Acepta el canal y deja el plazo en el aire.",
+          "reaccion": "¿Me lo podés mandar mañana de tarde? De noche ya no miro el teléfono."
+        },
+        {
+          "id": "10B",
+          "puntos": 0,
+          "destino": "11",
+          "tecnica": "Venta adicional",
+          "respuesta": "Dale, te paso eso y de paso te agrego al grupo así ves las novedades.",
+          "explicacion": "Extiende el permiso a un grupo que no pidió.",
+          "reaccion": "Mirá, dejalo por acá. Si quiero saber algo más, te busco yo."
+        },
+        {
+          "id": "10C",
+          "puntos": 2,
+          "destino": "16",
+          "tecnica": "Delimitar el envío",
+          "respuesta": "Dale, solo eso. ¿Te sirve mañana de tarde? Si me falta confirmar algo, te aviso en ese mismo mensaje.",
+          "explicacion": "Fija un plazo realista y contempla que todavía falte una respuesta.",
+          "reaccion": "Sí, mañana de tarde está bien. Eso sí, no me llames, que estoy atendiendo."
+        }
+      ],
+      "finales": [
+        "F1",
+        "F2",
+        "F3",
+        "F5",
+        "F9",
+        "F10",
+        "F11"
+      ]
+    },
+    "11": {
+      "id": "11",
+      "turno": "4–5",
+      "titulo": "Se enfría",
+      "estado": "Incómodo",
+      "competencia": "Respetar la retirada",
+      "entrada": "Mirá, dejalo por acá. Si quiero saber algo más, te busco yo.",
+      "opciones": [
+        {
+          "id": "11A",
+          "puntos": 2,
+          "destino": "F1",
+          "tecnica": "Devolver la iniciativa",
+          "respuesta": "Dale, queda en vos. Disculpá, me embalé un poco.",
+          "explicacion": "Repara la presión y deja la iniciativa donde la pidió.",
+          "reaccion": "Todo bien, che. Seguimos en contacto."
+        },
+        {
+          "id": "11B",
+          "puntos": 0,
+          "destino": "F3",
+          "tecnica": "Reapertura sin permiso",
+          "respuesta": "Bueno, en unos días te escribo a ver si andás más tranquilo.",
+          "explicacion": "Transforma una retirada en permiso para insistir.",
+          "reaccion": "No me escribas por esto, por favor."
+        },
+        {
+          "id": "11C",
+          "puntos": 1,
+          "destino": "F2",
+          "tecnica": "Justificación",
+          "respuesta": "Está bien, yo te lo decía para ahorrarte tiempo. Nos vemos.",
+          "explicacion": "Se detiene, aunque termina defendiendo su intención.",
+          "reaccion": "Sí, entiendo. Chau, Álvaro."
+        }
+      ],
+      "finales": [
+        "F1",
+        "F2",
+        "F3"
+      ]
+    },
+    "12": {
+      "id": "12",
+      "turno": "4",
+      "titulo": "Curiosidad satisfecha",
+      "estado": "Relajado",
+      "competencia": "Reconocer el final",
+      "entrada": "No te compliques en averiguar. Era de curioso nomás, con eso me alcanza.",
+      "opciones": [
+        {
+          "id": "12A",
+          "puntos": 0,
+          "destino": "F3",
+          "tecnica": "Insistencia innecesaria",
+          "respuesta": "Cuando sepa te mando igual, así te queda el dato por las dudas.",
+          "explicacion": "Impone un seguimiento que acaba de rechazar.",
+          "reaccion": "En serio, prefiero que no me mandes nada."
+        },
+        {
+          "id": "12B",
+          "puntos": 1,
+          "destino": "F2",
+          "tecnica": "Puerta abierta",
+          "respuesta": "Ta, si otro día te interesa, ya sabés dónde encontrarme.",
+          "explicacion": "No invade, aunque mantiene el tono comercial cuando la charla ya terminó.",
+          "reaccion": "Dale, gracias."
+        },
+        {
+          "id": "12C",
+          "puntos": 2,
+          "destino": "F1",
+          "tecnica": "Retorno al vínculo",
+          "respuesta": "Dale, che. Que te vaya bien hoy en el local.",
+          "explicacion": "Recoge un detalle de su situación y cierra con naturalidad.",
+          "reaccion": "Gracias, Álvaro. ¡Pasá un día a tomar mate!"
+        }
+      ],
+      "finales": [
+        "F1",
+        "F2",
+        "F3"
+      ]
+    },
+    "13": {
+      "id": "13",
+      "turno": "5",
+      "titulo": "El jueves",
+      "estado": "Decidido",
+      "competencia": "Confirmar el compromiso",
+      "entrada": "El jueves a las siete me sirve. ¿Me llamás vos por WhatsApp?",
+      "opciones": [
+        {
+          "id": "13A",
+          "puntos": 1,
+          "destino": "F4",
+          "tecnica": "Confirmación parcial",
+          "respuesta": "Dale, el jueves de tarde te escribo y terminamos de arreglar.",
+          "explicacion": "Reabre una coordinación que ya estaba resuelta.",
+          "reaccion": "Bueno, entonces espero que me confirmes antes de reservar la hora."
+        },
+        {
+          "id": "13B",
+          "puntos": 0,
+          "destino": "F5",
+          "tecnica": "Cambio unilateral",
+          "respuesta": "Dale, mejor te mando un enlace para la presentación de las siete.",
+          "explicacion": "Sustituye una llamada personal por otra actividad sin acuerdo.",
+          "reaccion": "Ah, si es una presentación, dejá. Yo quería verlo contigo."
+        },
+        {
+          "id": "13C",
+          "puntos": 2,
+          "destino": "F6",
+          "tecnica": "Recapitulación",
+          "respuesta": "Sí, jueves a las siete te hago videollamada por WhatsApp. Diez minutos y vemos el ejemplo juntos.",
+          "explicacion": "Confirma responsable, hora, medio, duración y objetivo.",
+          "reaccion": "Perfecto, me lo agendo. El jueves a las siete."
+        }
+      ],
+      "finales": [
+        "F4",
+        "F5",
+        "F6"
+      ]
+    },
+    "14": {
+      "id": "14",
+      "turno": "5",
+      "titulo": "Él propone",
+      "estado": "Resolutivo",
+      "competencia": "Aprovechar una contrapropuesta",
+      "entrada": "¿Y si hacemos el martes a las siete por WhatsApp? Tengo diez minutos.",
+      "opciones": [
+        {
+          "id": "14A",
+          "puntos": 2,
+          "destino": "F7",
+          "tecnica": "Aceptar y confirmar",
+          "respuesta": "Me sirve. El martes a las siete te hago videollamada por WhatsApp y vemos el ejemplo en esos diez minutos.",
+          "explicacion": "Aprovecha su propuesta sin obligarlo a elegir de nuevo.",
+          "reaccion": "Pronto, queda agendado. Espero tu llamada."
+        },
+        {
+          "id": "14B",
+          "puntos": 1,
+          "destino": "F8",
+          "tecnica": "Confirmación breve",
+          "respuesta": "Dale, martes a las siete entonces. Por WhatsApp nos encontramos y lo vemos.",
+          "explicacion": "Conserva la cita pero deja al otro la tarea de aclarar quién llama.",
+          "reaccion": "Agendado. Te hago yo la videollamada entonces."
+        },
+        {
+          "id": "14C",
+          "puntos": 0,
+          "destino": "F5",
+          "tecnica": "Ampliar la duración",
+          "respuesta": "A las siete puedo. Reservate media hora así te cuento todo de una.",
+          "explicacion": "Ignora una restricción explícita y pone en riesgo la cita.",
+          "reaccion": "Media hora no tengo. Mejor dejalo."
+        }
+      ],
+      "finales": [
+        "F5",
+        "F7",
+        "F8"
+      ]
+    },
+    "15": {
+      "id": "15",
+      "turno": "5",
+      "titulo": "Pide precisión",
+      "estado": "Práctico",
+      "competencia": "Acordar un plazo",
+      "entrada": "¿Me lo podés mandar mañana de tarde? De noche ya no miro el teléfono.",
+      "opciones": [
+        {
+          "id": "15A",
+          "puntos": 1,
+          "destino": "F9",
+          "tecnica": "Plazo débil",
+          "respuesta": "Voy a tratar de mandártelo mañana, a ver cómo vengo de tiempo.",
+          "explicacion": "Mantiene el permiso, pero deja incierto si llegará en la franja útil.",
+          "reaccion": "Ta, si se hace tarde dejalo para otro día."
+        },
+        {
+          "id": "15B",
+          "puntos": 2,
+          "destino": "F10",
+          "tecnica": "Confirmación acotada",
+          "respuesta": "Sí, mañana de tarde te mando un solo WhatsApp con lo que tenga confirmado.",
+          "explicacion": "Cierra el plazo y evita prometer información que quizá falte.",
+          "reaccion": "Buenísimo. Lo miro cuando cierre el local."
+        },
+        {
+          "id": "15C",
+          "puntos": 0,
+          "destino": "F5",
+          "tecnica": "Ignorar el horario",
+          "respuesta": "De noche me queda mucho más cómodo. Te lo mando y lo ves después.",
+          "explicacion": "Impone tu horario pese a la preferencia que acaba de comunicar.",
+          "reaccion": "Entonces dejá, si preciso algo te aviso yo."
+        }
+      ],
+      "finales": [
+        "F5",
+        "F9",
+        "F10"
+      ]
+    },
+    "16": {
+      "id": "16",
+      "turno": "5",
+      "titulo": "Sin llamada",
+      "estado": "Conforme, cuidadoso",
+      "competencia": "Respetar el alcance del permiso",
+      "entrada": "Sí, mañana de tarde está bien. Eso sí, no me llames, que estoy atendiendo.",
+      "opciones": [
+        {
+          "id": "16A",
+          "puntos": 0,
+          "destino": "F3",
+          "tecnica": "Presión por otro canal",
+          "respuesta": "Si veo que es mucho para escribir te hago una llamadita de un minuto.",
+          "explicacion": "Da por negociable un límite que acaba de fijar.",
+          "reaccion": "Mejor no me mandes nada, Álvaro."
+        },
+        {
+          "id": "16B",
+          "puntos": 2,
+          "destino": "F10",
+          "tecnica": "Confirmar canal y límite",
+          "respuesta": "Quedate tranquilo, mañana de tarde va por escrito. Lo leés cuando puedas.",
+          "explicacion": "Ratifica el acuerdo sin exigir una respuesta ni otra conversación.",
+          "reaccion": "Así sí, gracias. Lo leo después."
+        },
+        {
+          "id": "16C",
+          "puntos": 1,
+          "destino": "F11",
+          "tecnica": "Elección de formato",
+          "respuesta": "Dale, mañana de tarde te dejo un audio cortito por WhatsApp.",
+          "explicacion": "Respeta el canal, aunque escuchar un audio puede complicarlo mientras atiende.",
+          "reaccion": "Ta, mandalo. Lo escucho cuando quede solo."
+        }
+      ],
+      "finales": [
+        "F3",
+        "F10",
+        "F11"
+      ]
+    }
+  },
+  "desenlaces": {
+    "F1": "Sin seguimiento · despedida cordial",
+    "F2": "Sin seguimiento · despedida breve",
+    "F3": "Contacto rechazado · hubo presión",
+    "F4": "Jueves pendiente de reconfirmar",
+    "F5": "Propuesta retirada",
+    "F6": "Cita confirmada · jueves 19 h · llama Álvaro",
+    "F7": "Cita confirmada · martes 19 h · llama Álvaro",
+    "F8": "Cita confirmada · martes 19 h · llama el conocido",
+    "F9": "Permiso de envío · plazo abierto",
+    "F10": "WhatsApp acordado · mañana de tarde",
+    "F11": "Audio autorizado · mañana de tarde"
+  },
+  "calidad": [
+    "Riesgosa",
+    "Mejorable",
+    "Adecuada"
+  ],
+  "validacion": "Provisional · Guía de Presentación SAI, diapositivas 2 y 3. Rol de Álvaro y circunstancias ficticios. Sin confirmación de funciones actuales, costos o disponibilidad.",
+  "evaluacion": "Sumar puntos y dividir por el doble de turnos. Mostrar cada elección, sin bonificación comercial."
+}

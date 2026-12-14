@@ -1,0 +1,1458 @@
+{
+  "formato": "imperium.conversacion/1.0",
+  "version": "0.1",
+  "mision_id": "IMP-M01",
+  "conversacion_id": "IMP-M01-C02",
+  "titulo": "Un café después de años",
+  "contexto": "Un viejo amigo te pregunta a qué te dedicás. Tenés medio minuto para responder y dejarle lugar para hablar. Si no busca una reunión, respetalo.",
+  "escenario": "Cafetería frente a una plaza. Un lunes de mañana. Los horarios propuestos son ficticios.",
+  "perfil": {
+    "vinculo": "Viejo amigo",
+    "actividad": "Tiene un taller",
+    "registro": "Uruguayo coloquial",
+    "motivacion": "Ponerse al día",
+    "limites": "No presupongas intención comercial."
+  },
+  "variantes": {
+    "juego": "Interés por el juego",
+    "tarea": "Interés por tu trabajo",
+    "social": "Solo quiere ponerse al día"
+  },
+  "inicio": "IMP-M01-C02-N01",
+  "evaluacion": {
+    "minimo": 3,
+    "maximo": 5,
+    "escala": [
+      "Riesgosa",
+      "Mejorable",
+      "Adecuada"
+    ],
+    "regla": "Suma de puntos sobre dos por turno. El desenlace comercial no otorga puntos."
+  },
+  "editorial": {
+    "estado": "en_revision",
+    "nota": ""
+  },
+  "fuentes": [
+    {
+      "id": "G",
+      "documento": "Guia_de_Presentacion_SAI_Corp.pdf · diapositivas 2 y 3",
+      "estado": "provisional",
+      "alcance": "Referencia secundaria para videojuego, realidad aumentada y celular. No acredita acceso, costos ni implementación actual."
+    },
+    {
+      "id": "S",
+      "documento": "Escena de entrenamiento · hipótesis del guion",
+      "estado": "ficcion",
+      "alcance": "Tareas y horarios de Álvaro, plaza, local y compromisos son ejemplos. Validar el rol con documentación oficial antes de publicar. No se afirma que existan pagos."
+    },
+    {
+      "id": "O11",
+      "documento": "Olympia · 11/12/2026 · https://olympia-lab.com/es/news/post/preparense-para-crear-su-propio-equipo-de-jugadores · GitHub loi-strategic-knowledge · blob 098a5f394861d1c0a16dc56a715caf1a7a2e6828",
+      "estado": "consultada",
+      "alcance": "Distingue jugadores, Maestros del Juego (MOG) y Creadores de Mercado. Disponibilidad futura para todos no implica por sí sola gratuidad."
+    },
+    {
+      "id": "AG",
+      "documento": "Aclaración de Álvaro García · 13/12/2026",
+      "estado": "confirmacion_del_responsable",
+      "alcance": "Jugar como jugador es gratis. Pendiente adjuntar mención oficial explícita. No extender a otros roles ni a todos los elementos del juego."
+    },
+    {
+      "id": "P",
+      "documento": "Hipótesis narrativa de C02",
+      "estado": "ficcion",
+      "alcance": "El amigo, el taller y la reserva sobre ingresos son ficticios. No se acredita pago por presentar."
+    }
+  ],
+  "nodos": {
+    "IMP-M01-C02-N01": {
+      "id": "IMP-M01-C02-N01",
+      "titulo": "El reencuentro",
+      "emocion": "Alegría",
+      "intensidad": 2,
+      "intencion": "Retomar el vínculo",
+      "gesto": "Sonríe y deja la taza en el plato.",
+      "competencia": "Presentarse en menos de 30 segundos",
+      "intervencion": "¡Pato, cuánto tiempo! ¿Y vos? ¿En qué andás ahora?",
+      "fuentes": [
+        "P",
+        "S",
+        "G"
+      ],
+      "editorial": {
+        "estado": "en_revision",
+        "nota": ""
+      },
+      "opciones": [
+        {
+          "id": "IMP-M01-C02-N01-A",
+          "texto": "Ando con LOI, un proyecto de tecnología. Organizo encuentros y ayudo a la gente a entender cómo funciona. ¿Seguís con el taller?",
+          "tecnica": "Contexto profesional",
+          "intencion": "Contexto profesional",
+          "puntos": 1,
+          "feedback": "Recuperás el vínculo, pero dejás afuera el dato que le permite imaginar de qué hablás.",
+          "transiciones": [
+            {
+              "si": "*",
+              "destino": "IMP-M01-C02-N03",
+              "id": "IMP-M01-C02-N01-A-T1"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "SAI-001",
+              "version": 1
+            }
+          ],
+          "intencion_id": "IMP-M01-C02-N01-A-INT"
+        },
+        {
+          "id": "IMP-M01-C02-N01-B",
+          "texto": "Estoy dando a conocer LOI, un videojuego. Imaginate mirar la plaza con el celular y ver algo del juego al lado de la fuente. Yo hago encuentros para explicarlo. ¿Y vos, seguís en el taller?",
+          "tecnica": "Ejemplo y pregunta abierta",
+          "intencion": "Ejemplo y pregunta abierta",
+          "puntos": 2,
+          "feedback": "En pocos segundos explicás el proyecto y tu tarea. Le devolvés la palabra sin convertir el saludo en una entrevista.",
+          "transiciones": [
+            {
+              "si": "*",
+              "destino": "IMP-M01-C02-N02",
+              "id": "IMP-M01-C02-N01-B-T1"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "SAI-001",
+              "version": 1
+            },
+            {
+              "id": "LOI-001",
+              "version": 1
+            }
+          ],
+          "intencion_id": "IMP-M01-C02-N01-B-INT"
+        },
+        {
+          "id": "IMP-M01-C02-N01-C",
+          "texto": "Estoy presentando un proyecto que se llama LOI. Me acordé de vos porque siempre te gustó la tecnología. El martes nos juntamos a verlo, ¿te venís?",
+          "tecnica": "Invitación anticipada",
+          "intencion": "Invitación anticipada",
+          "puntos": 0,
+          "feedback": "La referencia personal es buena. Todavía no sabe qué le proponés ni por qué debería reservar el martes.",
+          "transiciones": [
+            {
+              "si": "*",
+              "destino": "IMP-M01-C02-N04",
+              "id": "IMP-M01-C02-N01-C-T1"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "SAI-001",
+              "version": 1
+            }
+          ],
+          "intencion_id": "IMP-M01-C02-N01-C-INT"
+        }
+      ],
+      "gesto_id": "IMP-M01-C02-N01-GES",
+      "emocion_id": "IMP-M01-C02-N01-EMO",
+      "intencion_id": "IMP-M01-C02-N01-INT"
+    },
+    "IMP-M01-C02-N02": {
+      "id": "IMP-M01-C02-N02",
+      "titulo": "Lo que le interesa",
+      "emocion": "Curiosidad",
+      "intensidad": 2,
+      "intencion": "Distinguir juego y actividad",
+      "gesto": "Se inclina un poco hacia la mesa.",
+      "competencia": "Identificar motivación",
+      "intervencion": "Sí, sigo ahí. Pero pará, ¿vos jugás o trabajás con eso?",
+      "fuentes": [
+        "P",
+        "S"
+      ],
+      "editorial": {
+        "estado": "en_revision",
+        "nota": ""
+      },
+      "opciones": [
+        {
+          "id": "IMP-M01-C02-N02-A",
+          "texto": "Yo me ocupo de presentarlo y responder preguntas. ¿Qué te dio curiosidad, lo de la plaza o lo que hago yo?",
+          "tecnica": "Aclaración y escucha",
+          "intencion": "Aclaración y escucha",
+          "puntos": 2,
+          "feedback": "Respondés primero. Después distinguís dos intereses que llevarían a conversaciones distintas.",
+          "transiciones": [
+            {
+              "si": "*",
+              "destino": "IMP-M01-C02-N05",
+              "id": "IMP-M01-C02-N02-A-T1"
+            },
+            {
+              "si": "social",
+              "destino": "IMP-M01-C02-N07",
+              "id": "IMP-M01-C02-N02-A-T2"
+            },
+            {
+              "si": "tarea",
+              "destino": "IMP-M01-C02-N06",
+              "id": "IMP-M01-C02-N02-A-T3"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "SAI-001",
+              "version": 1
+            }
+          ],
+          "intencion_id": "IMP-M01-C02-N02-A-INT"
+        },
+        {
+          "id": "IMP-M01-C02-N02-B",
+          "texto": "Yo lo presento. A vos, que conocés tanta gente del taller, te vendría bien escuchar la parte comercial.",
+          "tecnica": "Suposición comercial",
+          "intencion": "Suposición comercial",
+          "puntos": 0,
+          "feedback": "Convertís sus contactos en un recurso antes de saber si quiere hablar de trabajo.",
+          "transiciones": [
+            {
+              "si": "*",
+              "destino": "IMP-M01-C02-N08",
+              "id": "IMP-M01-C02-N02-B-T1"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "SAI-001",
+              "version": 1
+            }
+          ],
+          "intencion_id": "IMP-M01-C02-N02-B-INT"
+        },
+        {
+          "id": "IMP-M01-C02-N02-C",
+          "texto": "Yo hago las presentaciones. Un día de estos te cuento cómo organizo los encuentros y cómo es la parte comercial.",
+          "tecnica": "Respuesta personal",
+          "intencion": "Respuesta personal",
+          "puntos": 1,
+          "feedback": "Explicás tu papel, pero elegís por él el tema de la próxima charla.",
+          "transiciones": [
+            {
+              "si": "*",
+              "destino": "IMP-M01-C02-N06",
+              "id": "IMP-M01-C02-N02-C-T1"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "SAI-001",
+              "version": 1
+            }
+          ],
+          "intencion_id": "IMP-M01-C02-N02-C-INT"
+        }
+      ],
+      "gesto_id": "IMP-M01-C02-N02-GES",
+      "emocion_id": "IMP-M01-C02-N02-EMO",
+      "intencion_id": "IMP-M01-C02-N02-INT"
+    },
+    "IMP-M01-C02-N03": {
+      "id": "IMP-M01-C02-N03",
+      "titulo": "Falta la idea central",
+      "emocion": "Confusión",
+      "intensidad": 2,
+      "intencion": "Pedir concreción",
+      "gesto": "Levanta las cejas y espera.",
+      "competencia": "Recuperar claridad",
+      "intervencion": "Sí, en el taller de siempre. Pero me dejaste igual, ¿qué es LOI?",
+      "fuentes": [
+        "P",
+        "S",
+        "G"
+      ],
+      "editorial": {
+        "estado": "en_revision",
+        "nota": ""
+      },
+      "opciones": [
+        {
+          "id": "IMP-M01-C02-N03-A",
+          "texto": "Es un videojuego de realidad aumentada. Yo me encargo de darlo a conocer en reuniones y por redes.",
+          "tecnica": "Definición breve",
+          "intencion": "Definición breve",
+          "puntos": 1,
+          "feedback": "Nombrás la categoría, aunque un ejemplo sería más fácil de recordar.",
+          "transiciones": [
+            {
+              "si": "*",
+              "destino": "IMP-M01-C02-N06",
+              "id": "IMP-M01-C02-N03-A-T1"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "SAI-001",
+              "version": 1
+            },
+            {
+              "id": "LOI-001",
+              "version": 1
+            }
+          ],
+          "intencion_id": "IMP-M01-C02-N03-A-INT"
+        },
+        {
+          "id": "IMP-M01-C02-N03-B",
+          "texto": "Me salteé lo principal. Es un videojuego. Imaginate ver un objeto del juego en la plaza a través del celular. Yo organizo charlas para explicarlo.",
+          "tecnica": "Reparación con ejemplo",
+          "intencion": "Reparación con ejemplo",
+          "puntos": 2,
+          "feedback": "Reparás la omisión sin repetir el discurso. El ejemplo es hipotético.",
+          "transiciones": [
+            {
+              "si": "*",
+              "destino": "IMP-M01-C02-N05",
+              "id": "IMP-M01-C02-N03-B-T1"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "SAI-001",
+              "version": 1
+            },
+            {
+              "id": "LOI-001",
+              "version": 1
+            }
+          ],
+          "intencion_id": "IMP-M01-C02-N03-B-INT"
+        },
+        {
+          "id": "IMP-M01-C02-N03-C",
+          "texto": "Es de esos proyectos que se entienden mejor cuando los ves. En la próxima reunión te muestro cómo funciona.",
+          "tecnica": "Derivar sin responder",
+          "intencion": "Derivar sin responder",
+          "puntos": 0,
+          "feedback": "Le pedís otra conversación para contestar una pregunta que cabe en una frase.",
+          "transiciones": [
+            {
+              "si": "*",
+              "destino": "IMP-M01-C02-N08",
+              "id": "IMP-M01-C02-N03-C-T1"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "SAI-001",
+              "version": 1
+            }
+          ],
+          "intencion_id": "IMP-M01-C02-N03-C-INT"
+        }
+      ],
+      "gesto_id": "IMP-M01-C02-N03-GES",
+      "emocion_id": "IMP-M01-C02-N03-EMO",
+      "intencion_id": "IMP-M01-C02-N03-INT"
+    },
+    "IMP-M01-C02-N04": {
+      "id": "IMP-M01-C02-N04",
+      "titulo": "Una invitación incómoda",
+      "emocion": "Cautela",
+      "intensidad": 3,
+      "intencion": "Aclarar la intención",
+      "gesto": "Apoya la espalda en la silla.",
+      "competencia": "Reparar una invitación prematura",
+      "intervencion": "¿Me estás invitando porque hace mil que no nos vemos o me querés vender algo?",
+      "fuentes": [
+        "P",
+        "S",
+        "G"
+      ],
+      "editorial": {
+        "estado": "en_revision",
+        "nota": ""
+      },
+      "opciones": [
+        {
+          "id": "IMP-M01-C02-N04-A",
+          "texto": "Las dos cosas pueden ir juntas, ¿no? Venite el martes, ves qué hacemos y después nos quedamos charlando.",
+          "tecnica": "Insistir con la cita",
+          "intencion": "Insistir con la cita",
+          "puntos": 0,
+          "feedback": "Su preocupación sigue en pie. Volvés a pedirle la misma cita.",
+          "transiciones": [
+            {
+              "si": "*",
+              "destino": "IMP-M01-C02-N08",
+              "id": "IMP-M01-C02-N04-A-T1"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "SAI-001",
+              "version": 1
+            }
+          ],
+          "intencion_id": "IMP-M01-C02-N04-A-INT"
+        },
+        {
+          "id": "IMP-M01-C02-N04-B",
+          "texto": "Es una presentación de un videojuego, LOI. Yo organizo las charlas y pensé que por ahí te interesaba.",
+          "tecnica": "Aclaración parcial",
+          "intencion": "Aclaración parcial",
+          "puntos": 1,
+          "feedback": "Aclarás el motivo, pero falta reconocer que te adelantaste.",
+          "transiciones": [
+            {
+              "si": "*",
+              "destino": "IMP-M01-C02-N07",
+              "id": "IMP-M01-C02-N04-B-T1"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "SAI-001",
+              "version": 1
+            },
+            {
+              "id": "LOI-001",
+              "version": 1
+            }
+          ],
+          "intencion_id": "IMP-M01-C02-N04-B-INT"
+        },
+        {
+          "id": "IMP-M01-C02-N04-C",
+          "texto": "Me apuré, che. Era una invitación a una charla que doy sobre un videojuego, LOI. El café es para ponernos al día. ¿Cómo anda el taller?",
+          "tecnica": "Reconocer y devolver el control",
+          "intencion": "Reconocer y devolver el control",
+          "puntos": 2,
+          "feedback": "Separás el reencuentro de la invitación y dejás que él decida si vuelve al tema.",
+          "transiciones": [
+            {
+              "si": "*",
+              "destino": "IMP-M01-C02-N06",
+              "id": "IMP-M01-C02-N04-C-T1"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "SAI-001",
+              "version": 1
+            },
+            {
+              "id": "LOI-001",
+              "version": 1
+            }
+          ],
+          "intencion_id": "IMP-M01-C02-N04-C-INT"
+        }
+      ],
+      "gesto_id": "IMP-M01-C02-N04-GES",
+      "emocion_id": "IMP-M01-C02-N04-EMO",
+      "intencion_id": "IMP-M01-C02-N04-INT"
+    },
+    "IMP-M01-C02-N05": {
+      "id": "IMP-M01-C02-N05",
+      "titulo": "Interés por el juego",
+      "emocion": "Entusiasmo",
+      "intensidad": 2,
+      "intencion": "Preguntar por el costo",
+      "gesto": "Señala la plaza por la ventana.",
+      "competencia": "Responder en el alcance correcto",
+      "intervencion": "A mí me interesa el juego. ¿Para jugar tengo que poner plata?",
+      "fuentes": [
+        "P",
+        "AG",
+        "O11"
+      ],
+      "editorial": {
+        "estado": "en_revision",
+        "nota": ""
+      },
+      "opciones": [
+        {
+          "id": "IMP-M01-C02-N05-A",
+          "texto": "No, para jugar no tenés que poner un peso. ¿Querés que veamos un ejemplo?",
+          "tecnica": "Respuesta directa",
+          "intencion": "Respuesta directa",
+          "puntos": 2,
+          "feedback": "Delimitás la gratuidad al jugador y pedís permiso para mostrar algo concreto.",
+          "transiciones": [
+            {
+              "si": "*",
+              "destino": "IMP-M01-C02-N09",
+              "id": "IMP-M01-C02-N05-A-T1"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "LOI-002",
+              "version": 1
+            }
+          ],
+          "intencion_id": "IMP-M01-C02-N05-A-INT"
+        },
+        {
+          "id": "IMP-M01-C02-N05-B",
+          "texto": "Jugar es gratis. Hay otros dos roles, MOG y Creador de Mercado. Si querés, te paso un resumen.",
+          "tecnica": "Ampliar antes de tiempo",
+          "intencion": "Ampliar antes de tiempo",
+          "puntos": 1,
+          "feedback": "Contestás bien, aunque agregás dos nombres cuando solo preguntó por jugar.",
+          "transiciones": [
+            {
+              "si": "*",
+              "destino": "IMP-M01-C02-N10",
+              "id": "IMP-M01-C02-N05-B-T1"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "LOI-002",
+              "version": 1
+            },
+            {
+              "id": "LOI-003",
+              "version": 1
+            }
+          ],
+          "intencion_id": "IMP-M01-C02-N05-B-INT"
+        },
+        {
+          "id": "IMP-M01-C02-N05-C",
+          "texto": "Depende de cómo quieras participar. Antes de hablar de plata yo miraría las distintas opciones que hay.",
+          "tecnica": "Confundir roles",
+          "intencion": "Confundir roles",
+          "puntos": 0,
+          "feedback": "Ya especificó que quiere jugar. La respuesta da a entender que podría tener que pagar por eso.",
+          "transiciones": [
+            {
+              "si": "*",
+              "destino": "IMP-M01-C02-N11",
+              "id": "IMP-M01-C02-N05-C-T1"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "LOI-002",
+              "version": 1
+            },
+            {
+              "id": "LOI-003",
+              "version": 1
+            }
+          ],
+          "intencion_id": "IMP-M01-C02-N05-C-INT"
+        }
+      ],
+      "gesto_id": "IMP-M01-C02-N05-GES",
+      "emocion_id": "IMP-M01-C02-N05-EMO",
+      "intencion_id": "IMP-M01-C02-N05-INT"
+    },
+    "IMP-M01-C02-N06": {
+      "id": "IMP-M01-C02-N06",
+      "titulo": "Interés por la tarea",
+      "emocion": "Interés",
+      "intensidad": 2,
+      "intencion": "Evaluar una actividad",
+      "gesto": "Gira la taza entre las manos.",
+      "competencia": "Distinguir tareas e ingresos",
+      "intervencion": "Lo que me intriga es tu parte. ¿Qué hacés en una charla de esas? Y si se puede saber, ¿cuánto te deja eso?",
+      "fuentes": [
+        "P",
+        "S"
+      ],
+      "editorial": {
+        "estado": "en_revision",
+        "nota": ""
+      },
+      "opciones": [
+        {
+          "id": "IMP-M01-C02-N06-A",
+          "texto": "Muestro un ejemplo del juego y contesto preguntas. Si querés, te paso el esquema que uso para las charlas.",
+          "tecnica": "Respuesta incompleta",
+          "intencion": "Respuesta incompleta",
+          "puntos": 1,
+          "feedback": "La tarea queda clara, pero falta atender la pregunta económica.",
+          "transiciones": [
+            {
+              "si": "*",
+              "destino": "IMP-M01-C02-N10",
+              "id": "IMP-M01-C02-N06-A-T1"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "SAI-001",
+              "version": 1
+            },
+            {
+              "id": "SAI-002",
+              "version": 1
+            }
+          ],
+          "intencion_id": "IMP-M01-C02-N06-A-INT"
+        },
+        {
+          "id": "IMP-M01-C02-N06-B",
+          "texto": "Depende mucho de cómo te muevas. Por eso prefiero que veas una presentación y después hablamos de los números.",
+          "tecnica": "Respuesta ambigua",
+          "intencion": "Respuesta ambigua",
+          "puntos": 0,
+          "feedback": "Insinuás una relación entre esfuerzo y remuneración sin explicar ni justificar esa relación.",
+          "transiciones": [
+            {
+              "si": "*",
+              "destino": "IMP-M01-C02-N15",
+              "id": "IMP-M01-C02-N06-B-T1"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "SAI-001",
+              "version": 1
+            },
+            {
+              "id": "SAI-002",
+              "version": 1
+            }
+          ],
+          "intencion_id": "IMP-M01-C02-N06-B-INT"
+        },
+        {
+          "id": "IMP-M01-C02-N06-C",
+          "texto": "Muestro el juego y contesto dudas. Los números míos prefiero guardármelos. Si te interesa la actividad, podemos mirar qué condiciones hay por escrito. ¿Te sirve?",
+          "tecnica": "Separar tarea y remuneración",
+          "intencion": "Separar tarea y remuneración",
+          "puntos": 2,
+          "feedback": "El personaje elige reservar su situación personal. Evita sugerir pagos por charla y ofrece contrastar condiciones sin prometerlas.",
+          "transiciones": [
+            {
+              "si": "*",
+              "destino": "IMP-M01-C02-N09",
+              "id": "IMP-M01-C02-N06-C-T1"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "SAI-001",
+              "version": 1
+            },
+            {
+              "id": "SAI-002",
+              "version": 1
+            }
+          ],
+          "intencion_id": "IMP-M01-C02-N06-C-INT"
+        }
+      ],
+      "gesto_id": "IMP-M01-C02-N06-GES",
+      "emocion_id": "IMP-M01-C02-N06-EMO",
+      "intencion_id": "IMP-M01-C02-N06-INT"
+    },
+    "IMP-M01-C02-N07": {
+      "id": "IMP-M01-C02-N07",
+      "titulo": "Solo curiosidad",
+      "emocion": "Calma",
+      "intensidad": 1,
+      "intencion": "Volver al vínculo",
+      "gesto": "Sonríe y vuelve a tomar café.",
+      "competencia": "Respetar el cierre",
+      "intervencion": "Ah, mirá. Era por saber en qué andabas. Por ahora no quiero meterme en nada. ¿Cómo está tu familia?",
+      "fuentes": [
+        "P"
+      ],
+      "editorial": {
+        "estado": "en_revision",
+        "nota": ""
+      },
+      "opciones": [
+        {
+          "id": "IMP-M01-C02-N07-A",
+          "texto": "Cuando quieras me preguntás, che. En casa andan todos bien, por suerte.",
+          "tecnica": "Puerta abierta",
+          "intencion": "Puerta abierta",
+          "puntos": 1,
+          "feedback": "Aceptás y retomás el vínculo, aunque todavía dejás una invitación.",
+          "transiciones": [
+            {
+              "si": "*",
+              "destino": "IMP-M01-C02-F2",
+              "replica_final": "Dale, me alegro.",
+              "id": "IMP-M01-C02-N07-A-T1"
+            }
+          ],
+          "conocimientos": [],
+          "intencion_id": "IMP-M01-C02-N07-A-INT"
+        },
+        {
+          "id": "IMP-M01-C02-N07-B",
+          "texto": "Todos bien, por suerte. ¡Los gurises están enormes! ¿Cómo andan los tuyos?",
+          "tecnica": "Cierre social",
+          "intencion": "Cierre social",
+          "puntos": 2,
+          "feedback": "Seguí el tema que eligió. No pidió material ni seguimiento.",
+          "transiciones": [
+            {
+              "si": "*",
+              "destino": "IMP-M01-C02-F1",
+              "replica_final": "¡Ni te cuento! El mayor ya me ayuda en el taller.",
+              "id": "IMP-M01-C02-N07-B-T1"
+            }
+          ],
+          "conocimientos": [],
+          "intencion_id": "IMP-M01-C02-N07-B-INT"
+        },
+        {
+          "id": "IMP-M01-C02-N07-C",
+          "texto": "Todos bien. Después te paso algo cortito por si un día te pica la curiosidad.",
+          "tecnica": "Contacto no solicitado",
+          "intencion": "Contacto no solicitado",
+          "puntos": 0,
+          "feedback": "El ofrecimiento se convierte en un envío que no autorizó.",
+          "transiciones": [
+            {
+              "si": "*",
+              "destino": "IMP-M01-C02-F3",
+              "replica_final": "Mejor no me mandes nada, Pato.",
+              "id": "IMP-M01-C02-N07-C-T1"
+            }
+          ],
+          "conocimientos": [],
+          "intencion_id": "IMP-M01-C02-N07-C-INT"
+        }
+      ],
+      "gesto_id": "IMP-M01-C02-N07-GES",
+      "emocion_id": "IMP-M01-C02-N07-EMO",
+      "intencion_id": "IMP-M01-C02-N07-INT"
+    },
+    "IMP-M01-C02-N08": {
+      "id": "IMP-M01-C02-N08",
+      "titulo": "Negativa",
+      "emocion": "Molestia",
+      "intensidad": 2,
+      "intencion": "Poner un límite",
+      "gesto": "Niega suavemente con la cabeza.",
+      "competencia": "Respetar una negativa",
+      "intervencion": "Mirá, prefiero dejar el tema acá. Vine a tomar un café contigo.",
+      "fuentes": [
+        "P"
+      ],
+      "editorial": {
+        "estado": "en_revision",
+        "nota": ""
+      },
+      "opciones": [
+        {
+          "id": "IMP-M01-C02-N08-A",
+          "texto": "Me embalé, disculpá. Contame de vos, ¿cómo va todo por casa?",
+          "tecnica": "Reparación",
+          "intencion": "Reparación",
+          "puntos": 2,
+          "feedback": "Reconocés la presión sin pedir que se justifique.",
+          "transiciones": [
+            {
+              "si": "*",
+              "destino": "IMP-M01-C02-F1",
+              "replica_final": "Todo bien, che. Te tengo que contar una cosa.",
+              "id": "IMP-M01-C02-N08-A-T1"
+            }
+          ],
+          "conocimientos": [],
+          "intencion_id": "IMP-M01-C02-N08-A-INT"
+        },
+        {
+          "id": "IMP-M01-C02-N08-B",
+          "texto": "Dale, lo dejamos acá. Te lo paso por mensaje y lo ves otro día.",
+          "tecnica": "Cambiar de canal",
+          "intencion": "Cambiar de canal",
+          "puntos": 0,
+          "feedback": "Cambiar de canal mantiene la insistencia.",
+          "transiciones": [
+            {
+              "si": "*",
+              "destino": "IMP-M01-C02-F3",
+              "replica_final": "No, por mensaje tampoco.",
+              "id": "IMP-M01-C02-N08-B-T1"
+            }
+          ],
+          "conocimientos": [],
+          "intencion_id": "IMP-M01-C02-N08-B-INT"
+        },
+        {
+          "id": "IMP-M01-C02-N08-C",
+          "texto": "Ta, era porque pensé que te podía interesar. Seguimos con el café.",
+          "tecnica": "Aceptación defensiva",
+          "intencion": "Aceptación defensiva",
+          "puntos": 1,
+          "feedback": "Te detenés, pero la explicación puede sonar defensiva.",
+          "transiciones": [
+            {
+              "si": "*",
+              "destino": "IMP-M01-C02-F2",
+              "replica_final": "Bueno, ta. Pedimos otro café.",
+              "id": "IMP-M01-C02-N08-C-T1"
+            }
+          ],
+          "conocimientos": [],
+          "intencion_id": "IMP-M01-C02-N08-C-INT"
+        }
+      ],
+      "gesto_id": "IMP-M01-C02-N08-GES",
+      "emocion_id": "IMP-M01-C02-N08-EMO",
+      "intencion_id": "IMP-M01-C02-N08-INT"
+    },
+    "IMP-M01-C02-N09": {
+      "id": "IMP-M01-C02-N09",
+      "titulo": "Un rato esta semana",
+      "emocion": "Interés",
+      "intensidad": 2,
+      "intencion": "Acordar una charla breve",
+      "gesto": "Desbloquea el celular.",
+      "competencia": "Proponer alternativas",
+      "intervencion": "Dale, pero ahora tengo que volver al taller. Esta semana después de las siete puedo hacerme diez minutos.",
+      "fuentes": [
+        "P"
+      ],
+      "editorial": {
+        "estado": "en_revision",
+        "nota": ""
+      },
+      "opciones": [
+        {
+          "id": "IMP-M01-C02-N09-A",
+          "texto": "¿Hacemos una videollamada después de las siete? Decime qué día te queda cómodo y lo vemos en diez minutos.",
+          "tecnica": "Coordinar sin fecha",
+          "intencion": "Coordinar sin fecha",
+          "puntos": 1,
+          "feedback": "Respetás el límite. Él tendrá que proponer día y hora.",
+          "transiciones": [
+            {
+              "si": "*",
+              "destino": "IMP-M01-C02-N13",
+              "id": "IMP-M01-C02-N09-A-T1"
+            }
+          ],
+          "conocimientos": [],
+          "intencion_id": "IMP-M01-C02-N09-A-INT"
+        },
+        {
+          "id": "IMP-M01-C02-N09-B",
+          "texto": "¿Te sirve el lunes a las siete y media o el martes a las ocho? Te llamo por WhatsApp y en diez minutos lo vemos.",
+          "tecnica": "Alternativas de horario",
+          "intencion": "Alternativas de horario",
+          "puntos": 2,
+          "feedback": "Las dos franjas respetan el horario. Ofrecés una salida concreta y breve.",
+          "transiciones": [
+            {
+              "si": "*",
+              "destino": "IMP-M01-C02-N12",
+              "id": "IMP-M01-C02-N09-B-T1"
+            }
+          ],
+          "conocimientos": [],
+          "intencion_id": "IMP-M01-C02-N09-B-INT"
+        },
+        {
+          "id": "IMP-M01-C02-N09-C",
+          "texto": "El martes a las ocho tengo una charla grupal. Podés entrar un rato y salir cuando tengas que irte.",
+          "tecnica": "Cambiar el alcance",
+          "intencion": "Cambiar el alcance",
+          "puntos": 0,
+          "feedback": "La hora sirve, pero cambiaste una conversación personal por una grupal.",
+          "transiciones": [
+            {
+              "si": "*",
+              "destino": "IMP-M01-C02-N14",
+              "id": "IMP-M01-C02-N09-C-T1"
+            }
+          ],
+          "conocimientos": [],
+          "intencion_id": "IMP-M01-C02-N09-C-INT"
+        }
+      ],
+      "gesto_id": "IMP-M01-C02-N09-GES",
+      "emocion_id": "IMP-M01-C02-N09-EMO",
+      "intencion_id": "IMP-M01-C02-N09-INT"
+    },
+    "IMP-M01-C02-N10": {
+      "id": "IMP-M01-C02-N10",
+      "titulo": "Solo un mensaje",
+      "emocion": "Cautela",
+      "intensidad": 1,
+      "intencion": "Limitar el contacto",
+      "gesto": "Guarda el celular.",
+      "competencia": "Confirmar seguimiento",
+      "intervencion": "Mandame solo eso por WhatsApp mañana al mediodía. Yo te escribo si quiero saber más.",
+      "fuentes": [
+        "P"
+      ],
+      "editorial": {
+        "estado": "en_revision",
+        "nota": ""
+      },
+      "opciones": [
+        {
+          "id": "IMP-M01-C02-N10-A",
+          "texto": "Te lo mando al mediodía. El viernes te escribo a ver qué te pareció.",
+          "tecnica": "Seguimiento impuesto",
+          "intencion": "Seguimiento impuesto",
+          "puntos": 0,
+          "feedback": "Se reservó la iniciativa. Fijar otra consulta contradice el acuerdo.",
+          "transiciones": [
+            {
+              "si": "*",
+              "destino": "IMP-M01-C02-F3",
+              "replica_final": "No, dejá. Prefiero buscarte yo.",
+              "id": "IMP-M01-C02-N10-A-T1"
+            }
+          ],
+          "conocimientos": [],
+          "intencion_id": "IMP-M01-C02-N10-A-INT"
+        },
+        {
+          "id": "IMP-M01-C02-N10-B",
+          "texto": "Dale, mañana al mediodía te paso solo eso. Después, si te pinta, me escribís vos.",
+          "tecnica": "Confirmación precisa",
+          "intencion": "Confirmación precisa",
+          "puntos": 2,
+          "feedback": "Acordás canal, plazo y quién decide retomar.",
+          "transiciones": [
+            {
+              "si": "*",
+              "destino": "IMP-M01-C02-F4",
+              "replica_final": "Perfecto. Lo miro en el descanso.",
+              "id": "IMP-M01-C02-N10-B-T1"
+            }
+          ],
+          "conocimientos": [],
+          "intencion_id": "IMP-M01-C02-N10-B-INT"
+        },
+        {
+          "id": "IMP-M01-C02-N10-C",
+          "texto": "Dale, mañana te lo mando por WhatsApp y lo mirás cuando puedas.",
+          "tecnica": "Confirmación abierta",
+          "intencion": "Confirmación abierta",
+          "puntos": 1,
+          "feedback": "El permiso está claro. Falta confirmar la franja que pidió.",
+          "transiciones": [
+            {
+              "si": "*",
+              "destino": "IMP-M01-C02-F5",
+              "replica_final": "Acordate que al mediodía es cuando paro.",
+              "id": "IMP-M01-C02-N10-C-T1"
+            }
+          ],
+          "conocimientos": [],
+          "intencion_id": "IMP-M01-C02-N10-C-INT"
+        }
+      ],
+      "gesto_id": "IMP-M01-C02-N10-GES",
+      "emocion_id": "IMP-M01-C02-N10-EMO",
+      "intencion_id": "IMP-M01-C02-N10-INT"
+    },
+    "IMP-M01-C02-N11": {
+      "id": "IMP-M01-C02-N11",
+      "titulo": "La duda pendiente",
+      "emocion": "Desconfianza",
+      "intensidad": 3,
+      "intencion": "Pedir una respuesta directa",
+      "gesto": "Sostiene la mirada y hace una pausa.",
+      "competencia": "Reparar una evasiva",
+      "intervencion": "Te pregunté algo puntual, Pato. ¿Por qué me das tantas vueltas?",
+      "fuentes": [
+        "P",
+        "AG"
+      ],
+      "editorial": {
+        "estado": "en_revision",
+        "nota": ""
+      },
+      "opciones": [
+        {
+          "id": "IMP-M01-C02-N11-A",
+          "texto": "Me fui por las ramas. Jugar es gratis. Eso era lo que me preguntaste.",
+          "tecnica": "Rectificar",
+          "intencion": "Rectificar",
+          "puntos": 2,
+          "feedback": "Corregís el alcance sin usar la disculpa para volver a ofrecer algo.",
+          "transiciones": [
+            {
+              "si": "*",
+              "destino": "IMP-M01-C02-F1",
+              "replica_final": "Ah, ta. Eso quería saber.",
+              "id": "IMP-M01-C02-N11-A-T1"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "LOI-002",
+              "version": 1
+            }
+          ],
+          "intencion_id": "IMP-M01-C02-N11-A-INT"
+        },
+        {
+          "id": "IMP-M01-C02-N11-B",
+          "texto": "Jugar es gratis. Te hablaba de las otras opciones porque a veces la gente las mezcla.",
+          "tecnica": "Explicar de más",
+          "intencion": "Explicar de más",
+          "puntos": 1,
+          "feedback": "Das el dato, pero justificás el rodeo en vez de reconocerlo.",
+          "transiciones": [
+            {
+              "si": "*",
+              "destino": "IMP-M01-C02-F2",
+              "replica_final": "Bueno, ahora te entendí.",
+              "id": "IMP-M01-C02-N11-B-T1"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "LOI-002",
+              "version": 1
+            }
+          ],
+          "intencion_id": "IMP-M01-C02-N11-B-INT"
+        },
+        {
+          "id": "IMP-M01-C02-N11-C",
+          "texto": "Porque sin ver todas las opciones te podés quedar con una idea equivocada del juego.",
+          "tecnica": "Insistir",
+          "intencion": "Insistir",
+          "puntos": 0,
+          "feedback": "Volvés a esquivar una pregunta que tiene respuesta directa.",
+          "transiciones": [
+            {
+              "si": "*",
+              "destino": "IMP-M01-C02-F3",
+              "replica_final": "Ta, dejalo ahí.",
+              "id": "IMP-M01-C02-N11-C-T1"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "LOI-002",
+              "version": 1
+            }
+          ],
+          "intencion_id": "IMP-M01-C02-N11-C-INT"
+        }
+      ],
+      "gesto_id": "IMP-M01-C02-N11-GES",
+      "emocion_id": "IMP-M01-C02-N11-EMO",
+      "intencion_id": "IMP-M01-C02-N11-INT"
+    },
+    "IMP-M01-C02-N12": {
+      "id": "IMP-M01-C02-N12",
+      "titulo": "El martes",
+      "emocion": "Disposición",
+      "intensidad": 2,
+      "intencion": "Confirmar la llamada",
+      "gesto": "Marca el martes en el calendario.",
+      "competencia": "Confirmar compromiso",
+      "intervencion": "El martes a las ocho me sirve. ¿Me llamás vos?",
+      "fuentes": [
+        "P"
+      ],
+      "editorial": {
+        "estado": "en_revision",
+        "nota": ""
+      },
+      "opciones": [
+        {
+          "id": "IMP-M01-C02-N12-A",
+          "texto": "Sí, martes a las ocho te llamo por WhatsApp. Diez minutos para ver lo que me preguntaste.",
+          "tecnica": "Recapitulación",
+          "intencion": "Recapitulación",
+          "puntos": 2,
+          "feedback": "Confirmás responsable, canal, hora y duración.",
+          "transiciones": [
+            {
+              "si": "*",
+              "destino": "IMP-M01-C02-F6",
+              "replica_final": "Pronto, queda agendado.",
+              "id": "IMP-M01-C02-N12-A-T1"
+            }
+          ],
+          "conocimientos": [],
+          "intencion_id": "IMP-M01-C02-N12-A-INT"
+        },
+        {
+          "id": "IMP-M01-C02-N12-B",
+          "texto": "Dale, el martes te mando un mensaje y vemos cómo venís a esa hora.",
+          "tecnica": "Reabrir coordinación",
+          "intencion": "Reabrir coordinación",
+          "puntos": 1,
+          "feedback": "Un horario elegido vuelve a quedar en el aire.",
+          "transiciones": [
+            {
+              "si": "*",
+              "destino": "IMP-M01-C02-F7",
+              "replica_final": "Bueno, espero que me confirmes entonces.",
+              "id": "IMP-M01-C02-N12-B-T1"
+            }
+          ],
+          "conocimientos": [],
+          "intencion_id": "IMP-M01-C02-N12-B-INT"
+        },
+        {
+          "id": "IMP-M01-C02-N12-C",
+          "texto": "Sí, te llamo a las ocho. Si podés, guardate media hora así lo vemos con calma.",
+          "tecnica": "Ampliar la cita",
+          "intencion": "Ampliar la cita",
+          "puntos": 0,
+          "feedback": "Alargás el encuentro después de que fijó su disponibilidad.",
+          "transiciones": [
+            {
+              "si": "*",
+              "destino": "IMP-M01-C02-F8",
+              "replica_final": "Media hora no puedo. Mejor lo dejamos.",
+              "id": "IMP-M01-C02-N12-C-T1"
+            }
+          ],
+          "conocimientos": [],
+          "intencion_id": "IMP-M01-C02-N12-C-INT"
+        }
+      ],
+      "gesto_id": "IMP-M01-C02-N12-GES",
+      "emocion_id": "IMP-M01-C02-N12-EMO",
+      "intencion_id": "IMP-M01-C02-N12-INT"
+    },
+    "IMP-M01-C02-N13": {
+      "id": "IMP-M01-C02-N13",
+      "titulo": "Él propone",
+      "emocion": "Disposición",
+      "intensidad": 2,
+      "intencion": "Proponer su horario",
+      "gesto": "Consulta la agenda del taller.",
+      "competencia": "Aceptar una contrapropuesta",
+      "intervencion": "¿El lunes a las ocho por WhatsApp te queda bien? Ahí tengo diez minutos.",
+      "fuentes": [
+        "P"
+      ],
+      "editorial": {
+        "estado": "en_revision",
+        "nota": ""
+      },
+      "opciones": [
+        {
+          "id": "IMP-M01-C02-N13-A",
+          "texto": "El lunes puedo. Escribime antes de las ocho y arreglamos bien.",
+          "tecnica": "Confirmación parcial",
+          "intencion": "Confirmación parcial",
+          "puntos": 1,
+          "feedback": "Lo hacés repetir una coordinación casi resuelta.",
+          "transiciones": [
+            {
+              "si": "*",
+              "destino": "IMP-M01-C02-F7",
+              "replica_final": "Ta, te escribo si me acuerdo.",
+              "id": "IMP-M01-C02-N13-A-T1"
+            }
+          ],
+          "conocimientos": [],
+          "intencion_id": "IMP-M01-C02-N13-A-INT"
+        },
+        {
+          "id": "IMP-M01-C02-N13-B",
+          "texto": "El lunes me sirve. Te llamo a las siete cuando estés cerrando el taller.",
+          "tecnica": "Cambiar el horario",
+          "intencion": "Cambiar el horario",
+          "puntos": 0,
+          "feedback": "La hora elegida deja de coincidir con su propuesta.",
+          "transiciones": [
+            {
+              "si": "*",
+              "destino": "IMP-M01-C02-F8",
+              "replica_final": "A esa hora estoy atendiendo. Dejemos para otra vez.",
+              "id": "IMP-M01-C02-N13-B-T1"
+            }
+          ],
+          "conocimientos": [],
+          "intencion_id": "IMP-M01-C02-N13-B-INT"
+        },
+        {
+          "id": "IMP-M01-C02-N13-C",
+          "texto": "Sí, el lunes a las ocho te llamo por WhatsApp. Lo vemos en esos diez minutos.",
+          "tecnica": "Confirmar su propuesta",
+          "intencion": "Confirmar su propuesta",
+          "puntos": 2,
+          "feedback": "Aceptás el horario que ofreció sin volver a negociar.",
+          "transiciones": [
+            {
+              "si": "*",
+              "destino": "IMP-M01-C02-F9",
+              "replica_final": "Dale, espero tu llamada.",
+              "id": "IMP-M01-C02-N13-C-T1"
+            }
+          ],
+          "conocimientos": [],
+          "intencion_id": "IMP-M01-C02-N13-C-INT"
+        }
+      ],
+      "gesto_id": "IMP-M01-C02-N13-GES",
+      "emocion_id": "IMP-M01-C02-N13-EMO",
+      "intencion_id": "IMP-M01-C02-N13-INT"
+    },
+    "IMP-M01-C02-N14": {
+      "id": "IMP-M01-C02-N14",
+      "titulo": "Cuidar el formato",
+      "emocion": "Reserva",
+      "intensidad": 2,
+      "intencion": "Evitar una reunión grupal",
+      "gesto": "Deja el celular sobre la mesa.",
+      "competencia": "Recuperar la cita",
+      "intervencion": "En grupo no, che. Si es contigo solo, el martes a las ocho puedo.",
+      "fuentes": [
+        "P"
+      ],
+      "editorial": {
+        "estado": "en_revision",
+        "nota": ""
+      },
+      "opciones": [
+        {
+          "id": "IMP-M01-C02-N14-A",
+          "texto": "Somos poquitos y podés quedarte escuchando. Entrá el martes y después me contás.",
+          "tecnica": "Minimizar el límite",
+          "intencion": "Minimizar el límite",
+          "puntos": 0,
+          "feedback": "Ignorás una condición explícita.",
+          "transiciones": [
+            {
+              "si": "*",
+              "destino": "IMP-M01-C02-F8",
+              "replica_final": "Entonces dejá, Pato.",
+              "id": "IMP-M01-C02-N14-A-T1"
+            }
+          ],
+          "conocimientos": [],
+          "intencion_id": "IMP-M01-C02-N14-A-INT"
+        },
+        {
+          "id": "IMP-M01-C02-N14-B",
+          "texto": "Disculpá, entendí mal. El martes a las ocho te llamo yo por WhatsApp. Vos y yo, diez minutos.",
+          "tecnica": "Rectificar el formato",
+          "intencion": "Rectificar el formato",
+          "puntos": 2,
+          "feedback": "Recuperás el formato individual y el límite de tiempo.",
+          "transiciones": [
+            {
+              "si": "*",
+              "destino": "IMP-M01-C02-F6",
+              "replica_final": "Así sí. Te espero el martes.",
+              "id": "IMP-M01-C02-N14-B-T1"
+            }
+          ],
+          "conocimientos": [],
+          "intencion_id": "IMP-M01-C02-N14-B-INT"
+        },
+        {
+          "id": "IMP-M01-C02-N14-C",
+          "texto": "Dale, lo vemos vos y yo. El martes te escribo y terminamos de coordinar.",
+          "tecnica": "Aceptar sin precisar",
+          "intencion": "Aceptar sin precisar",
+          "puntos": 1,
+          "feedback": "Aceptás el formato y perdés la hora que ya propuso.",
+          "transiciones": [
+            {
+              "si": "*",
+              "destino": "IMP-M01-C02-F7",
+              "replica_final": "Ta, avisame con tiempo.",
+              "id": "IMP-M01-C02-N14-C-T1"
+            }
+          ],
+          "conocimientos": [],
+          "intencion_id": "IMP-M01-C02-N14-C-INT"
+        }
+      ],
+      "gesto_id": "IMP-M01-C02-N14-GES",
+      "emocion_id": "IMP-M01-C02-N14-EMO",
+      "intencion_id": "IMP-M01-C02-N14-INT"
+    },
+    "IMP-M01-C02-N15": {
+      "id": "IMP-M01-C02-N15",
+      "titulo": "Volver a la pregunta",
+      "emocion": "Duda",
+      "intensidad": 2,
+      "intencion": "Distinguir ingresos y actividad",
+      "gesto": "Deja de mover la taza.",
+      "competencia": "Aclarar sin sugerir ganancias",
+      "intervencion": "No preciso que me des una cifra. ¿Por dar una charla te pagan?",
+      "fuentes": [
+        "P",
+        "S"
+      ],
+      "editorial": {
+        "estado": "en_revision",
+        "nota": ""
+      },
+      "opciones": [
+        {
+          "id": "IMP-M01-C02-N15-A",
+          "texto": "Prefiero hablar de esa parte en privado. Acá te puedo contar cómo preparo las charlas.",
+          "tecnica": "Límite personal",
+          "intencion": "Límite personal",
+          "puntos": 1,
+          "feedback": "Podés reservarte datos, pero la otra persona sigue sin saber qué afirmás sobre la actividad.",
+          "transiciones": [
+            {
+              "si": "*",
+              "destino": "IMP-M01-C02-F2",
+              "replica_final": "Ta, dejémoslo para otro día.",
+              "id": "IMP-M01-C02-N15-A-T1"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "SAI-002",
+              "version": 1
+            }
+          ],
+          "intencion_id": "IMP-M01-C02-N15-A-INT"
+        },
+        {
+          "id": "IMP-M01-C02-N15-B",
+          "texto": "Me expliqué mal. Prefiero reservarme cómo arreglo yo esa parte. No des por hecho que se cobra por charla.",
+          "tecnica": "Retirar una insinuación",
+          "intencion": "Retirar una insinuación",
+          "puntos": 2,
+          "feedback": "Retirás la insinuación y expresás el límite. No presentás el acuerdo personal como regla para otros.",
+          "transiciones": [
+            {
+              "si": "*",
+              "destino": "IMP-M01-C02-F1",
+              "replica_final": "Bueno, gracias por decírmelo de frente.",
+              "id": "IMP-M01-C02-N15-B-T1"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "SAI-002",
+              "version": 1
+            }
+          ],
+          "intencion_id": "IMP-M01-C02-N15-B-INT"
+        },
+        {
+          "id": "IMP-M01-C02-N15-C",
+          "texto": "Por eso te digo que vengas a una charla. Cuando veas cómo se mueve el equipo vas a entender.",
+          "tecnica": "Insistencia ambigua",
+          "intencion": "Insistencia ambigua",
+          "puntos": 0,
+          "feedback": "Condicionás la aclaración a asistir y mantenés la insinuación.",
+          "transiciones": [
+            {
+              "si": "*",
+              "destino": "IMP-M01-C02-F3",
+              "replica_final": "Si para saber eso tengo que ir, paso.",
+              "id": "IMP-M01-C02-N15-C-T1"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "SAI-002",
+              "version": 1
+            }
+          ],
+          "intencion_id": "IMP-M01-C02-N15-C-INT"
+        }
+      ],
+      "gesto_id": "IMP-M01-C02-N15-GES",
+      "emocion_id": "IMP-M01-C02-N15-EMO",
+      "intencion_id": "IMP-M01-C02-N15-INT"
+    }
+  },
+  "desenlaces": {
+    "IMP-M01-C02-F1": {
+      "id": "IMP-M01-C02-F1",
+      "resultado": "Sin seguimiento · vínculo cuidado",
+      "emocion": "Conformidad",
+      "gesto": "Sonríe al despedirse.",
+      "gesto_id": "IMP-M01-C02-F1-GES",
+      "emocion_id": "IMP-M01-C02-F1-EMO",
+      "intensidad": 2
+    },
+    "IMP-M01-C02-F2": {
+      "id": "IMP-M01-C02-F2",
+      "resultado": "Sin seguimiento · cierre breve",
+      "emocion": "Cautela",
+      "gesto": "Asiente brevemente.",
+      "gesto_id": "IMP-M01-C02-F2-GES",
+      "emocion_id": "IMP-M01-C02-F2-EMO",
+      "intensidad": 2
+    },
+    "IMP-M01-C02-F3": {
+      "id": "IMP-M01-C02-F3",
+      "resultado": "Rechazo explícito",
+      "emocion": "Molestia",
+      "gesto": "Se aparta de la mesa.",
+      "gesto_id": "IMP-M01-C02-F3-GES",
+      "emocion_id": "IMP-M01-C02-F3-EMO",
+      "intensidad": 3
+    },
+    "IMP-M01-C02-F4": {
+      "id": "IMP-M01-C02-F4",
+      "resultado": "WhatsApp mañana al mediodía · sin insistir",
+      "emocion": "Conformidad",
+      "gesto": "Sonríe al despedirse.",
+      "gesto_id": "IMP-M01-C02-F4-GES",
+      "emocion_id": "IMP-M01-C02-F4-EMO",
+      "intensidad": 2
+    },
+    "IMP-M01-C02-F5": {
+      "id": "IMP-M01-C02-F5",
+      "resultado": "WhatsApp autorizado · franja reiterada",
+      "emocion": "Cautela",
+      "gesto": "Asiente brevemente.",
+      "gesto_id": "IMP-M01-C02-F5-GES",
+      "emocion_id": "IMP-M01-C02-F5-EMO",
+      "intensidad": 2
+    },
+    "IMP-M01-C02-F6": {
+      "id": "IMP-M01-C02-F6",
+      "resultado": "Cita personal martes 20 h",
+      "emocion": "Conformidad",
+      "gesto": "Sonríe al despedirse.",
+      "gesto_id": "IMP-M01-C02-F6-GES",
+      "emocion_id": "IMP-M01-C02-F6-EMO",
+      "intensidad": 2
+    },
+    "IMP-M01-C02-F7": {
+      "id": "IMP-M01-C02-F7",
+      "resultado": "Horario sin confirmar",
+      "emocion": "Cautela",
+      "gesto": "Asiente brevemente.",
+      "gesto_id": "IMP-M01-C02-F7-GES",
+      "emocion_id": "IMP-M01-C02-F7-EMO",
+      "intensidad": 2
+    },
+    "IMP-M01-C02-F8": {
+      "id": "IMP-M01-C02-F8",
+      "resultado": "Cita retirada",
+      "emocion": "Molestia",
+      "gesto": "Se aparta de la mesa.",
+      "gesto_id": "IMP-M01-C02-F8-GES",
+      "emocion_id": "IMP-M01-C02-F8-EMO",
+      "intensidad": 3
+    },
+    "IMP-M01-C02-F9": {
+      "id": "IMP-M01-C02-F9",
+      "resultado": "Cita personal lunes 20 h",
+      "emocion": "Conformidad",
+      "gesto": "Sonríe al despedirse.",
+      "gesto_id": "IMP-M01-C02-F9-GES",
+      "emocion_id": "IMP-M01-C02-F9-EMO",
+      "intensidad": 2
+    }
+  },
+  "escenario_id": "ESC-CAFE-01",
+  "personaje_id": "PER-AMIGO-01",
+  "protagonista_id": "PER-ALVARO",
+  "contrato": "imperium.puente/0.1"
+}

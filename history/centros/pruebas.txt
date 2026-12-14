@@ -1,0 +1,16 @@
+Ensayo, restauración, aislamiento y conflictos OK
+juego 153
+IMP-M01-C01-F6
+apuro 147
+IMP-M01-C01-F1
+actividad 135
+IMP-M01-C01-F13
+207
+juego 87
+IMP-M01-C02-F6
+tarea 81
+IMP-M01-C02-F6
+social 63
+IMP-M01-C02-F1
+123
+OK backup
