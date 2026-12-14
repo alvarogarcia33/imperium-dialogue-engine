@@ -1,0 +1,24 @@
+{
+  "schema": "schemas/conversacion.schema.json",
+  "knowledge": "knowledge/catalogo.json",
+  "conversations": {
+    "PR-001": {
+      "path": "conversations/drafts/PR-001.json",
+      "status": "en_revision",
+      "version": "1.0",
+      "sha256": "c712911bbf2eae19bae7a1b032153789607420c11e2cc270fb09278a70642b04"
+    },
+    "PR-002": {
+      "path": "conversations/drafts/PR-002.json",
+      "status": "en_revision",
+      "version": "1.0",
+      "sha256": "d7af7f273bab0be78e33644032a63c8c6291a141368e615475dc2daebe0df167"
+    },
+    "PR-003": {
+      "path": "conversations/drafts/PR-003.json",
+      "status": "en_revision",
+      "version": "1.0",
+      "sha256": "01118aa27822fa797efbd3a0edd63a4cc512d2297fef10eb3a077b4404918e36"
+    }
+  }
+}

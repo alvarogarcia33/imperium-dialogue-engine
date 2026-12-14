@@ -1,0 +1,58 @@
+{
+  "motor": "Chromium 133.0.6943.0",
+  "controles": [
+    "A/B/C",
+    "retroceso",
+    "comparación",
+    "reinicio",
+    "cronómetro",
+    "evaluación",
+    "repetición",
+    "laboratorio editorial"
+  ],
+  "errores": [],
+  "escenarios": [
+    {
+      "id": "PR-001",
+      "profiles": {
+        "abierto": 93,
+        "cauto": 81,
+        "social": 63
+      },
+      "depths": {
+        "3": 21,
+        "4": 54,
+        "5": 54
+      },
+      "unique": 129
+    },
+    {
+      "id": "PR-002",
+      "profiles": {
+        "abierto": 123,
+        "cauto": 105,
+        "social": 87
+      },
+      "depths": {
+        "3": 15,
+        "4": 63,
+        "5": 81
+      },
+      "unique": 159
+    },
+    {
+      "id": "PR-003",
+      "profiles": {
+        "abierto": 81,
+        "cauto": 93,
+        "social": 63
+      },
+      "depths": {
+        "3": 21,
+        "4": 54,
+        "5": 54
+      },
+      "unique": 129
+    }
+  ]
+}

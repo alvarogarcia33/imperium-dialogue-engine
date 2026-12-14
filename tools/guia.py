@@ -9,7 +9,7 @@ for alias,font in [('R','Liberation Sans'),('B','Liberation Sans:style=Bold'),('
 navy='#102F41';gold='#FFCF81';teal='#086756';grey='#425b6a';light='#eaf3f2'
 c=Canvas('docs/Guia-MetaEdu.pdf',pagesize=(595,842))
 c.setTitle('MetaEdu | Prospección en 30 segundos · Guía de Álvaro')
-ms=[json.load(open('conversations/drafts/PR-00%d.json'%i)) for i in range(1,4)]
+ms=[json.loads(Path(json.loads(Path('index.json').read_bytes())['conversations']['PR-00%d'%i]['path']).read_bytes()) for i in range(1,4)]
 def box(x,y,w,h,col):
  c.setFillColor(col);c.rect(x,842-y-h,w,h,stroke=0,fill=1)
 def txt(x,y,s,size=12,font='R',color=navy,w=507,step=None):
