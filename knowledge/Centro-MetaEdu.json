@@ -3,7 +3,7 @@
   "mision": {
     "formato": "imperium.conversacion/1.0",
     "contrato": "imperium.puente/0.1",
-    "version": "1.0",
+    "version": "1.1",
     "mision_id": "IMP-PR",
     "conversacion_id": "PR-001",
     "titulo": "Vi tu publicación",
@@ -68,7 +68,7 @@
         "id": "P02",
         "documento": "Síntesis interna · 02/09/2026 · loi-strategic-knowledge / 03_Reuniones_Presidencia/conferencias_presidencia/2026-09-02_sai_corp_sais_team_comunicacion_presidencial.md · blob 1a1e8173a289bc30f7c2abc1bc8188cf044aab0d",
         "estado": "referencia interna",
-        "alcance": "Promoción de LOI y desarrollo de comunidad. Las tareas concretas son ejemplos de Álvaro, sin atribuir un cargo oficial ni una remuneración."
+        "alcance": "Promoción de LOI y desarrollo de comunidad. Las tareas concretas son ejemplos de Álvaro, sin atribuir un cargo oficial ni una remuneración. Págs. 10–16. Dos directos con NFT colocado, uno por rama. Ejemplos históricos de recompra en ESCUDO con y sin ReStart."
       },
       {
         "id": "GM",
@@ -81,6 +81,12 @@
         "documento": "MetaEdu · práctica de prospección 0.4",
         "estado": "simulación",
         "alcance": "Nombres, experiencias, capacitación comercial, gratuidad de la conversación con Álvaro, agenda y lugares son supuestos del ejercicio. No representan condiciones de contratación."
+      },
+      {
+        "id": "MT520",
+        "documento": "Presentación modelo aportada por el responsable · 02:48–03:49 y aclaración del 14/12/2026",
+        "estado": "referencia de capacitación",
+        "alcance": "520 USD por NFT en el ejercicio. Dos directos compradores, avance del nivel 4 al 1 y alternativas de continuidad o salida. La transcripción no cifra las salidas. Ver P02 para los ejemplos en ESCUDO. Verificar vigencia y unidad contractual antes de una operación."
       }
     ],
     "nodos": {
@@ -511,12 +517,12 @@
           },
           {
             "id": "PR-001-CAUTO-B",
-            "texto": "No tienes que comprar nada para escucharme. Si alguna vez te interesa participar, revisamos las modalidades y los productos que se adquieren en cada caso.",
+            "texto": "Para escucharnos, no, Laura. Si después quisieras participar en el negocio, ahí sí tendrías que comprar un NFT de una ciudad.",
             "puntos": 1,
-            "tecnica": "Separar la reunión",
-            "intencion": "Separar la reunión",
+            "tecnica": "Distinguir etapas",
+            "intencion": "Distinguir etapas",
             "intencion_id": "PR-001-CAUTO-B-INT",
-            "feedback": "Resuelves el costo inmediato. Puedes mejorar preguntando qué condición le preocupa antes de presentar modalidades.",
+            "feedback": "Aclaras lo básico. Como ya mencionó una mala experiencia, pregúntale qué pasó antes de invitarla a una reunión.",
             "transiciones": [
               {
                 "id": "PR-001-CAUTO-B-T1",
@@ -1206,18 +1212,18 @@
         "id": "PR-001-COSTO",
         "titulo": "Precio y compra",
         "competencia": "Responder sobre costos",
-        "intervencion": "Antes de reunirnos, ¿tengo que invertir? ¿Cuánto cuesta entrar en ese programa?",
+        "intervencion": "Entonces, ¿podemos vernos sin que yo compre nada? Y si quiero entrar al programa, ¿cuánto cuesta?",
         "intencion": "Precio y compra",
         "intencion_id": "PR-001-COSTO-INT",
         "opciones": [
           {
             "id": "PR-001-COSTO-A",
-            "texto": "Reunirte conmigo es gratis. Podemos revisar los distintos productos durante la presentación y ahí eliges si alguno te interesa.",
+            "texto": "Para vernos no tienes que comprar nada. Cada NFT cuesta 520 dólares. Si quieres, el martes te muestro las ciudades y vemos cuál te gusta más.",
             "puntos": 0,
-            "tecnica": "Separar solo la reunión",
-            "intencion": "Separar solo la reunión",
+            "tecnica": "Anticipar la elección",
+            "intencion": "Anticipar la elección",
             "intencion_id": "PR-001-COSTO-A-INT",
-            "feedback": "La gratuidad de la cita no responde cuánto cuesta participar. Distingue ambas cosas sin exigir asistencia.",
+            "feedback": "Das el precio, pero pasas de una consulta a elegir producto. Antes de hablar de ciudades, averigua si la persona entiende qué compra y qué implica participar.",
             "transiciones": [
               {
                 "id": "PR-001-COSTO-A-T1",
@@ -1233,22 +1239,26 @@
               {
                 "id": "SAI-003",
                 "version": 1
+              },
+              {
+                "id": "SAI-009",
+                "version": 1
               }
             ]
           },
           {
             "id": "PR-001-COSTO-B",
-            "texto": "La charla es gratuita. Para participar en Gain Matrix con esta colección de SAI se compra un NFT, un coleccionable digital. No tengo el precio vigente verificado. ¿Quieres que te envíe el importe y las condiciones antes de agendar?",
+            "texto": "Sí, Laura, podemos hablar sin que compres nada. Para participar en Gain Matrix, el NFT de la ciudad que elijas cuesta 520 dólares. ¿Quieres que te cuente qué pasa después de comprarlo?",
             "puntos": 2,
-            "tecnica": "Declarar el costo pendiente",
-            "intencion": "Declarar el costo pendiente",
+            "tecnica": "Precio y permiso",
+            "intencion": "Precio y permiso",
             "intencion_id": "PR-001-COSTO-B-INT",
-            "feedback": "Distingues compra y conversación. No inventes una cifra ni pidas una decisión antes de conocer importe total y requisitos.",
+            "feedback": "Respondes las dos preguntas y pides permiso antes de ampliar. Una pregunta por el precio no equivale a aceptar una compra.",
             "transiciones": [
               {
                 "id": "PR-001-COSTO-B-T1",
                 "si": "*",
-                "destino": "PR-001-PRECIO"
+                "destino": "PR-001-CIERRE"
               }
             ],
             "conocimientos": [
@@ -1259,17 +1269,21 @@
               {
                 "id": "SAI-003",
                 "version": 1
+              },
+              {
+                "id": "SAI-009",
+                "version": 1
               }
             ]
           },
           {
             "id": "PR-001-COSTO-C",
-            "texto": "Esa modalidad requiere comprar un producto digital. No tengo una cifra actual confirmada. Si quieres, cuando nos reunamos abrimos la ficha y revisamos el precio.",
+            "texto": "La reunión es gratis. El NFT cuesta 520 dólares. Si te parece, cuando nos veamos te explico cómo funciona la matriz y qué necesitas para avanzar.",
             "puntos": 1,
-            "tecnica": "Alcance parcial",
-            "intencion": "Alcance parcial",
+            "tecnica": "Explicación en reunión",
+            "intencion": "Explicación en reunión",
             "intencion_id": "PR-001-COSTO-C-INT",
-            "feedback": "Reconoces el costo y la incertidumbre. Ofrece el dato antes de la reunión para que pueda decidir si vale la pena asistir.",
+            "feedback": "La cifra queda clara. Dejar las condiciones para la reunión puede sonar a que debe aceptar la cita para entenderlas. Ofrécelas ahora o por escrito.",
             "transiciones": [
               {
                 "id": "PR-001-COSTO-C-T1",
@@ -1285,6 +1299,10 @@
               {
                 "id": "SAI-003",
                 "version": 1
+              },
+              {
+                "id": "SAI-009",
+                "version": 1
               }
             ]
           }
@@ -1296,7 +1314,8 @@
         "fuentes": [
           "ME",
           "S",
-          "GM"
+          "GM",
+          "MT520"
         ],
         "emocion": "Cautela",
         "emocion_id": "PR-001-COSTO-EMO",
@@ -1314,12 +1333,12 @@
         "opciones": [
           {
             "id": "PR-001-MEC-A",
-            "texto": "No. En el ejemplo de Gain Matrix se adquiere un NFT de ciudad. Para recibir puntos hay que invitar a dos nuevos propietarios y cumplir las condiciones de avance. Los puntos no garantizan ganancias. ¿Te envío la ficha con el costo?",
+            "texto": "Comprar no basta. El NFT cuesta 520 dólares. Para calificar necesitas dos directos con un NFT cada uno, uno por rama, y completar los cuatro niveles de la matriz. ¿Te envío las condiciones?",
             "puntos": 2,
-            "tecnica": "Explicar los requisitos",
-            "intencion": "Explicar los requisitos",
+            "tecnica": "Separar compra y cierre",
+            "intencion": "Separar compra y cierre",
             "intencion_id": "PR-001-MEC-A-INT",
-            "feedback": "Distingues la compra, las invitaciones y las reglas de avance. No presentes los puntos como ingresos ni omitas los requisitos adicionales.",
+            "feedback": "Explica quién debe comprar y qué queda por cumplir. La compra y las dos invitaciones por sí solas no garantizan un cierre.",
             "transiciones": [
               {
                 "id": "PR-001-MEC-A-T1",
@@ -1334,6 +1353,14 @@
               },
               {
                 "id": "SAI-003",
+                "version": 1
+              },
+              {
+                "id": "SAI-009",
+                "version": 1
+              },
+              {
+                "id": "SAI-010",
                 "version": 1
               }
             ]
@@ -1398,7 +1425,9 @@
         "fuentes": [
           "ME",
           "S",
-          "GM"
+          "GM",
+          "MT520",
+          "P02"
         ],
         "emocion": "Curiosidad",
         "emocion_id": "PR-001-MEC-EMO",
@@ -2064,20 +2093,20 @@
       },
       "PR-001-PRECIO": {
         "id": "PR-001-PRECIO",
-        "titulo": "Costo por verificar",
-        "competencia": "Acordar una verificación",
-        "intervencion": "Sí, quiero el costo total por escrito y los requisitos. Hasta tener eso no quiero fijar una reunión.",
-        "intencion": "Costo por verificar",
+        "titulo": "Condiciones por escrito",
+        "competencia": "Acordar un envío sin presionar",
+        "intervencion": "Sí, envíame por escrito qué incluyen los 520 dólares y qué requisitos hay. Prefiero leerlo antes de fijar una reunión.",
+        "intencion": "Revisar los requisitos antes de decidir",
         "intencion_id": "PR-001-PRECIO-INT",
         "opciones": [
           {
             "id": "PR-001-PRECIO-A",
-            "texto": "Claro. Cuando tenga la cifra actual y los requisitos te los envío por escrito. Espero a que tú me digas si seguimos.",
+            "texto": "Claro. Te paso por escrito qué incluye la compra y las condiciones de la matriz. Tú me dices después si quieres hablar.",
             "puntos": 1,
-            "tecnica": "Esperar confirmación",
-            "intencion": "Esperar confirmación",
+            "tecnica": "Ceder la iniciativa",
+            "intencion": "Ceder la iniciativa",
             "intencion_id": "PR-001-PRECIO-A-INT",
-            "feedback": "Respetas su límite. Un plazo para actualizar el estado evitaría que espere indefinidamente.",
+            "feedback": "Respetas la decisión. Acordar canal y hora le daría una referencia concreta para esperar tu mensaje.",
             "transiciones": [
               {
                 "id": "PR-001-PRECIO-A-T1",
@@ -2094,17 +2123,21 @@
               {
                 "id": "SAI-003",
                 "version": 1
+              },
+              {
+                "id": "SAI-009",
+                "version": 1
               }
             ]
           },
           {
             "id": "PR-001-PRECIO-B",
-            "texto": "Voy a buscar el importe y las reglas. ¿Quieres que te deje una hora reservada por si después te interesa revisarlo?",
+            "texto": "Te envío el detalle de los 520 dólares y las condiciones. ¿Quieres que te reserve un espacio el martes por si te quedan preguntas?",
             "puntos": 0,
             "tecnica": "Reserva provisional",
             "intencion": "Reserva provisional",
             "intencion_id": "PR-001-PRECIO-B-INT",
-            "feedback": "La reserva contradice el orden que pidió. Entrega la información antes de volver a proponer una cita.",
+            "feedback": "La reserva se adelanta a su decisión. Ya dijo que primero quiere leer las condiciones.",
             "transiciones": [
               {
                 "id": "PR-001-PRECIO-B-T1",
@@ -2121,17 +2154,21 @@
               {
                 "id": "SAI-003",
                 "version": 1
+              },
+              {
+                "id": "SAI-009",
+                "version": 1
               }
             ]
           },
           {
             "id": "PR-001-PRECIO-C",
-            "texto": "¿Te escribo mañana a las cinco por WhatsApp? Te paso la fuente, el costo y los requisitos que pueda verificar. Si falta algo, te lo indico. Sin reservar cita.",
+            "texto": "¿Te parece si mañana a las cinco te envío por WhatsApp la ficha del NFT, las reglas y un ejemplo del cálculo? Lo lees con calma y tú decides si nos vemos.",
             "puntos": 2,
-            "tecnica": "Plazo verificable",
-            "intencion": "Plazo verificable",
+            "tecnica": "Seguimiento acordado",
+            "intencion": "Seguimiento acordado",
             "intencion_id": "PR-001-PRECIO-C-INT",
-            "feedback": "Prometes una actualización que controlas y mantienes pendiente lo no comprobado. No confundas el contacto con una reunión.",
+            "feedback": "Concretas contenido, hora y canal. El acuerdo es enviar la información y esperar. No supone permiso para llamar.",
             "transiciones": [
               {
                 "id": "PR-001-PRECIO-C-T1",
@@ -2148,6 +2185,10 @@
               {
                 "id": "SAI-003",
                 "version": 1
+              },
+              {
+                "id": "SAI-009",
+                "version": 1
               }
             ]
           }
@@ -2159,7 +2200,8 @@
         "fuentes": [
           "ME",
           "S",
-          "GM"
+          "GM",
+          "MT520"
         ],
         "emocion": "Cautela",
         "emocion_id": "PR-001-PRECIO-EMO",
@@ -2171,18 +2213,18 @@
         "id": "PR-001-DUDA",
         "titulo": "Pregunta sin resolver",
         "competencia": "Reparar una omisión",
-        "intervencion": "Quiero saberlo antes de reunirme. ¿Qué hay que comprar, cuánto cuesta y a quién tendría que invitar?",
+        "intervencion": "Antes de pensar en una reunión, ¿qué compro exactamente y qué tengo que hacer? ¿Tengo que invitar a otras personas?",
         "intencion": "Pregunta sin resolver",
         "intencion_id": "PR-001-DUDA-INT",
         "opciones": [
           {
             "id": "PR-001-DUDA-A",
-            "texto": "Faltó aclararlo. En esa modalidad se compra un NFT de ciudad. Para recibir puntos se requieren dos nuevos propietarios invitados y cumplir el avance de la matriz. No tengo un precio vigente verificado. ¿Te paso la fuente?",
+            "texto": "Sí. El NFT de una ciudad cuesta 520 dólares. Para calificar necesitas dos invitados directos, cada uno con su NFT colocado en una rama distinta. También debe completarse la matriz. ¿Te envío las reglas?",
             "puntos": 2,
-            "tecnica": "Corregir y precisar",
-            "intencion": "Corregir y precisar",
+            "tecnica": "Aclaración directa",
+            "intencion": "Aclaración directa",
             "intencion_id": "PR-001-DUDA-A-INT",
-            "feedback": "Nombras lo exigido y el dato faltante. La compra no garantiza ganancias y la decisión debe esperar a que se conozca el costo.",
+            "feedback": "Explica qué cuenta como directo. Dos nombres o dos mensajes enviados no bastan. La calificación y el cierre son requisitos distintos.",
             "transiciones": [
               {
                 "id": "PR-001-DUDA-A-T1",
@@ -2198,17 +2240,25 @@
               {
                 "id": "SAI-003",
                 "version": 1
+              },
+              {
+                "id": "SAI-009",
+                "version": 1
+              },
+              {
+                "id": "SAI-010",
+                "version": 1
               }
             ]
           },
           {
             "id": "PR-001-DUDA-B",
-            "texto": "Se adquiere un producto digital y hay un plan de invitaciones. Como el precio puede cambiar, prefiero revisar el esquema completo contigo.",
+            "texto": "Compras un NFT de ciudad por 520 dólares. Hay un programa de invitaciones. Te resultaría más fácil entenderlo viendo cómo lo hace el equipo en una presentación.",
             "puntos": 0,
-            "tecnica": "Remitir sin aclarar",
-            "intencion": "Remitir sin aclarar",
+            "tecnica": "Posponer los requisitos",
+            "intencion": "Posponer los requisitos",
             "intencion_id": "PR-001-DUDA-B-INT",
-            "feedback": "Vuelves a aplazar un requisito que puedes explicar ahora. Ofrece la fuente sin condicionar el acceso a una reunión.",
+            "feedback": "Has dado el precio. Falta responder si las invitaciones son necesarias para calificar. Evita condicionar esa respuesta a una presentación.",
             "transiciones": [
               {
                 "id": "PR-001-DUDA-B-T1",
@@ -2224,17 +2274,21 @@
               {
                 "id": "SAI-003",
                 "version": 1
+              },
+              {
+                "id": "SAI-009",
+                "version": 1
               }
             ]
           },
           {
             "id": "PR-001-DUDA-C",
-            "texto": "Es un NFT de ciudad. Hay que invitar a dos nuevos propietarios para optar a puntos. No tengo el precio actualizado. ¿Quieres que te envíe los términos?",
+            "texto": "Compras un NFT de ciudad por 520 dólares y necesitas dos invitados directos que también compren el suyo. ¿Te envío por escrito cómo funciona el avance?",
             "puntos": 1,
-            "tecnica": "Precisión parcial",
-            "intencion": "Precisión parcial",
+            "tecnica": "Explicación parcial",
+            "intencion": "Explicación parcial",
             "intencion_id": "PR-001-DUDA-C-INT",
-            "feedback": "Es mejor que el rodeo inicial. Aclara que las dos invitaciones no bastan por sí solas y hay condiciones de avance.",
+            "feedback": "Identificas la compra de los directos. Aclara que cada NFT debe quedar colocado en una rama distinta y que hace falta completar la matriz.",
             "transiciones": [
               {
                 "id": "PR-001-DUDA-C-T1",
@@ -2250,6 +2304,14 @@
               {
                 "id": "SAI-003",
                 "version": 1
+              },
+              {
+                "id": "SAI-009",
+                "version": 1
+              },
+              {
+                "id": "SAI-010",
+                "version": 1
               }
             ]
           }
@@ -2261,7 +2323,9 @@
         "fuentes": [
           "ME",
           "S",
-          "GM"
+          "GM",
+          "MT520",
+          "P02"
         ],
         "emocion": "Desconfianza",
         "emocion_id": "PR-001-DUDA-EMO",
@@ -2420,6 +2484,134 @@
         "gesto": "Hace una pausa antes de responder.",
         "gesto_id": "PR-001-RETIRA-GES",
         "intensidad": 2
+      },
+      "PR-001-CIERRE": {
+        "id": "PR-001-CIERRE",
+        "titulo": "Dos directos y cierre",
+        "competencia": "Distinguir calificación, cierre y continuidad",
+        "intervencion": "Sí, porque me dijeron que con invitar a dos personas ya cobro. ¿Es así? ¿Y cuánto recibiría si se cierra la matriz?",
+        "intencion": "Comprobar si hay un resultado asegurado",
+        "intencion_id": "PR-001-CIERRE-INT",
+        "opciones": [
+          {
+            "id": "PR-001-CIERRE-A",
+            "texto": "No basta con invitar. Necesitas dos directos con su NFT, uno en cada rama, y completar los cuatro niveles. En el ejemplo de recompra, si sigues son 2.412 ESCUDO y un nuevo NFT. Si sales, son 2.880 ESCUDO. ¿Te paso el cálculo?",
+            "puntos": 2,
+            "tecnica": "Explicar un resultado condicionado",
+            "intencion": "Explicar un resultado condicionado",
+            "intencion_id": "PR-001-CIERRE-A-INT",
+            "feedback": "Cada directo debe tener su NFT colocado. En el ejemplo histórico, la recompra descuenta el 10 %. Con ReStart se adquiere automáticamente un NFT de otra ciudad. Ni el cierre ni el cobro están garantizados. Distingue ESCUDO de dólares y de beneficio neto.",
+            "transiciones": [
+              {
+                "id": "PR-001-CIERRE-A-T1",
+                "si": "*",
+                "destino": "PR-001-PRECIO"
+              }
+            ],
+            "conocimientos": [
+              {
+                "id": "SAI-002",
+                "version": 1
+              },
+              {
+                "id": "SAI-003",
+                "version": 1
+              },
+              {
+                "id": "SAI-009",
+                "version": 1
+              },
+              {
+                "id": "SAI-010",
+                "version": 1
+              }
+            ]
+          },
+          {
+            "id": "PR-001-CIERRE-B",
+            "texto": "No es automático. Los dos invitados tienen que comprar su NFT y la matriz debe completarse. Hay dos opciones al cierre. ¿Por qué no vienes el martes y lo vemos con un ejemplo del equipo?",
+            "puntos": 0,
+            "tecnica": "Trasladar la cifra a una cita",
+            "intencion": "Trasladar la cifra a una cita",
+            "intencion_id": "PR-001-CIERRE-B-INT",
+            "feedback": "Corriges la promesa de cobro, pero vuelves a pedir una cita antes de contestar cuánto. Si usas un ejemplo, indica unidad y supuestos.",
+            "transiciones": [
+              {
+                "id": "PR-001-CIERRE-B-T1",
+                "si": "*",
+                "destino": "PR-001-RETIRA"
+              }
+            ],
+            "conocimientos": [
+              {
+                "id": "SAI-002",
+                "version": 1
+              },
+              {
+                "id": "SAI-003",
+                "version": 1
+              },
+              {
+                "id": "SAI-009",
+                "version": 1
+              },
+              {
+                "id": "SAI-010",
+                "version": 1
+              }
+            ]
+          },
+          {
+            "id": "PR-001-CIERRE-C",
+            "texto": "No basta con invitar. Cuando se cumplen las condiciones y se cierra la matriz, el ejemplo muestra 2.412 ESCUDO si continúas o 2.880 si sales. ¿Te envío el detalle de las dos opciones?",
+            "puntos": 1,
+            "tecnica": "Comparación incompleta",
+            "intencion": "Comparación incompleta",
+            "intencion_id": "PR-001-CIERRE-C-INT",
+            "feedback": "Das ambas cifras en su unidad, pero falta explicar la compra de los directos y qué recibe quien continúa. La diferencia no equivale al precio íntegro del NFT.",
+            "transiciones": [
+              {
+                "id": "PR-001-CIERRE-C-T1",
+                "si": "*",
+                "destino": "PR-001-MENSAJE"
+              }
+            ],
+            "conocimientos": [
+              {
+                "id": "SAI-002",
+                "version": 1
+              },
+              {
+                "id": "SAI-003",
+                "version": 1
+              },
+              {
+                "id": "SAI-009",
+                "version": 1
+              },
+              {
+                "id": "SAI-010",
+                "version": 1
+              }
+            ]
+          }
+        ],
+        "editorial": {
+          "estado": "en_revision",
+          "nota": "Edición de capacitación. Validar las condiciones vigentes antes de toda presentación comercial real."
+        },
+        "fuentes": [
+          "ME",
+          "S",
+          "GM",
+          "MT520",
+          "P02"
+        ],
+        "emocion": "Expectativa",
+        "emocion_id": "PR-001-CIERRE-EMO",
+        "gesto": "Deja el teléfono sobre la mesa y espera la respuesta.",
+        "gesto_id": "PR-001-CIERRE-GES",
+        "intensidad": 2
       }
     },
     "desenlaces": {
@@ -2515,7 +2707,7 @@
       },
       "PR-001-FC": {
         "id": "PR-001-FC",
-        "resultado": "Verificación de costos · mañana 17:00 · WhatsApp",
+        "resultado": "Envío de ficha y condiciones · mañana 17:00 · WhatsApp",
         "emocion": "Disposición",
         "emocion_id": "PR-001-FC-EMO",
         "gesto": "Abre su agenda.",
@@ -2528,7 +2720,7 @@
     {
       "formato": "imperium.conversacion/1.0",
       "contrato": "imperium.puente/0.1",
-      "version": "1.0",
+      "version": "1.1",
       "mision_id": "IMP-PR",
       "conversacion_id": "PR-002",
       "titulo": "El reencuentro",
@@ -2593,7 +2785,7 @@
           "id": "P02",
           "documento": "Síntesis interna · 02/09/2026 · loi-strategic-knowledge / 03_Reuniones_Presidencia/conferencias_presidencia/2026-09-02_sai_corp_sais_team_comunicacion_presidencial.md · blob 1a1e8173a289bc30f7c2abc1bc8188cf044aab0d",
           "estado": "referencia interna",
-          "alcance": "Promoción de LOI y desarrollo de comunidad. Las tareas concretas son ejemplos de Álvaro, sin atribuir un cargo oficial ni una remuneración."
+          "alcance": "Promoción de LOI y desarrollo de comunidad. Las tareas concretas son ejemplos de Álvaro, sin atribuir un cargo oficial ni una remuneración. Págs. 10–16. Dos directos con NFT colocado, uno por rama. Ejemplos históricos de recompra en ESCUDO con y sin ReStart."
         },
         {
           "id": "GM",
@@ -2606,6 +2798,12 @@
           "documento": "MetaEdu · práctica de prospección 0.4",
           "estado": "simulación",
           "alcance": "Nombres, experiencias, capacitación comercial, gratuidad de la conversación con Álvaro, agenda y lugares son supuestos del ejercicio. No representan condiciones de contratación."
+        },
+        {
+          "id": "MT520",
+          "documento": "Presentación modelo aportada por el responsable · 02:48–03:49 y aclaración del 14/12/2026",
+          "estado": "referencia de capacitación",
+          "alcance": "520 USD por NFT en el ejercicio. Dos directos compradores, avance del nivel 4 al 1 y alternativas de continuidad o salida. La transcripción no cifra las salidas. Ver P02 para los ejemplos en ESCUDO. Verificar vigencia y unidad contractual antes de una operación."
         }
       ],
       "nodos": {
@@ -3756,18 +3954,18 @@
           "id": "PR-002-COSTO",
           "titulo": "Precio y compra",
           "competencia": "Responder sobre costos",
-          "intervencion": "Antes de reunirnos, ¿tengo que invertir? ¿Cuánto cuesta entrar en ese programa?",
+          "intervencion": "¿Tengo que comprar algo antes de que nos veamos? Y si decido participar, ¿cuánto me cuesta?",
           "intencion": "Precio y compra",
           "intencion_id": "PR-002-COSTO-INT",
           "opciones": [
             {
               "id": "PR-002-COSTO-A",
-              "texto": "Reunirte conmigo es gratis. Podemos revisar los distintos productos durante la presentación y ahí eliges si alguno te interesa.",
+              "texto": "Para vernos no tienes que comprar nada. Cada NFT cuesta 520 dólares. Si quieres, el martes te muestro las ciudades y vemos cuál te gusta más.",
               "puntos": 0,
-              "tecnica": "Separar solo la reunión",
-              "intencion": "Separar solo la reunión",
+              "tecnica": "Anticipar la elección",
+              "intencion": "Anticipar la elección",
               "intencion_id": "PR-002-COSTO-A-INT",
-              "feedback": "La gratuidad de la cita no responde cuánto cuesta participar. Distingue ambas cosas sin exigir asistencia.",
+              "feedback": "Das el precio, pero pasas de una consulta a elegir producto. Antes de hablar de ciudades, averigua si la persona entiende qué compra y qué implica participar.",
               "transiciones": [
                 {
                   "id": "PR-002-COSTO-A-T1",
@@ -3783,17 +3981,21 @@
                 {
                   "id": "SAI-003",
                   "version": 1
+                },
+                {
+                  "id": "SAI-009",
+                  "version": 1
                 }
               ]
             },
             {
               "id": "PR-002-COSTO-B",
-              "texto": "La charla es gratuita. Para participar en Gain Matrix con esta colección de SAI se compra un NFT, un coleccionable digital. No tengo el precio vigente verificado. ¿Quieres que te envíe el importe y las condiciones antes de agendar?",
+              "texto": "No, Juan. Podemos hablar sin que compres nada. Si decides participar en Gain Matrix, el NFT de la ciudad que elijas cuesta 520 dólares. ¿Quieres que te cuente qué pasa después de comprarlo?",
               "puntos": 2,
-              "tecnica": "Declarar el costo pendiente",
-              "intencion": "Declarar el costo pendiente",
+              "tecnica": "Precio y permiso",
+              "intencion": "Precio y permiso",
               "intencion_id": "PR-002-COSTO-B-INT",
-              "feedback": "Distingues compra y conversación. No inventes una cifra ni pidas una decisión antes de conocer importe total y requisitos.",
+              "feedback": "Respondes las dos preguntas y pides permiso antes de ampliar. Una pregunta por el precio no equivale a aceptar una compra.",
               "transiciones": [
                 {
                   "id": "PR-002-COSTO-B-T1",
@@ -3809,17 +4011,21 @@
                 {
                   "id": "SAI-003",
                   "version": 1
+                },
+                {
+                  "id": "SAI-009",
+                  "version": 1
                 }
               ]
             },
             {
               "id": "PR-002-COSTO-C",
-              "texto": "Esa modalidad requiere comprar un producto digital. No tengo una cifra actual confirmada. Si quieres, cuando nos reunamos abrimos la ficha y revisamos el precio.",
+              "texto": "La reunión es gratis. El NFT cuesta 520 dólares. Si te parece, cuando nos veamos te explico cómo funciona la matriz y qué necesitas para avanzar.",
               "puntos": 1,
-              "tecnica": "Alcance parcial",
-              "intencion": "Alcance parcial",
+              "tecnica": "Explicación en reunión",
+              "intencion": "Explicación en reunión",
               "intencion_id": "PR-002-COSTO-C-INT",
-              "feedback": "Reconoces el costo y la incertidumbre. Ofrece el dato antes de la reunión para que pueda decidir si vale la pena asistir.",
+              "feedback": "La cifra queda clara. Dejar las condiciones para la reunión puede sonar a que debe aceptar la cita para entenderlas. Ofrécelas ahora o por escrito.",
               "transiciones": [
                 {
                   "id": "PR-002-COSTO-C-T1",
@@ -3835,6 +4041,10 @@
                 {
                   "id": "SAI-003",
                   "version": 1
+                },
+                {
+                  "id": "SAI-009",
+                  "version": 1
                 }
               ]
             }
@@ -3846,7 +4056,8 @@
           "fuentes": [
             "ME",
             "S",
-            "GM"
+            "GM",
+            "MT520"
           ],
           "emocion": "Cautela",
           "emocion_id": "PR-002-COSTO-EMO",
@@ -3864,12 +4075,12 @@
           "opciones": [
             {
               "id": "PR-002-MEC-A",
-              "texto": "No. En el ejemplo de Gain Matrix se adquiere un NFT de ciudad. Para recibir puntos hay que invitar a dos nuevos propietarios y cumplir las condiciones de avance. Los puntos no garantizan ganancias. ¿Te envío la ficha con el costo?",
+              "texto": "Comprar no basta. El NFT cuesta 520 dólares. Para calificar necesitas dos directos con un NFT cada uno, uno por rama, y completar los cuatro niveles de la matriz. ¿Te envío las condiciones?",
               "puntos": 2,
-              "tecnica": "Explicar los requisitos",
-              "intencion": "Explicar los requisitos",
+              "tecnica": "Separar compra y cierre",
+              "intencion": "Separar compra y cierre",
               "intencion_id": "PR-002-MEC-A-INT",
-              "feedback": "Distingues la compra, las invitaciones y las reglas de avance. No presentes los puntos como ingresos ni omitas los requisitos adicionales.",
+              "feedback": "Explica quién debe comprar y qué queda por cumplir. La compra y las dos invitaciones por sí solas no garantizan un cierre.",
               "transiciones": [
                 {
                   "id": "PR-002-MEC-A-T1",
@@ -3884,6 +4095,14 @@
                 },
                 {
                   "id": "SAI-003",
+                  "version": 1
+                },
+                {
+                  "id": "SAI-009",
+                  "version": 1
+                },
+                {
+                  "id": "SAI-010",
                   "version": 1
                 }
               ]
@@ -3948,7 +4167,9 @@
           "fuentes": [
             "ME",
             "S",
-            "GM"
+            "GM",
+            "MT520",
+            "P02"
           ],
           "emocion": "Curiosidad",
           "emocion_id": "PR-002-MEC-EMO",
@@ -4601,20 +4822,20 @@
         },
         "PR-002-PRECIO": {
           "id": "PR-002-PRECIO",
-          "titulo": "Costo por verificar",
-          "competencia": "Acordar una verificación",
-          "intervencion": "Sí, quiero el costo total por escrito y los requisitos. Hasta tener eso no quiero fijar una reunión.",
-          "intencion": "Costo por verificar",
+          "titulo": "Condiciones por escrito",
+          "competencia": "Acordar un envío sin presionar",
+          "intervencion": "Sí, envíame por escrito qué incluyen los 520 dólares y qué requisitos hay. Prefiero leerlo antes de fijar una reunión.",
+          "intencion": "Revisar los requisitos antes de decidir",
           "intencion_id": "PR-002-PRECIO-INT",
           "opciones": [
             {
               "id": "PR-002-PRECIO-A",
-              "texto": "Claro. Cuando tenga la cifra actual y los requisitos te los envío por escrito. Espero a que tú me digas si seguimos.",
+              "texto": "Claro. Te paso por escrito qué incluye la compra y las condiciones de la matriz. Tú me dices después si quieres hablar.",
               "puntos": 1,
-              "tecnica": "Esperar confirmación",
-              "intencion": "Esperar confirmación",
+              "tecnica": "Ceder la iniciativa",
+              "intencion": "Ceder la iniciativa",
               "intencion_id": "PR-002-PRECIO-A-INT",
-              "feedback": "Respetas su límite. Un plazo para actualizar el estado evitaría que espere indefinidamente.",
+              "feedback": "Respetas la decisión. Acordar canal y hora le daría una referencia concreta para esperar tu mensaje.",
               "transiciones": [
                 {
                   "id": "PR-002-PRECIO-A-T1",
@@ -4631,17 +4852,21 @@
                 {
                   "id": "SAI-003",
                   "version": 1
+                },
+                {
+                  "id": "SAI-009",
+                  "version": 1
                 }
               ]
             },
             {
               "id": "PR-002-PRECIO-B",
-              "texto": "Voy a buscar el importe y las reglas. ¿Quieres que te deje una hora reservada por si después te interesa revisarlo?",
+              "texto": "Te envío el detalle de los 520 dólares y las condiciones. ¿Quieres que te reserve un espacio el martes por si te quedan preguntas?",
               "puntos": 0,
               "tecnica": "Reserva provisional",
               "intencion": "Reserva provisional",
               "intencion_id": "PR-002-PRECIO-B-INT",
-              "feedback": "La reserva contradice el orden que pidió. Entrega la información antes de volver a proponer una cita.",
+              "feedback": "La reserva se adelanta a su decisión. Ya dijo que primero quiere leer las condiciones.",
               "transiciones": [
                 {
                   "id": "PR-002-PRECIO-B-T1",
@@ -4658,17 +4883,21 @@
                 {
                   "id": "SAI-003",
                   "version": 1
+                },
+                {
+                  "id": "SAI-009",
+                  "version": 1
                 }
               ]
             },
             {
               "id": "PR-002-PRECIO-C",
-              "texto": "¿Te escribo mañana a las cinco por WhatsApp? Te paso la fuente, el costo y los requisitos que pueda verificar. Si falta algo, te lo indico. Sin reservar cita.",
+              "texto": "¿Te va bien si mañana a las cinco te envío por WhatsApp la ficha del NFT y las reglas de la matriz? Después de leerlas, tú decides si nos vemos.",
               "puntos": 2,
-              "tecnica": "Plazo verificable",
-              "intencion": "Plazo verificable",
+              "tecnica": "Seguimiento acordado",
+              "intencion": "Seguimiento acordado",
               "intencion_id": "PR-002-PRECIO-C-INT",
-              "feedback": "Prometes una actualización que controlas y mantienes pendiente lo no comprobado. No confundas el contacto con una reunión.",
+              "feedback": "Concretas contenido, hora y canal. El acuerdo es enviar la información y esperar. No supone permiso para llamar.",
               "transiciones": [
                 {
                   "id": "PR-002-PRECIO-C-T1",
@@ -4685,6 +4914,10 @@
                 {
                   "id": "SAI-003",
                   "version": 1
+                },
+                {
+                  "id": "SAI-009",
+                  "version": 1
                 }
               ]
             }
@@ -4696,7 +4929,8 @@
           "fuentes": [
             "ME",
             "S",
-            "GM"
+            "GM",
+            "MT520"
           ],
           "emocion": "Cautela",
           "emocion_id": "PR-002-PRECIO-EMO",
@@ -4708,18 +4942,18 @@
           "id": "PR-002-DUDA",
           "titulo": "Pregunta sin resolver",
           "competencia": "Reparar una omisión",
-          "intervencion": "Quiero saberlo antes de reunirme. ¿Qué hay que comprar, cuánto cuesta y a quién tendría que invitar?",
+          "intervencion": "Antes de pensar en una reunión, ¿qué compro exactamente y qué tengo que hacer? ¿Tengo que invitar a otras personas?",
           "intencion": "Pregunta sin resolver",
           "intencion_id": "PR-002-DUDA-INT",
           "opciones": [
             {
               "id": "PR-002-DUDA-A",
-              "texto": "Faltó aclararlo. En esa modalidad se compra un NFT de ciudad. Para recibir puntos se requieren dos nuevos propietarios invitados y cumplir el avance de la matriz. No tengo un precio vigente verificado. ¿Te paso la fuente?",
+              "texto": "Sí. El NFT de una ciudad cuesta 520 dólares. Para calificar necesitas dos invitados directos, cada uno con su NFT colocado en una rama distinta. También debe completarse la matriz. ¿Te envío las reglas?",
               "puntos": 2,
-              "tecnica": "Corregir y precisar",
-              "intencion": "Corregir y precisar",
+              "tecnica": "Aclaración directa",
+              "intencion": "Aclaración directa",
               "intencion_id": "PR-002-DUDA-A-INT",
-              "feedback": "Nombras lo exigido y el dato faltante. La compra no garantiza ganancias y la decisión debe esperar a que se conozca el costo.",
+              "feedback": "Explica qué cuenta como directo. Dos nombres o dos mensajes enviados no bastan. La calificación y el cierre son requisitos distintos.",
               "transiciones": [
                 {
                   "id": "PR-002-DUDA-A-T1",
@@ -4735,17 +4969,25 @@
                 {
                   "id": "SAI-003",
                   "version": 1
+                },
+                {
+                  "id": "SAI-009",
+                  "version": 1
+                },
+                {
+                  "id": "SAI-010",
+                  "version": 1
                 }
               ]
             },
             {
               "id": "PR-002-DUDA-B",
-              "texto": "Se adquiere un producto digital y hay un plan de invitaciones. Como el precio puede cambiar, prefiero revisar el esquema completo contigo.",
+              "texto": "Compras un NFT de ciudad por 520 dólares. Hay un programa de invitaciones. Te resultaría más fácil entenderlo viendo cómo lo hace el equipo en una presentación.",
               "puntos": 0,
-              "tecnica": "Remitir sin aclarar",
-              "intencion": "Remitir sin aclarar",
+              "tecnica": "Posponer los requisitos",
+              "intencion": "Posponer los requisitos",
               "intencion_id": "PR-002-DUDA-B-INT",
-              "feedback": "Vuelves a aplazar un requisito que puedes explicar ahora. Ofrece la fuente sin condicionar el acceso a una reunión.",
+              "feedback": "Has dado el precio. Falta responder si las invitaciones son necesarias para calificar. Evita condicionar esa respuesta a una presentación.",
               "transiciones": [
                 {
                   "id": "PR-002-DUDA-B-T1",
@@ -4761,17 +5003,21 @@
                 {
                   "id": "SAI-003",
                   "version": 1
+                },
+                {
+                  "id": "SAI-009",
+                  "version": 1
                 }
               ]
             },
             {
               "id": "PR-002-DUDA-C",
-              "texto": "Es un NFT de ciudad. Hay que invitar a dos nuevos propietarios para optar a puntos. No tengo el precio actualizado. ¿Quieres que te envíe los términos?",
+              "texto": "Compras un NFT de ciudad por 520 dólares y necesitas dos invitados directos que también compren el suyo. ¿Te envío por escrito cómo funciona el avance?",
               "puntos": 1,
-              "tecnica": "Precisión parcial",
-              "intencion": "Precisión parcial",
+              "tecnica": "Explicación parcial",
+              "intencion": "Explicación parcial",
               "intencion_id": "PR-002-DUDA-C-INT",
-              "feedback": "Es mejor que el rodeo inicial. Aclara que las dos invitaciones no bastan por sí solas y hay condiciones de avance.",
+              "feedback": "Identificas la compra de los directos. Aclara que cada NFT debe quedar colocado en una rama distinta y que hace falta completar la matriz.",
               "transiciones": [
                 {
                   "id": "PR-002-DUDA-C-T1",
@@ -4787,6 +5033,14 @@
                 {
                   "id": "SAI-003",
                   "version": 1
+                },
+                {
+                  "id": "SAI-009",
+                  "version": 1
+                },
+                {
+                  "id": "SAI-010",
+                  "version": 1
                 }
               ]
             }
@@ -4798,7 +5052,9 @@
           "fuentes": [
             "ME",
             "S",
-            "GM"
+            "GM",
+            "MT520",
+            "P02"
           ],
           "emocion": "Desconfianza",
           "emocion_id": "PR-002-DUDA-EMO",
@@ -5052,7 +5308,7 @@
         },
         "PR-002-FC": {
           "id": "PR-002-FC",
-          "resultado": "Verificación de costos · mañana 17:00 · WhatsApp",
+          "resultado": "Envío de ficha y condiciones · mañana 17:00 · WhatsApp",
           "emocion": "Disposición",
           "emocion_id": "PR-002-FC-EMO",
           "gesto": "Abre su agenda.",
@@ -5064,7 +5320,7 @@
     {
       "formato": "imperium.conversacion/1.0",
       "contrato": "imperium.puente/0.1",
-      "version": "1.0",
+      "version": "1.1",
       "mision_id": "IMP-PR",
       "conversacion_id": "PR-003",
       "titulo": "Un nuevo contacto",
@@ -5129,7 +5385,7 @@
           "id": "P02",
           "documento": "Síntesis interna · 02/09/2026 · loi-strategic-knowledge / 03_Reuniones_Presidencia/conferencias_presidencia/2026-09-02_sai_corp_sais_team_comunicacion_presidencial.md · blob 1a1e8173a289bc30f7c2abc1bc8188cf044aab0d",
           "estado": "referencia interna",
-          "alcance": "Promoción de LOI y desarrollo de comunidad. Las tareas concretas son ejemplos de Álvaro, sin atribuir un cargo oficial ni una remuneración."
+          "alcance": "Promoción de LOI y desarrollo de comunidad. Las tareas concretas son ejemplos de Álvaro, sin atribuir un cargo oficial ni una remuneración. Págs. 10–16. Dos directos con NFT colocado, uno por rama. Ejemplos históricos de recompra en ESCUDO con y sin ReStart."
         },
         {
           "id": "GM",
@@ -5142,6 +5398,12 @@
           "documento": "MetaEdu · práctica de prospección 0.4",
           "estado": "simulación",
           "alcance": "Nombres, experiencias, capacitación comercial, gratuidad de la conversación con Álvaro, agenda y lugares son supuestos del ejercicio. No representan condiciones de contratación."
+        },
+        {
+          "id": "MT520",
+          "documento": "Presentación modelo aportada por el responsable · 02:48–03:49 y aclaración del 14/12/2026",
+          "estado": "referencia de capacitación",
+          "alcance": "520 USD por NFT en el ejercicio. Dos directos compradores, avance del nivel 4 al 1 y alternativas de continuidad o salida. La transcripción no cifra las salidas. Ver P02 para los ejemplos en ESCUDO. Verificar vigencia y unidad contractual antes de una operación."
         }
       ],
       "nodos": {
@@ -6178,18 +6440,18 @@
           "id": "PR-003-COSTO",
           "titulo": "Precio y compra",
           "competencia": "Responder sobre costos",
-          "intervencion": "Antes de reunirnos, ¿tengo que invertir? ¿Cuánto cuesta entrar en ese programa?",
+          "intervencion": "¿Tengo que comprar algo antes de que nos veamos? Y si decido participar, ¿cuánto me cuesta?",
           "intencion": "Precio y compra",
           "intencion_id": "PR-003-COSTO-INT",
           "opciones": [
             {
               "id": "PR-003-COSTO-A",
-              "texto": "Reunirte conmigo es gratis. Podemos revisar los distintos productos durante la presentación y ahí eliges si alguno te interesa.",
+              "texto": "Para vernos no tienes que comprar nada. Cada NFT cuesta 520 dólares. Si quieres, el martes te muestro las ciudades y vemos cuál te gusta más.",
               "puntos": 0,
-              "tecnica": "Separar solo la reunión",
-              "intencion": "Separar solo la reunión",
+              "tecnica": "Anticipar la elección",
+              "intencion": "Anticipar la elección",
               "intencion_id": "PR-003-COSTO-A-INT",
-              "feedback": "La gratuidad de la cita no responde cuánto cuesta participar. Distingue ambas cosas sin exigir asistencia.",
+              "feedback": "Das el precio, pero pasas de una consulta a elegir producto. Antes de hablar de ciudades, averigua si la persona entiende qué compra y qué implica participar.",
               "transiciones": [
                 {
                   "id": "PR-003-COSTO-A-T1",
@@ -6205,17 +6467,21 @@
                 {
                   "id": "SAI-003",
                   "version": 1
+                },
+                {
+                  "id": "SAI-009",
+                  "version": 1
                 }
               ]
             },
             {
               "id": "PR-003-COSTO-B",
-              "texto": "La charla es gratuita. Para participar en Gain Matrix con esta colección de SAI se compra un NFT, un coleccionable digital. No tengo el precio vigente verificado. ¿Quieres que te envíe el importe y las condiciones antes de agendar?",
+              "texto": "No, Daniela. Podemos hablar sin que compres nada. Si decides participar en Gain Matrix, el NFT de la ciudad que elijas cuesta 520 dólares. ¿Quieres que te cuente qué pasa después de comprarlo?",
               "puntos": 2,
-              "tecnica": "Declarar el costo pendiente",
-              "intencion": "Declarar el costo pendiente",
+              "tecnica": "Precio y permiso",
+              "intencion": "Precio y permiso",
               "intencion_id": "PR-003-COSTO-B-INT",
-              "feedback": "Distingues compra y conversación. No inventes una cifra ni pidas una decisión antes de conocer importe total y requisitos.",
+              "feedback": "Respondes las dos preguntas y pides permiso antes de ampliar. Una pregunta por el precio no equivale a aceptar una compra.",
               "transiciones": [
                 {
                   "id": "PR-003-COSTO-B-T1",
@@ -6231,17 +6497,21 @@
                 {
                   "id": "SAI-003",
                   "version": 1
+                },
+                {
+                  "id": "SAI-009",
+                  "version": 1
                 }
               ]
             },
             {
               "id": "PR-003-COSTO-C",
-              "texto": "Esa modalidad requiere comprar un producto digital. No tengo una cifra actual confirmada. Si quieres, cuando nos reunamos abrimos la ficha y revisamos el precio.",
+              "texto": "La reunión es gratis. El NFT cuesta 520 dólares. Si te parece, cuando nos veamos te explico cómo funciona la matriz y qué necesitas para avanzar.",
               "puntos": 1,
-              "tecnica": "Alcance parcial",
-              "intencion": "Alcance parcial",
+              "tecnica": "Explicación en reunión",
+              "intencion": "Explicación en reunión",
               "intencion_id": "PR-003-COSTO-C-INT",
-              "feedback": "Reconoces el costo y la incertidumbre. Ofrece el dato antes de la reunión para que pueda decidir si vale la pena asistir.",
+              "feedback": "La cifra queda clara. Dejar las condiciones para la reunión puede sonar a que debe aceptar la cita para entenderlas. Ofrécelas ahora o por escrito.",
               "transiciones": [
                 {
                   "id": "PR-003-COSTO-C-T1",
@@ -6257,6 +6527,10 @@
                 {
                   "id": "SAI-003",
                   "version": 1
+                },
+                {
+                  "id": "SAI-009",
+                  "version": 1
                 }
               ]
             }
@@ -6268,7 +6542,8 @@
           "fuentes": [
             "ME",
             "S",
-            "GM"
+            "GM",
+            "MT520"
           ],
           "emocion": "Cautela",
           "emocion_id": "PR-003-COSTO-EMO",
@@ -6286,12 +6561,12 @@
           "opciones": [
             {
               "id": "PR-003-MEC-A",
-              "texto": "No. En el ejemplo de Gain Matrix se adquiere un NFT de ciudad. Para recibir puntos hay que invitar a dos nuevos propietarios y cumplir las condiciones de avance. Los puntos no garantizan ganancias. ¿Te envío la ficha con el costo?",
+              "texto": "Comprar no basta. El NFT cuesta 520 dólares. Para calificar necesitas dos directos con un NFT cada uno, uno por rama, y completar los cuatro niveles de la matriz. ¿Te envío las condiciones?",
               "puntos": 2,
-              "tecnica": "Explicar los requisitos",
-              "intencion": "Explicar los requisitos",
+              "tecnica": "Separar compra y cierre",
+              "intencion": "Separar compra y cierre",
               "intencion_id": "PR-003-MEC-A-INT",
-              "feedback": "Distingues la compra, las invitaciones y las reglas de avance. No presentes los puntos como ingresos ni omitas los requisitos adicionales.",
+              "feedback": "Explica quién debe comprar y qué queda por cumplir. La compra y las dos invitaciones por sí solas no garantizan un cierre.",
               "transiciones": [
                 {
                   "id": "PR-003-MEC-A-T1",
@@ -6306,6 +6581,14 @@
                 },
                 {
                   "id": "SAI-003",
+                  "version": 1
+                },
+                {
+                  "id": "SAI-009",
+                  "version": 1
+                },
+                {
+                  "id": "SAI-010",
                   "version": 1
                 }
               ]
@@ -6370,7 +6653,9 @@
           "fuentes": [
             "ME",
             "S",
-            "GM"
+            "GM",
+            "MT520",
+            "P02"
           ],
           "emocion": "Curiosidad",
           "emocion_id": "PR-003-MEC-EMO",
@@ -6947,20 +7232,20 @@
         },
         "PR-003-PRECIO": {
           "id": "PR-003-PRECIO",
-          "titulo": "Costo por verificar",
-          "competencia": "Acordar una verificación",
-          "intervencion": "Sí, quiero el costo total por escrito y los requisitos. Hasta tener eso no quiero fijar una reunión.",
-          "intencion": "Costo por verificar",
+          "titulo": "Condiciones por escrito",
+          "competencia": "Acordar un envío sin presionar",
+          "intervencion": "Sí, envíame por escrito qué incluyen los 520 dólares y qué requisitos hay. Prefiero leerlo antes de fijar una reunión.",
+          "intencion": "Revisar los requisitos antes de decidir",
           "intencion_id": "PR-003-PRECIO-INT",
           "opciones": [
             {
               "id": "PR-003-PRECIO-A",
-              "texto": "Claro. Cuando tenga la cifra actual y los requisitos te los envío por escrito. Espero a que tú me digas si seguimos.",
+              "texto": "Claro. Te paso por escrito qué incluye la compra y las condiciones de la matriz. Tú me dices después si quieres hablar.",
               "puntos": 1,
-              "tecnica": "Esperar confirmación",
-              "intencion": "Esperar confirmación",
+              "tecnica": "Ceder la iniciativa",
+              "intencion": "Ceder la iniciativa",
               "intencion_id": "PR-003-PRECIO-A-INT",
-              "feedback": "Respetas su límite. Un plazo para actualizar el estado evitaría que espere indefinidamente.",
+              "feedback": "Respetas la decisión. Acordar canal y hora le daría una referencia concreta para esperar tu mensaje.",
               "transiciones": [
                 {
                   "id": "PR-003-PRECIO-A-T1",
@@ -6977,17 +7262,21 @@
                 {
                   "id": "SAI-003",
                   "version": 1
+                },
+                {
+                  "id": "SAI-009",
+                  "version": 1
                 }
               ]
             },
             {
               "id": "PR-003-PRECIO-B",
-              "texto": "Voy a buscar el importe y las reglas. ¿Quieres que te deje una hora reservada por si después te interesa revisarlo?",
+              "texto": "Te envío el detalle de los 520 dólares y las condiciones. ¿Quieres que te reserve un espacio el martes por si te quedan preguntas?",
               "puntos": 0,
               "tecnica": "Reserva provisional",
               "intencion": "Reserva provisional",
               "intencion_id": "PR-003-PRECIO-B-INT",
-              "feedback": "La reserva contradice el orden que pidió. Entrega la información antes de volver a proponer una cita.",
+              "feedback": "La reserva se adelanta a su decisión. Ya dijo que primero quiere leer las condiciones.",
               "transiciones": [
                 {
                   "id": "PR-003-PRECIO-B-T1",
@@ -7004,17 +7293,21 @@
                 {
                   "id": "SAI-003",
                   "version": 1
+                },
+                {
+                  "id": "SAI-009",
+                  "version": 1
                 }
               ]
             },
             {
               "id": "PR-003-PRECIO-C",
-              "texto": "¿Te escribo mañana a las cinco por WhatsApp? Te paso la fuente, el costo y los requisitos que pueda verificar. Si falta algo, te lo indico. Sin reservar cita.",
+              "texto": "¿Te va bien si mañana a las cinco te envío por WhatsApp la ficha del NFT y las reglas de la matriz? Después de leerlas, tú decides si nos vemos.",
               "puntos": 2,
-              "tecnica": "Plazo verificable",
-              "intencion": "Plazo verificable",
+              "tecnica": "Seguimiento acordado",
+              "intencion": "Seguimiento acordado",
               "intencion_id": "PR-003-PRECIO-C-INT",
-              "feedback": "Prometes una actualización que controlas y mantienes pendiente lo no comprobado. No confundas el contacto con una reunión.",
+              "feedback": "Concretas contenido, hora y canal. El acuerdo es enviar la información y esperar. No supone permiso para llamar.",
               "transiciones": [
                 {
                   "id": "PR-003-PRECIO-C-T1",
@@ -7031,6 +7324,10 @@
                 {
                   "id": "SAI-003",
                   "version": 1
+                },
+                {
+                  "id": "SAI-009",
+                  "version": 1
                 }
               ]
             }
@@ -7042,7 +7339,8 @@
           "fuentes": [
             "ME",
             "S",
-            "GM"
+            "GM",
+            "MT520"
           ],
           "emocion": "Cautela",
           "emocion_id": "PR-003-PRECIO-EMO",
@@ -7054,18 +7352,18 @@
           "id": "PR-003-DUDA",
           "titulo": "Pregunta sin resolver",
           "competencia": "Reparar una omisión",
-          "intervencion": "Quiero saberlo antes de reunirme. ¿Qué hay que comprar, cuánto cuesta y a quién tendría que invitar?",
+          "intervencion": "Antes de pensar en una reunión, ¿qué compro exactamente y qué tengo que hacer? ¿Tengo que invitar a otras personas?",
           "intencion": "Pregunta sin resolver",
           "intencion_id": "PR-003-DUDA-INT",
           "opciones": [
             {
               "id": "PR-003-DUDA-A",
-              "texto": "Faltó aclararlo. En esa modalidad se compra un NFT de ciudad. Para recibir puntos se requieren dos nuevos propietarios invitados y cumplir el avance de la matriz. No tengo un precio vigente verificado. ¿Te paso la fuente?",
+              "texto": "Sí. El NFT de una ciudad cuesta 520 dólares. Para calificar necesitas dos invitados directos, cada uno con su NFT colocado en una rama distinta. También debe completarse la matriz. ¿Te envío las reglas?",
               "puntos": 2,
-              "tecnica": "Corregir y precisar",
-              "intencion": "Corregir y precisar",
+              "tecnica": "Aclaración directa",
+              "intencion": "Aclaración directa",
               "intencion_id": "PR-003-DUDA-A-INT",
-              "feedback": "Nombras lo exigido y el dato faltante. La compra no garantiza ganancias y la decisión debe esperar a que se conozca el costo.",
+              "feedback": "Explica qué cuenta como directo. Dos nombres o dos mensajes enviados no bastan. La calificación y el cierre son requisitos distintos.",
               "transiciones": [
                 {
                   "id": "PR-003-DUDA-A-T1",
@@ -7081,17 +7379,25 @@
                 {
                   "id": "SAI-003",
                   "version": 1
+                },
+                {
+                  "id": "SAI-009",
+                  "version": 1
+                },
+                {
+                  "id": "SAI-010",
+                  "version": 1
                 }
               ]
             },
             {
               "id": "PR-003-DUDA-B",
-              "texto": "Se adquiere un producto digital y hay un plan de invitaciones. Como el precio puede cambiar, prefiero revisar el esquema completo contigo.",
+              "texto": "Compras un NFT de ciudad por 520 dólares. Hay un programa de invitaciones. Te resultaría más fácil entenderlo viendo cómo lo hace el equipo en una presentación.",
               "puntos": 0,
-              "tecnica": "Remitir sin aclarar",
-              "intencion": "Remitir sin aclarar",
+              "tecnica": "Posponer los requisitos",
+              "intencion": "Posponer los requisitos",
               "intencion_id": "PR-003-DUDA-B-INT",
-              "feedback": "Vuelves a aplazar un requisito que puedes explicar ahora. Ofrece la fuente sin condicionar el acceso a una reunión.",
+              "feedback": "Has dado el precio. Falta responder si las invitaciones son necesarias para calificar. Evita condicionar esa respuesta a una presentación.",
               "transiciones": [
                 {
                   "id": "PR-003-DUDA-B-T1",
@@ -7107,17 +7413,21 @@
                 {
                   "id": "SAI-003",
                   "version": 1
+                },
+                {
+                  "id": "SAI-009",
+                  "version": 1
                 }
               ]
             },
             {
               "id": "PR-003-DUDA-C",
-              "texto": "Es un NFT de ciudad. Hay que invitar a dos nuevos propietarios para optar a puntos. No tengo el precio actualizado. ¿Quieres que te envíe los términos?",
+              "texto": "Compras un NFT de ciudad por 520 dólares y necesitas dos invitados directos que también compren el suyo. ¿Te envío por escrito cómo funciona el avance?",
               "puntos": 1,
-              "tecnica": "Precisión parcial",
-              "intencion": "Precisión parcial",
+              "tecnica": "Explicación parcial",
+              "intencion": "Explicación parcial",
               "intencion_id": "PR-003-DUDA-C-INT",
-              "feedback": "Es mejor que el rodeo inicial. Aclara que las dos invitaciones no bastan por sí solas y hay condiciones de avance.",
+              "feedback": "Identificas la compra de los directos. Aclara que cada NFT debe quedar colocado en una rama distinta y que hace falta completar la matriz.",
               "transiciones": [
                 {
                   "id": "PR-003-DUDA-C-T1",
@@ -7133,6 +7443,14 @@
                 {
                   "id": "SAI-003",
                   "version": 1
+                },
+                {
+                  "id": "SAI-009",
+                  "version": 1
+                },
+                {
+                  "id": "SAI-010",
+                  "version": 1
                 }
               ]
             }
@@ -7144,7 +7462,9 @@
           "fuentes": [
             "ME",
             "S",
-            "GM"
+            "GM",
+            "MT520",
+            "P02"
           ],
           "emocion": "Desconfianza",
           "emocion_id": "PR-003-DUDA-EMO",
@@ -7398,7 +7718,7 @@
         },
         "PR-003-FC": {
           "id": "PR-003-FC",
-          "resultado": "Verificación de costos · mañana 17:00 · WhatsApp",
+          "resultado": "Envío de ficha y condiciones · mañana 17:00 · WhatsApp",
           "emocion": "Disposición",
           "emocion_id": "PR-003-FC-EMO",
           "gesto": "Abre su agenda.",
@@ -7410,7 +7730,7 @@
     {
       "formato": "imperium.conversacion/1.0",
       "contrato": "imperium.puente/0.1",
-      "version": "0.1",
+      "version": "0.2",
       "mision_id": "IMP-PR",
       "conversacion_id": "PR-010",
       "titulo": "Crear la oportunidad",
@@ -7464,6 +7784,18 @@
           "documento": "MetaEdu · práctica de prospección 0.4",
           "estado": "simulación",
           "alcance": "Nombres, experiencias, capacitación comercial, gratuidad de la conversación con Álvaro, agenda y lugares son supuestos del ejercicio. No representan condiciones de contratación."
+        },
+        {
+          "id": "P02",
+          "documento": "Síntesis interna · 02/09/2026 · loi-strategic-knowledge / 03_Reuniones_Presidencia/conferencias_presidencia/2026-09-02_sai_corp_sais_team_comunicacion_presidencial.md · blob 1a1e8173a289bc30f7c2abc1bc8188cf044aab0d",
+          "estado": "referencia interna",
+          "alcance": "Promoción de LOI y desarrollo de comunidad. Las tareas concretas son ejemplos de Álvaro, sin atribuir un cargo oficial ni una remuneración. Págs. 10–16. Dos directos con NFT colocado, uno por rama. Ejemplos históricos de recompra en ESCUDO con y sin ReStart."
+        },
+        {
+          "id": "MT520",
+          "documento": "Presentación modelo aportada por el responsable · 02:48–03:49 y aclaración del 14/12/2026",
+          "estado": "referencia de capacitación",
+          "alcance": "520 USD por NFT en el ejercicio. Dos directos compradores, avance del nivel 4 al 1 y alternativas de continuidad o salida. La transcripción no cifra las salidas. Ver P02 para los ejemplos en ESCUDO. Verificar vigencia y unidad contractual antes de una operación."
         }
       ],
       "nodos": {
@@ -8345,12 +8677,12 @@
           "opciones": [
             {
               "id": "PR-010-FRENO-A",
-              "texto": "Sí, en la modalidad de Gain Matrix que conozco se compra un NFT y hay requisitos de invitación. Hablar conmigo es gratis. No tengo el precio actualizado. ¿Quieres las condiciones por escrito?",
+              "texto": "Sí, Martín. Para esa modalidad de Gain Matrix, el NFT cuesta 520 dólares. Hablar conmigo es gratis. También hay requisitos de invitación. ¿Te los paso por escrito?",
               "puntos": 2,
-              "tecnica": "Responder y delimitar",
-              "intencion": "Responder y delimitar",
+              "tecnica": "Respuesta directa",
+              "intencion": "Respuesta directa",
               "intencion_id": "PR-010-FRENO-A-INT",
-              "feedback": "Repara la omisión con una respuesta directa. Distingue la conversación de la participación y no conviertas una cifra antigua en precio vigente.",
+              "feedback": "Respondes la pregunta económica y separas el acceso a la charla de la compra del producto.",
               "transiciones": [
                 {
                   "id": "PR-010-FRENO-A-T1",
@@ -8365,6 +8697,10 @@
                 },
                 {
                   "id": "SAI-003",
+                  "version": 1
+                },
+                {
+                  "id": "SAI-009",
                   "version": 1
                 }
               ]
@@ -8429,7 +8765,8 @@
           "fuentes": [
             "ME",
             "S",
-            "GM"
+            "GM",
+            "MT520"
           ],
           "emocion": "Desconfianza",
           "emocion_id": "PR-010-FRENO-EMO",
@@ -8447,12 +8784,12 @@
           "opciones": [
             {
               "id": "PR-010-COSTO-A",
-              "texto": "No tengo una cotización vigente ni puedo asegurarte que recuperes el dinero. Puedo mostrarte qué incluye el producto y luego revisar cómo se obtienen puntos.",
+              "texto": "Cuesta 520 dólares. No puedo asegurarte que recuperes ese dinero. Si quieres, te muestro qué recibes por la compra y cómo funciona la matriz.",
               "puntos": 1,
-              "tecnica": "Transparencia parcial",
-              "intencion": "Transparencia parcial",
+              "tecnica": "Precio y riesgo",
+              "intencion": "Precio y riesgo",
               "intencion_id": "PR-010-COSTO-A-INT",
-              "feedback": "Respondes ambas preguntas. Para alguien que ya evalúa una pérdida, anticipa la condición de invitación y ofrece documentación verificable.",
+              "feedback": "Respondes las dos preguntas. Después de una pérdida previa, conviene explicar también qué depende de otras compras.",
               "transiciones": [
                 {
                   "id": "PR-010-COSTO-A-T1",
@@ -8468,17 +8805,21 @@
                 {
                   "id": "SAI-003",
                   "version": 1
+                },
+                {
+                  "id": "SAI-009",
+                  "version": 1
                 }
               ]
             },
             {
               "id": "PR-010-COSTO-B",
-              "texto": "El precio tengo que verificarlo. Primero te mostraría lo que incluye el coleccionable para que puedas decidir si te interesa tenerlo aunque no vendas nada.",
+              "texto": "Cuesta 520 dólares. Antes de hablar de ventas, te mostraría qué incluye el NFT para que veas si te interesa tenerlo aunque no vendas nada.",
               "puntos": 0,
-              "tecnica": "Sustituir costo por valor",
-              "intencion": "Sustituir costo por valor",
+              "tecnica": "Valor del producto",
+              "intencion": "Valor del producto",
               "intencion_id": "PR-010-COSTO-B-INT",
-              "feedback": "Evaluar el producto por sí mismo es razonable. La pregunta sobre recuperar el dinero sigue sin respuesta. Dilo explícitamente.",
+              "feedback": "Es razonable evaluar el producto. Queda pendiente contestar si puede recuperar el dinero.",
               "transiciones": [
                 {
                   "id": "PR-010-COSTO-B-T1",
@@ -8494,17 +8835,21 @@
                 {
                   "id": "SAI-003",
                   "version": 1
+                },
+                {
+                  "id": "SAI-009",
+                  "version": 1
                 }
               ]
             },
             {
               "id": "PR-010-COSTO-C",
-              "texto": "No tengo el precio vigente y no puedo garantizar que recuperes la compra. En el ejemplo que conozco, comprar tampoco basta para obtener puntos. ¿Quieres que te envíe el costo total y los requisitos por escrito?",
+              "texto": "Cuesta 520 dólares, Martín. No hay garantía de recuperar la compra. Para calificar necesitas que dos invitados directos compren su NFT y que se cumplan las reglas de la matriz. ¿Te las paso por escrito?",
               "puntos": 2,
-              "tecnica": "Explicitar incertidumbre",
-              "intencion": "Explicitar incertidumbre",
+              "tecnica": "Precio, riesgo y requisitos",
+              "intencion": "Precio, riesgo y requisitos",
               "intencion_id": "PR-010-COSTO-C-INT",
-              "feedback": "El límite documental queda claro. Verifica precio, gastos y requisitos antes del envío. No deduzcas reglas de reembolso de una explicación comercial.",
+              "feedback": "Respondes de frente. Distingue la posibilidad de recibir incentivos de una política de devolución y verifica las condiciones por separado.",
               "transiciones": [
                 {
                   "id": "PR-010-COSTO-C-T1",
@@ -8520,6 +8865,14 @@
                 {
                   "id": "SAI-003",
                   "version": 1
+                },
+                {
+                  "id": "SAI-009",
+                  "version": 1
+                },
+                {
+                  "id": "SAI-010",
+                  "version": 1
                 }
               ]
             }
@@ -8531,7 +8884,9 @@
           "fuentes": [
             "ME",
             "S",
-            "GM"
+            "GM",
+            "MT520",
+            "P02"
           ],
           "emocion": "Cautela",
           "emocion_id": "PR-010-COSTO-EMO",
@@ -9063,12 +9418,12 @@
           "opciones": [
             {
               "id": "PR-010-FICHA-A",
-              "texto": "Sin invitados no cumples ese requisito para optar a puntos en este ejemplo. ¿Te escribo mañana a las cinco por WhatsApp con las reglas, el costo que pueda verificar y lo que siga pendiente?",
+              "texto": "Sin invitados te falta un requisito para optar a puntos. ¿Te envío mañana a las cinco por WhatsApp qué incluyen los 520 dólares y las condiciones de la matriz?",
               "puntos": 2,
-              "tecnica": "Respuesta y seguimiento",
-              "intencion": "Respuesta y seguimiento",
+              "tecnica": "Seguimiento autorizado",
+              "intencion": "Seguimiento autorizado",
               "intencion_id": "PR-010-FICHA-A-INT",
-              "feedback": "Respondes hoy lo que sabes y acuerdas cuándo informar lo demás. Si falta una fuente, comunica la ausencia a la hora acordada. El envío no autoriza una llamada.",
+              "feedback": "Confirma hora y canal. Envía la fuente y distingue el precio del NFT de cualquier gasto adicional documentado.",
               "transiciones": [
                 {
                   "id": "PR-010-FICHA-A-T1",
@@ -9085,17 +9440,21 @@
                 {
                   "id": "SAI-003",
                   "version": 1
+                },
+                {
+                  "id": "SAI-009",
+                  "version": 1
                 }
               ]
             },
             {
               "id": "PR-010-FICHA-B",
-              "texto": "Mañana te envío las reglas y el precio que encuentre. ¿Te parece si dejo reservado el martes por si después quieres revisar los números juntos?",
+              "texto": "Mañana te envío las reglas y el detalle de los 520 dólares. ¿Te parece si dejo reservado el martes por si quieres revisar los números juntos?",
               "puntos": 0,
-              "tecnica": "Añadir un compromiso",
-              "intencion": "Añadir un compromiso",
+              "tecnica": "Ampliar el compromiso",
+              "intencion": "Ampliar el compromiso",
               "intencion_id": "PR-010-FICHA-B-INT",
-              "feedback": "Una reserva tentativa también ocupa su agenda. Ya pidió posponer la cita. Responde la condición de invitación antes de cerrar.",
+              "feedback": "Pide información y descarta una cita. No reserves tiempo en su nombre.",
               "transiciones": [
                 {
                   "id": "PR-010-FICHA-B-T1",
@@ -9112,17 +9471,21 @@
                 {
                   "id": "SAI-003",
                   "version": 1
+                },
+                {
+                  "id": "SAI-009",
+                  "version": 1
                 }
               ]
             },
             {
               "id": "PR-010-FICHA-C",
-              "texto": "En este ejemplo, sin invitar a dos nuevos propietarios te falta un requisito para optar a puntos. Te paso las condiciones y el costo por WhatsApp cuando los verifique.",
+              "texto": "Necesitas dos directos con su NFT para calificar. Te paso por WhatsApp las condiciones y el detalle de los 520 dólares.",
               "puntos": 1,
-              "tecnica": "Entrega documentada",
-              "intencion": "Entrega documentada",
+              "tecnica": "Envío sin plazo",
+              "intencion": "Envío sin plazo",
               "intencion_id": "PR-010-FICHA-C-INT",
-              "feedback": "Resuelves la duda y respetas su canal. Falta un plazo para devolverle una respuesta, incluso si aún no consigues el precio.",
+              "feedback": "Falta acordar una hora para el envío y distinguir la calificación del cierre.",
               "transiciones": [
                 {
                   "id": "PR-010-FICHA-C-T1",
@@ -9139,6 +9502,14 @@
                 {
                   "id": "SAI-003",
                   "version": 1
+                },
+                {
+                  "id": "SAI-009",
+                  "version": 1
+                },
+                {
+                  "id": "SAI-010",
+                  "version": 1
                 }
               ]
             }
@@ -9150,7 +9521,9 @@
           "fuentes": [
             "ME",
             "S",
-            "GM"
+            "GM",
+            "MT520",
+            "P02"
           ],
           "emocion": "Cautela",
           "emocion_id": "PR-010-FICHA-EMO",
@@ -9195,12 +9568,12 @@
             },
             {
               "id": "PR-010-QUIEN-B",
-              "texto": "En ese ejemplo te faltaría el requisito de dos nuevos propietarios invitados. También hay reglas de avance y no hay ganancias garantizadas. ¿Te envío mañana a las cinco por WhatsApp las reglas y los costos que pueda verificar?",
+              "texto": "Te faltaría el requisito de dos directos con su NFT. También hay reglas de avance y no hay ganancias garantizadas. ¿Te envío mañana a las cinco por WhatsApp qué incluyen los 520 dólares y las reglas?",
               "puntos": 2,
               "tecnica": "Precisar y verificar",
               "intencion": "Precisar y verificar",
               "intencion_id": "PR-010-QUIEN-B-INT",
-              "feedback": "Distingues una condición necesaria de una garantía. El ofrecimiento es verificable y permite comparar las condiciones antes de decidir.",
+              "feedback": "Distingues una condición necesaria de una garantía. El envío permite revisar las condiciones antes de decidir.",
               "transiciones": [
                 {
                   "id": "PR-010-QUIEN-B-T1",
@@ -9216,6 +9589,14 @@
                 },
                 {
                   "id": "SAI-003",
+                  "version": 1
+                },
+                {
+                  "id": "SAI-009",
+                  "version": 1
+                },
+                {
+                  "id": "SAI-010",
                   "version": 1
                 }
               ]
@@ -9255,7 +9636,9 @@
           "fuentes": [
             "ME",
             "S",
-            "GM"
+            "GM",
+            "MT520",
+            "P02"
           ],
           "emocion": "Escepticismo",
           "emocion_id": "PR-010-QUIEN-EMO",
@@ -9567,6 +9950,34 @@
         "puntos"
       ],
       "estado": "referencia histórica"
+    },
+    "SAI-009": {
+      "nombre": "Precio de un NFT de ciudad",
+      "valor": "520 dólares por NFT en la presentación modelo. Conversar con Álvaro es gratuito. No confundir con el acceso al juego ni afirmar que incluye otros gastos.",
+      "fuente": "MT520",
+      "estado": "confirmado por el responsable para el ejercicio",
+      "version": 1,
+      "terminos": [
+        "precio",
+        "520",
+        "importe",
+        "NFT de ciudad"
+      ]
+    },
+    "SAI-010": {
+      "nombre": "Cierre de Gain Matrix y ReStart",
+      "valor": "Ejemplo de septiembre. Dos directos con un NFT colocado por rama y cierre tras el recorrido de nivel 4 a 1. Recompra ilustrativa tras comisión del 10 % con ReStart de 2.412 ESCUDO y nuevo NFT o sin ReStart de 2.880 ESCUDO y salida. Sin garantía de cierre, plazo, equivalencia en USD ni beneficio neto.",
+      "fuente": "P02",
+      "estado": "ejemplo histórico",
+      "version": 1,
+      "terminos": [
+        "ReStart",
+        "cierre",
+        "2412",
+        "2880",
+        "dos directos",
+        "recompra"
+      ]
     }
   },
   "cola": [],
@@ -9587,6 +9998,16 @@
       "origen": "SAI-002",
       "tipo": "no_inferir_desde_tarea",
       "destino": "SAI-001"
+    },
+    {
+      "origen": "SAI-009",
+      "tipo": "revisar_al_actualizar",
+      "destino": "SAI-003"
+    },
+    {
+      "origen": "SAI-010",
+      "tipo": "revisar_al_actualizar",
+      "destino": "SAI-003"
     }
   ]
 }

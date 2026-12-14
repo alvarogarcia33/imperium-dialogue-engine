@@ -2,6 +2,10 @@
 
 Fuente central de conversaciones, conocimiento y evaluación de Imperium. La edición MetaEdu entrena prospección en 30 segundos. El motor cinematográfico mantiene sus propios recursos y su dirección audiovisual.
 
+## PR-001 · Precio y condiciones
+
+[Guía de la revisión 1.1](docs/PR-001-precio.md). En el perfil de dudas, B → B lleva al turno sobre el precio. B → A → C permite practicar la explicación del cierre y el seguimiento autorizado. La actualización del 11 de diciembre permanece como instantánea histórica, con textos anteriores.
+
 ## Nuevo ensayo · PR-010
 
 [Crear la oportunidad](conversations/drafts/PR-010.json) entrena cómo responder a una confidencia, explorar una objeción de fondo y reconocer una negativa. [Guía del instructor y rutas](docs/PR-010.md). En el laboratorio, elegir «Ya perdió dinero» para trabajar las invitaciones o «Perfil sorpresa» para descubrir la predisposición durante la conversación. Para el motor usar python tools/consume.py PR-010 --preview.
@@ -12,7 +16,7 @@ Fuente central de conversaciones, conocimiento y evaluación de Imperium. La edi
 
 | Contenido inicial | Nodos | Opciones | Rutas únicas | Ejecuciones por perfil combinadas |
 |---|---:|---:|---:|---:|
-| [PR-001 · Vi tu publicación](conversations/drafts/PR-001.json) | 27 | 81 | 129 | 237 |
+| [PR-001 · Vi tu publicación](conversations/drafts/PR-001.json) | 28 | 84 | 141 | 261 |
 | [PR-002 · El reencuentro](conversations/drafts/PR-002.json) | 27 | 81 | 159 | 315 |
 | [PR-003 · Un nuevo contacto](conversations/drafts/PR-003.json) | 25 | 75 | 129 | 237 |
 | [PR-010 · Crear la oportunidad](conversations/drafts/PR-010.json) | 21 | 63 | 129 | 237 |

@@ -13,5 +13,15 @@
     "origen": "SAI-002",
     "tipo": "no_inferir_desde_tarea",
     "destino": "SAI-001"
+  },
+  {
+    "origen": "SAI-009",
+    "tipo": "revisar_al_actualizar",
+    "destino": "SAI-003"
+  },
+  {
+    "origen": "SAI-010",
+    "tipo": "revisar_al_actualizar",
+    "destino": "SAI-003"
   }
 ]

@@ -5,26 +5,26 @@
     "PR-001": {
       "path": "conversations/drafts/PR-001.json",
       "status": "en_revision",
-      "version": "1.0",
-      "sha256": "c712911bbf2eae19bae7a1b032153789607420c11e2cc270fb09278a70642b04"
+      "version": "1.1",
+      "sha256": "c91833967998c213eddbc98e8cea48c83722860a37566c8da5e68f99a2013361"
     },
     "PR-002": {
       "path": "conversations/drafts/PR-002.json",
       "status": "en_revision",
-      "version": "1.0",
-      "sha256": "d7af7f273bab0be78e33644032a63c8c6291a141368e615475dc2daebe0df167"
+      "version": "1.1",
+      "sha256": "1309f1131808a637f51219f47fe2a20791590209a1a57bd6db6d9ac738c77ff0"
     },
     "PR-003": {
       "path": "conversations/drafts/PR-003.json",
       "status": "en_revision",
-      "version": "1.0",
-      "sha256": "01118aa27822fa797efbd3a0edd63a4cc512d2297fef10eb3a077b4404918e36"
+      "version": "1.1",
+      "sha256": "bb573dfbcf296e850d9c69abb496dc1ec8185d33fa3c9d27db154663af1b5e58"
     },
     "PR-010": {
       "path": "conversations/drafts/PR-010.json",
       "status": "en_revision",
-      "version": "0.1",
-      "sha256": "8650e40072c366515113110f472f8a90e9ebd2e653c8ba6cf80a3ff06e3eb949"
+      "version": "0.2",
+      "sha256": "d8a2e1f1b64f19c700957c61e10680f2fe16fa028427d1ba2bbb8d661608542d"
     }
   }
 }

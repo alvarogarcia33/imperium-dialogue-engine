@@ -55,7 +55,7 @@ for z,i,label in zip(ms,[1,2,0],['Laura · Pregunta por el equipo','Juan · Recu
  a=z['nodos'][z['inicio']]['opciones'][i];block(label,'«'+a['texto']+'»',13);y=txt(39,y-4,a['feedback'],11,'R',grey)+18
 block('Ensayo de 30 segundos','Activa el reloj cuando empiece a hablar el participante. Si termina en 18 segundos, deja el silencio. Pregunta al grupo qué actividad entendió y qué pregunta le haría. En la segunda vuelta, quita una frase y conserva el propósito.')
 finish()
-paths=[[('abierto','BAABC','Laura · práctica de precio'),('cauto','BA BB'.replace(' ',''),'Laura · compra anterior')],[('abierto','CAABC','Juan · cierre por alternativas'),('abierto','CB AAB'.replace(' ',''),'Juan · escuchar antes de agendar'),('abierto','CAC A'.replace(' ',''),'Juan · horario y agenda')],[('cauto','AABC','Daniela · costo antes de la cita'),('social','ABC','Daniela · prioridad distinta')]]
+paths=[[('abierto','BAABC','Laura · práctica de precio'),('cauto','BBBAC','Laura · precio y cierre')],[('abierto','CAABC','Juan · cierre por alternativas'),('abierto','CB AAB'.replace(' ',''),'Juan · escuchar antes de agendar'),('abierto','CAC A'.replace(' ',''),'Juan · horario y agenda')],[('cauto','AABC','Daniela · costo antes de la cita'),('social','ABC','Daniela · prioridad distinta')]]
 paths[1][2]=('abierto','CAB B'.replace(' ',''),'Juan · seguimiento autorizado')
 page('04    /    RUTAS DE PRÁCTICA','Rutas para conducir la discusión','rutas')
 for z,routes in zip(ms,paths):
@@ -64,7 +64,7 @@ for z,routes in zip(ms,paths):
   for ch in letters:
    a=z['nodos'][k]['opciones']['ABC'.index(ch)];score+=a['puntos'];ts=a['transiciones'];k=next((t for t in ts if t['si']==v),ts[0])['destino']
   block(label+'    /    '+' · '.join(letters),z['variantes'][v]+'   /   '+str(score)+' de '+str(2*len(letters))+' puntos. '+z['desenlaces'][k]['resultado']+'.',11)
-block('Control de información comercial','La referencia de Olympia del 4 de septiembre de 2026 sobre Sai World Tour y Gain Matrix describe adquisición de un NFT de ciudad, invitación a dos nuevos propietarios y condiciones de avance. No acredita un precio actual, un pago automático ni resultados futuros. Verifica la ficha vigente antes de una decisión real. La reunión gratuita es una oferta del personaje.',11)
+block('Control de información comercial','La presentación modelo indica 520 dólares por NFT. Los ejemplos históricos de recompra de septiembre están en ESCUDO. La calificación exige dos directos con NFT, uno por rama. El cierre requiere completar los cuatro niveles. No hay garantía de cierre, plazo o recuperación.',11)
 finish()
 for z in ms:
  p=z['conversacion_id'];ns=z['nodos'];fs=z['desenlaces']

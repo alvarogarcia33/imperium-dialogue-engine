@@ -112,5 +112,33 @@
       "puntos"
     ],
     "estado": "referencia histórica"
+  },
+  "SAI-009": {
+    "nombre": "Precio de un NFT de ciudad",
+    "valor": "520 dólares por NFT en la presentación modelo. Conversar con Álvaro es gratuito. No confundir con el acceso al juego ni afirmar que incluye otros gastos.",
+    "fuente": "MT520",
+    "estado": "confirmado por el responsable para el ejercicio",
+    "version": 1,
+    "terminos": [
+      "precio",
+      "520",
+      "importe",
+      "NFT de ciudad"
+    ]
+  },
+  "SAI-010": {
+    "nombre": "Cierre de Gain Matrix y ReStart",
+    "valor": "Ejemplo de septiembre. Dos directos con un NFT colocado por rama y cierre tras el recorrido de nivel 4 a 1. Recompra ilustrativa tras comisión del 10 % con ReStart de 2.412 ESCUDO y nuevo NFT o sin ReStart de 2.880 ESCUDO y salida. Sin garantía de cierre, plazo, equivalencia en USD ni beneficio neto.",
+    "fuente": "P02",
+    "estado": "ejemplo histórico",
+    "version": 1,
+    "terminos": [
+      "ReStart",
+      "cierre",
+      "2412",
+      "2880",
+      "dos directos",
+      "recompra"
+    ]
   }
 }

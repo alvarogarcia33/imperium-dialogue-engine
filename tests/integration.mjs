@@ -23,11 +23,27 @@ for (const [id,item] of Object.entries(index.conversations)) {
  }
  for(const profile of Object.keys(d.variantes)){
   const s=start(d,profile,{preview:true})
-  if(id==='PR-002' && d.version==='1.0'){
+  if(id==='PR-002' && ['1.0','1.1'].includes(d.version)){
    const next=choose(d,s,'PR-002-INI-C')
    assert.equal(next.id,'PR-002-'+({abierto:'NECESIDAD',cauto:'CAUTO',social:'SOCIAL'})[profile])
   }
   walk(s)
  }
  console.log(id,count)
+}
+
+for(const {path} of Object.values(index.conversations)){
+ const d=read(path), p=d.conversacion_id+'-'
+ if(!d.nodos[p+'COSTO']) continue
+ for(const a of d.nodos[p+'COSTO'].opciones) assert.match(a.texto,/520 dólares/)
+ assert.doesNotMatch(JSON.stringify(d.nodos),/no tengo (el precio|una cifra|una cotización)|precio tengo que verificarlo/i)
+ if(p!=='PR-001-') continue
+ let s=start(d,'cauto',{preview:true})
+ for(const letter of 'BBBAC'){
+  if(s.steps.length===2) assert.equal(s.id,p+'COSTO')
+  if(s.steps.length===3) assert.equal(s.id,p+'CIERRE')
+  s=choose(d,s,s.id+'-'+letter)
+ }
+ assert.equal(s.id,p+'FC')
+ assert.equal(s.points,9)
 }
