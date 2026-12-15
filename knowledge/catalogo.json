@@ -180,5 +180,32 @@
       "negativa",
       "terceros"
     ]
+  },
+  "OBJ-014": {
+    "nombre": "Fecha y posición inicial",
+    "valor": "La entrada del NFT en el nivel cuatro no demuestra igualdad de oportunidades, orden de cobro ni ventaja universal por antigüedad. Faltan resultados comparables.",
+    "fuente": "GM",
+    "estado": "criterio pedagógico en revisión",
+    "version": 1,
+    "terminos": [
+      "antigüedad",
+      "primero",
+      "nivel cuatro",
+      "llegar tarde"
+    ]
+  },
+  "OBJ-015": {
+    "nombre": "Comparación de grupos",
+    "valor": "Comparar por persona, mismo tiempo de observación, incluidos quienes se retiraron sin cobrar. Separar cierres, retiros, costos y saldo. Los ejercicios de Juan son ficticios.",
+    "fuente": "J02",
+    "estado": "criterio pedagógico en revisión",
+    "version": 1,
+    "terminos": [
+      "porcentaje",
+      "saldo",
+      "gastos",
+      "grupos",
+      "plazos"
+    ]
   }
 }

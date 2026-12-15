@@ -8,6 +8,12 @@
       "version": "0.1",
       "sha256": "12b28426962ad75dbf25c06440475dc0d936b728ddcf0f2eb32ec2150ccc16ea"
     },
+    "OBJ-002": {
+      "path": "conversations/drafts/OBJ-002.json",
+      "status": "en_revision",
+      "version": "0.1",
+      "sha256": "6f4f12e4a1f435ac883f46ca010fefd562a241795a8d60652675182caeda35b8"
+    },
     "PR-001": {
       "path": "conversations/drafts/PR-001.json",
       "status": "en_revision",

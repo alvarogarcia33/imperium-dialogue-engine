@@ -84,5 +84,11 @@
     "documento": "Imperium · Taller de objeciones · OBJ-001 v0.1",
     "estado": "simulación",
     "alcance": "Encuentro, hermano, tienda, capturas, solicitudes, agenda y emociones ficticios. No acreditan operaciones reales ni representan una verificación legal o financiera."
+  },
+  {
+    "id": "J02",
+    "documento": "Imperium · OBJ-002 · Caso del taller",
+    "estado": "ejercicio ficticio",
+    "alcance": "Juan, gastos, agenda, porcentajes y tamaños de grupos son ejemplos inventados. No representan resultados observados ni estimaciones de SAI."
   }
 ]

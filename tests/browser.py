@@ -11,18 +11,27 @@ with sync_playwright() as pw:
  assert t.locator('#stage .tile').count()==(3 if preview else 4)
  if not preview:
   t.locator('#stage .module').click()
-  assert t.locator('#stage .tile').count()==1
+  assert t.locator('#stage .tile').count()==2
   t.locator('#stage button',has_text='5 etapas').click()
   assert 'Escucha' in t.locator('#stage').inner_text()
   t.locator('#ret').click()
   for profile,route,result in [('preocupada','BCAB','PAUSA'),('analitica','BBCABCAB','INFORME'),('frontal','BABABCAB','INFORME'),('frontal','BAAC','RESPETO')]:
    t.select_option('#v4',profile)
-   t.locator('#stage .go').click()
+   t.locator('#stage .go').first.click()
    for letter in route:
     t.keyboard.press(letter)
     t.keyboard.press('ArrowRight')
    assert t.evaluate("phase==='end' && trail.at(-1).t.destino")==('OBJ-001-FIN-'+result)
    if result!='RESPETO':assert t.evaluate('trail.every(x=>x.a.puntos===2)')
+   t.evaluate('lobby()')
+  for profile,route,result,score in [('plazo','CBCC','PRIORIDAD',8),('interes','CBAA','ENVIO',8),('numeros','CACBBABC','CITA',16),('numeros','CACAB','RESPETO',8),('plazo','ABAB','ESCRITO',4)]:
+   t.select_option('#v5',profile)
+   t.locator('#stage .go').nth(1).click()
+   for letter in route:
+    t.keyboard.press(letter)
+    t.keyboard.press('ArrowRight')
+   assert t.evaluate("phase==='end' && trail.at(-1).t.destino")==('OBJ-002-FIN-'+result),route
+   assert t.evaluate("trail.reduce((n,x)=>n+x.a.puntos,0)")==score,route
    t.evaluate('lobby()')
   t.locator('#stage .module').click()
   t.select_option('#v3','sorpresa')

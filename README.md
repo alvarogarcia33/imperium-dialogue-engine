@@ -6,6 +6,8 @@ Fuente central de conversaciones, conocimiento y evaluación de Imperium. La edi
 
 [OBJ-001 · ¿Esto es una pirámide?](conversations/drafts/OBJ-001.json) · [Guía del instructor](docs/OBJ-001.md). Selecciona el módulo 02 en el laboratorio o abre lab/Imperium-MetaEdu.html#OBJ-001. Uso en ensayo mediante python tools/consume.py OBJ-001 --preview. Elige una clave de variantes del archivo y respeta sus límites de decisiones.
 
+[OBJ-002 · Siempre ganan los que entran primero](conversations/drafts/OBJ-002.json) · [Guía del taller](docs/OBJ-002.md). Ensayo con Juan mediante python tools/consume.py OBJ-002 --preview. El módulo 02 admite ambos escenarios, Laura y Juan.
+
 ## PR-001 · Precio y condiciones
 
 [Guía de la revisión 1.1](docs/PR-001-precio.md). En el perfil de dudas, B → B lleva al turno sobre el precio. B → A → C permite practicar la explicación del cierre y el seguimiento autorizado. La actualización del 11 de diciembre permanece como instantánea histórica, con textos anteriores.
@@ -25,6 +27,7 @@ Fuente central de conversaciones, conocimiento y evaluación de Imperium. La edi
 | [PR-003 · Un nuevo contacto](conversations/drafts/PR-003.json) | 25 | 75 | 129 | 237 |
 | [PR-010 · Crear la oportunidad](conversations/drafts/PR-010.json) | 21 | 63 | 129 | 237 |
 | [OBJ-001 · ¿Esto es una pirámide?](conversations/drafts/OBJ-001.json) | 20 | 60 | 615 | 1107 |
+| [OBJ-002 · Siempre ganan los que entran primero](conversations/drafts/OBJ-002.json) | 20 | 60 | 351 | 647 |
 
 ## Procedimiento para Codex en Cinematic Studio
 

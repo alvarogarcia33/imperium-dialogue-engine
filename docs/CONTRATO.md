@@ -45,3 +45,5 @@ El archivo conserva fuentes registradas, referencias y extractos incorporados. N
 IMP-OBJ comparte el contrato imperium.puente/0.1. OBJ-001 reutiliza PER-LAURA y PER-ALVARO y usa ESC-OBJ-001 para un segundo encuentro independiente. El perfil es una clave definida por cada conversación. OBJ-001 admite preocupada, analitica y frontal. La selección sorpresa se resuelve una vez por partida antes de la primera decisión.
 
 Leer evaluacion.minimo y evaluacion.maximo del JSON. El rango de prospección sigue siendo 3–5 y el de objeciones es 4–8. La extensión no exige un nuevo esquema. Las etiquetas de emoción y gesto son indicaciones para el adaptador. La réplica terminal pertenece a la transición. No trasladar automáticamente el permiso de contacto entre encuentros.
+
+OBJ-002 reutiliza PER-JUAN y PER-ALVARO en ESC-OBJ-002, taller de Juan. Se carga por separado de PR-002. Perfiles plazo, interes y numeros. La elección C de INI conduce respectivamente a PLAZO, VENTAJA o GRUPOS. El texto de las hojas de cálculo es ficticio. Evitar exponer las respuestas o los plazos del turno siguiente antes de votar.

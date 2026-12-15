@@ -11,3 +11,5 @@ Validación del 14/12/2026. Se ejecutaron las tres órdenes. En la edición de c
 Las pruebas de navegador ejercitan el voto por teclado, comparación, cronómetro, retorno, evaluación, repetición, respaldo y tamaños de pantalla. En revisión, las aprobaciones se simulan en memoria. No se escriben cambios editoriales. Los informes Pruebas.json y Validacion.json son los originales de la edición MetaEdu. La verificación del contrato audiovisual debe realizarse en el motor de destino.
 
 Módulo 02 · OBJ-001 incorpora 615 secuencias únicas y 1107 ejecuciones por perfil. Las pruebas del navegador incluyen el cambio de módulo, sus cinco etapas, los tres perfiles y un rechazo. Los cinco escenarios combinados suman 2157 ejecuciones y 1173 secuencias de opciones.
+
+OBJ-002 añade 351 secuencias y 647 ejecuciones, distribuidas en 215 para plazo, 203 para interes y 229 para numeros. La edición de seis escenarios suma 1524 secuencias y 2804 ejecuciones. Las cinco rutas de la guía de Juan se prueban con teclado en Chromium.

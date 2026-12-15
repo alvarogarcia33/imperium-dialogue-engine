@@ -11,3 +11,4 @@ Pruebas.json contiene resultados del navegador. Validacion.json incluye por fila
 PR-010 · La guía adicional PR-010.md incluye seis rutas de objeciones y cierre. Perfil sorpresa oculta la predisposición hasta el final.
 
 Módulo 02 · Selecciona Manejo de objeciones en la barra superior. La guía de Laura está en docs/OBJ-001.md.
+La guía adicional del taller de Juan está en docs/OBJ-002.md. Selecciona 02 · Manejo de objeciones y elige a Juan.
