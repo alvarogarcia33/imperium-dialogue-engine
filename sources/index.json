@@ -90,5 +90,59 @@
     "documento": "Imperium · OBJ-002 · Caso del taller",
     "estado": "ejercicio ficticio",
     "alcance": "Juan, gastos, agenda, porcentajes y tamaños de grupos son ejemplos inventados. No representan resultados observados ni estimaciones de SAI."
+  },
+  {
+    "id": "TGM",
+    "documento": "Términos y condiciones Gain Matrix · copia aportada el 15/12/2026 · §§1–12",
+    "estado": "en_revision",
+    "alcance": "Texto de trabajo sin URL, firma ni fecha efectiva corroboradas. Revisar la versión aceptada."
+  },
+  {
+    "id": "PORT",
+    "documento": "01_Olympia/markdown/11-09-2026_2-razones-para-obtener-nft-sai-s-world-tour-ahora-mismo_14475eb25733.md",
+    "estado": "en_revision",
+    "alcance": "Función de acceso descrita por Olympia. Disponibilidad no probada."
+  },
+  {
+    "id": "OPIR",
+    "documento": "02_GIG_OS/Asamblea_Accionistas/2026-09-25_RSL/RSL_votaciones_informacion_completa_2026-09-25.md",
+    "estado": "en_revision",
+    "alcance": "Votación y preparación condicionada, sin garantía de OPI."
+  },
+  {
+    "id": "PONZI",
+    "documento": "https://www.investor.gov/protect-your-investments/fraud/types-fraud/ponzi-scheme",
+    "estado": "en_revision",
+    "alcance": "Definición general estadounidense."
+  },
+  {
+    "id": "MMSAI",
+    "documento": "docs/Manual_Maestro_SAI_v1.0.md · 15/12/2026",
+    "estado": "rector interno",
+    "alcance": "Metodología SAI, §§2–5, 9–13. Escena de Laura ficticia. No constituye aval externo."
+  },
+  {
+    "id": "TST",
+    "documento": "Manual Maestro SAI v1.0 §7 · condiciones reproducidas 15/12/2026",
+    "estado": "referencia indirecta",
+    "alcance": "Sai’s Team §§1–6 según el manual. Sin original oficial fechado cotejado. Confirmar §6.1.1."
+  },
+  {
+    "id": "REST",
+    "documento": "Manual Maestro SAI v1.0 §6.1 · 15/12/2026",
+    "estado": "explicación aportada",
+    "alcance": "ReStart, costos y comisión del ejemplo. Falta anexo aplicable y conciliación con §8."
+  },
+  {
+    "id": "NBO",
+    "documento": "01_Olympia/markdown/11-09-2025_en-la-red-netsbo-io-hay-2-nuevos-validadores_42581e22df22.md · 11/09/2025",
+    "estado": "comunicación histórica",
+    "alcance": "Infraestructura NETSBO. No prueba contrato ni propiedad de un NFT particular."
+  },
+  {
+    "id": "GMIX",
+    "documento": "01_Olympia/markdown/24-09-2026_remuneración-en-sai-corp-qué-elegirá-usted_21fe3b238e39.md · 24/09/2026",
+    "estado": "comunicación histórica",
+    "alcance": "Mezcla anunciada frente a opciones excluyentes TGM §8. No asumir vigencia."
   }
 ]

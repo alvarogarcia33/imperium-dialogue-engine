@@ -5,8 +5,8 @@
     "OBJ-001": {
       "path": "conversations/drafts/OBJ-001.json",
       "status": "en_revision",
-      "version": "0.1",
-      "sha256": "12b28426962ad75dbf25c06440475dc0d936b728ddcf0f2eb32ec2150ccc16ea"
+      "version": "1.1",
+      "sha256": "1b3696b7adf3d6e6b94e04c4deb3eb5c0585628f2c0c5996fa18eb5355aba4e3"
     },
     "OBJ-002": {
       "path": "conversations/drafts/OBJ-002.json",

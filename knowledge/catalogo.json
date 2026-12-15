@@ -207,5 +207,449 @@
       "grupos",
       "plazos"
     ]
+  },
+  "OBJ-016": {
+    "nombre": "Ponzi",
+    "valor": "Fraude en que fondos nuevos pagan supuestos rendimientos a inversores anteriores.",
+    "fuente": "PONZI",
+    "version": 1,
+    "estado": "V · en_revision",
+    "terminos": [
+      "Ponzi"
+    ],
+    "limite": "Definición general sin dictamen local.",
+    "pendiente": "Flujos económicos de esta operación.",
+    "revision": "2026-12-15",
+    "id_manual": "MM-Z"
+  },
+  "LOI-006": {
+    "nombre": "Portal",
+    "valor": "Uso territorial descrito. No acredita reventa o demanda.",
+    "fuente": "PORT",
+    "version": 1,
+    "estado": "P · en_revision",
+    "terminos": [
+      "Portal"
+    ],
+    "limite": "No acredita prestación operativa ni reventa.",
+    "pendiente": "Demostración con versión, cuenta y ciudad.",
+    "revision": "2026-12-15",
+    "id_manual": "MM-V"
+  },
+  "RSL-01": {
+    "nombre": "OPI",
+    "valor": "Preparación condicionada. No prueba de cotización ni aval.",
+    "fuente": "OPIR",
+    "version": 1,
+    "estado": "P · en_revision",
+    "terminos": [
+      "OPI"
+    ],
+    "limite": "El anuncio no acredita cotización.",
+    "pendiente": "Emisor, fase, registro y fecha de admisión.",
+    "revision": "2026-12-15",
+    "id_manual": "MM-R"
+  },
+  "ST-01": {
+    "nombre": "ST01 · §1.1.1 / C",
+    "valor": "Acceso: cierre de al menos una Gain Matrix con remuneración y compra de al menos un NFT en su estructura.",
+    "version": 1,
+    "estado": "C · copia indirecta",
+    "fuente": "TST",
+    "terminos": [
+      "ST01",
+      "Sai’s Team"
+    ],
+    "limite": "No extrapolar a ingresos típicos. Confirmar condiciones originales.",
+    "pendiente": "Versión y fecha efectiva, prueba de ejecución.",
+    "revision": "2026-12-15",
+    "id_manual": "ST01"
+  },
+  "GM-01": {
+    "nombre": "GM01 · §3.1 / C",
+    "valor": "NFT Sai's World Tour: objeto digital único de serie limitada con funcionalidades dentro de LOI.",
+    "version": 1,
+    "estado": "C · revisar vigencia",
+    "fuente": "TGM",
+    "terminos": [
+      "GM01",
+      "Gain Matrix"
+    ],
+    "limite": "No acredita disponibilidad de todas las funciones, demanda ni reventa.",
+    "pendiente": "Versión y fecha efectiva, prueba de ejecución.",
+    "revision": "2026-12-15",
+    "id_manual": "GM01"
+  },
+  "GM-02": {
+    "nombre": "GM02 · §3.1, §4.1 / C",
+    "valor": "Gain Matrix es un programa de incentivos para la venta de NFT; registra compras y desplazamientos en cuatro niveles.",
+    "version": 1,
+    "estado": "C · revisar vigencia",
+    "fuente": "TGM",
+    "terminos": [
+      "GM02",
+      "Gain Matrix"
+    ],
+    "limite": "La denominación no demuestra por sí sola la naturaleza jurídica o económica del programa.",
+    "pendiente": "Versión y fecha efectiva, prueba de ejecución.",
+    "revision": "2026-12-15",
+    "id_manual": "GM02"
+  },
+  "GM-03": {
+    "nombre": "GM03 · §§4.2, 5.1, 6.1 / C",
+    "valor": "Nuevos NFT ingresan por el cuarto nivel; al llenarse, se produce la salida del NFT del primer nivel y la división en dos matrices.",
+    "version": 1,
+    "estado": "C · revisar vigencia",
+    "fuente": "TGM",
+    "terminos": [
+      "GM03",
+      "Gain Matrix"
+    ],
+    "limite": "No existe garantía de flujo de nuevas compras.",
+    "pendiente": "Versión y fecha efectiva, prueba de ejecución.",
+    "revision": "2026-12-15",
+    "id_manual": "GM03"
+  },
+  "GM-04": {
+    "nombre": "GM04 · §6.1.3, §8.1 / C",
+    "valor": "Al completar un ciclo con calificación vigente se asignan 80 MATRIX POINTS.",
+    "version": 1,
+    "estado": "C · revisar vigencia",
+    "fuente": "TGM",
+    "terminos": [
+      "GM04",
+      "Gain Matrix"
+    ],
+    "limite": "No es recompensa automática por comprar o por referir únicamente.",
+    "pendiente": "Versión y fecha efectiva, prueba de ejecución.",
+    "revision": "2026-12-15",
+    "id_manual": "GM04"
+  },
+  "GM-05": {
+    "nombre": "GM05 · §6.2 / C",
+    "valor": "Sin calificación al completar un ciclo no hay puntos; el NFT puede registrarse en otro ciclo, incluso reiteradamente.",
+    "version": 1,
+    "estado": "C · revisar vigencia",
+    "fuente": "TGM",
+    "terminos": [
+      "GM05",
+      "Gain Matrix"
+    ],
+    "limite": "No prometer que un ciclo posterior se completará.",
+    "pendiente": "Versión y fecha efectiva, prueba de ejecución.",
+    "revision": "2026-12-15",
+    "id_manual": "GM05"
+  },
+  "GM-06": {
+    "nombre": "GM06 · §§7.1–7.3 / C",
+    "valor": "Se requieren al menos dos nuevos propietarios invitados con NFT registrados y aún presentes en las matrices al momento de asignación.",
+    "version": 1,
+    "estado": "C · revisar vigencia",
+    "fuente": "TGM",
+    "terminos": [
+      "GM06",
+      "Gain Matrix"
+    ],
+    "limite": "No basta con haber invitado dos personas históricamente.",
+    "pendiente": "Versión y fecha efectiva, prueba de ejecución.",
+    "revision": "2026-12-15",
+    "id_manual": "GM06"
+  },
+  "GM-07": {
+    "nombre": "GM07 · §§7.2.2–7.2.3 / C",
+    "valor": "Solo un NFT de la colección por propietario puede estar registrado simultáneamente; la calificación se aplica a un NFT.",
+    "version": 1,
+    "estado": "C · revisar vigencia",
+    "fuente": "TGM",
+    "terminos": [
+      "GM07",
+      "Gain Matrix"
+    ],
+    "limite": "No afirmar múltiples recompensas simultáneas por una sola calificación.",
+    "pendiente": "Versión y fecha efectiva, prueba de ejecución.",
+    "revision": "2026-12-15",
+    "id_manual": "GM07"
+  },
+  "GM-08": {
+    "nombre": "GM08 · §§7.2.5–7.2.7 / C",
+    "valor": "Si un invitado sale sin registrar otro NFT, deja de computar; puede perderse y restablecerse la calificación.",
+    "version": 1,
+    "estado": "C · revisar vigencia",
+    "fuente": "TGM",
+    "terminos": [
+      "GM08",
+      "Gain Matrix"
+    ],
+    "limite": "No exigir dos nuevos directos por cada ciclo si los existentes siguen computando.",
+    "pendiente": "Versión y fecha efectiva, prueba de ejecución.",
+    "revision": "2026-12-15",
+    "id_manual": "GM08"
+  },
+  "GM-09": {
+    "nombre": "GM09 · §8 / C",
+    "valor": "80 puntos: opción exclusiva de 80 GAMEGOS o 2.880 ESCUDO; 14 días para elegir; GAMEGOS por defecto; sin reversión.",
+    "version": 1,
+    "estado": "C · revisar vigencia",
+    "fuente": "TGM",
+    "terminos": [
+      "GM09",
+      "Gain Matrix"
+    ],
+    "limite": "Son unidades del programa, no prueba de retiro en moneda fiduciaria.",
+    "pendiente": "Versión y fecha efectiva, prueba de ejecución.",
+    "revision": "2026-12-15",
+    "id_manual": "GM09"
+  },
+  "GM-10": {
+    "nombre": "GM10 · §9 / C",
+    "valor": "El tiempo de ciclo depende del llenado de nuevos NFT; no hay plazo fijo.",
+    "version": 1,
+    "estado": "C · revisar vigencia",
+    "fuente": "TGM",
+    "terminos": [
+      "GM10",
+      "Gain Matrix"
+    ],
+    "limite": "La actividad propia no garantiza el cierre.",
+    "pendiente": "Versión y fecha efectiva, prueba de ejecución.",
+    "revision": "2026-12-15",
+    "id_manual": "GM10"
+  },
+  "GM-11": {
+    "nombre": "GM11 · §6.2.3 / C",
+    "valor": "Un NFT ya remunerado no puede volver a registrarse en un nuevo ciclo.",
+    "version": 1,
+    "estado": "C · revisar vigencia",
+    "fuente": "TGM",
+    "terminos": [
+      "GM11",
+      "Gain Matrix"
+    ],
+    "limite": "ReStart debe distinguirse del reciclaje sin calificación del NFT original.",
+    "pendiente": "Versión y fecha efectiva, prueba de ejecución.",
+    "revision": "2026-12-15",
+    "id_manual": "GM11"
+  },
+  "GM-12": {
+    "nombre": "GM12 · §11 / C",
+    "valor": "No se prevé cancelar un registro en curso; desactivar la colocación futura surte efecto al cierre.",
+    "version": 1,
+    "estado": "C · revisar vigencia",
+    "fuente": "TGM",
+    "terminos": [
+      "GM12",
+      "Gain Matrix"
+    ],
+    "limite": "No confundir con devolución del precio ni posibilidad de liquidar el NFT.",
+    "pendiente": "Versión y fecha efectiva, prueba de ejecución.",
+    "revision": "2026-12-15",
+    "id_manual": "GM12"
+  },
+  "GM-13": {
+    "nombre": "GM13 · §10 / C",
+    "valor": "Cada 125 matrices cerradas se prevé seleccionar a un propietario remunerado para un viaje de tres días, con acompañante.",
+    "version": 1,
+    "estado": "C · revisar vigencia",
+    "fuente": "TGM",
+    "terminos": [
+      "GM13",
+      "Gain Matrix"
+    ],
+    "limite": "No es un viaje garantizado para cada titular.",
+    "pendiente": "Versión y fecha efectiva, prueba de ejecución.",
+    "revision": "2026-12-15",
+    "id_manual": "GM13"
+  },
+  "GM-14": {
+    "nombre": "GM14 · Álvaro / A",
+    "valor": "Precio informado de referencia: 520 por NFT.",
+    "version": 1,
+    "estado": "A · revisar vigencia",
+    "fuente": "REST",
+    "terminos": [
+      "GM14",
+      "Gain Matrix"
+    ],
+    "limite": "Confirmar precio, moneda y condiciones vigentes antes de publicar.",
+    "pendiente": "Documento específico y verificación de disponibilidad.",
+    "revision": "2026-12-15",
+    "id_manual": "GM14"
+  },
+  "GM-15": {
+    "nombre": "GM15 · Álvaro / A",
+    "valor": "ReStart: nuevo NFT incorporado a la colección, nuevo registro y 2.412 ESCUDO netos según la explicación económica.",
+    "version": 1,
+    "estado": "A · revisar vigencia",
+    "fuente": "REST",
+    "terminos": [
+      "GM15",
+      "Gain Matrix"
+    ],
+    "limite": "Falta documento vigente que detalle automatización, deducciones y condiciones.",
+    "pendiente": "Documento específico y verificación de disponibilidad.",
+    "revision": "2026-12-15",
+    "id_manual": "GM15"
+  },
+  "GM-16": {
+    "nombre": "GM16 · Álvaro / A",
+    "valor": "Equivalencia nominal informada: 1 ESCUDO = 1 USD.",
+    "version": 1,
+    "estado": "A · revisar vigencia",
+    "fuente": "REST",
+    "terminos": [
+      "GM16",
+      "Gain Matrix"
+    ],
+    "limite": "No demuestra convertibilidad, liquidez, comisiones, disponibilidad o retiro a banco.",
+    "pendiente": "Documento específico y verificación de disponibilidad.",
+    "revision": "2026-12-15",
+    "id_manual": "GM16"
+  },
+  "ST-02": {
+    "nombre": "ST02 · §§1.2, 2.1 / C",
+    "valor": "Carrera de 12 niveles; derecho a remuneraciones adicionales bajo las reglas del programa.",
+    "version": 1,
+    "estado": "C · copia indirecta",
+    "fuente": "TST",
+    "terminos": [
+      "ST02",
+      "Sai’s Team"
+    ],
+    "limite": "No extrapolar a ingresos típicos. Confirmar condiciones originales.",
+    "pendiente": "Versión y fecha efectiva, prueba de ejecución.",
+    "revision": "2026-12-15",
+    "id_manual": "ST02"
+  },
+  "ST-03": {
+    "nombre": "ST03 · §3.1 / C",
+    "valor": "Avance requiere unidades de carrera y mínimo de ESCUDO; si falta este último, se detiene la acumulación adicional de unidades. El conteo de ESCUDO se reinicia al pasar de nivel.",
+    "version": 1,
+    "estado": "C · copia indirecta",
+    "fuente": "TST",
+    "terminos": [
+      "ST03",
+      "Sai’s Team"
+    ],
+    "limite": "No extrapolar a ingresos típicos. Confirmar condiciones originales.",
+    "pendiente": "Versión y fecha efectiva, prueba de ejecución.",
+    "revision": "2026-12-15",
+    "id_manual": "ST03"
+  },
+  "ST-04": {
+    "nombre": "ST04 · §4.1 / C",
+    "valor": "Una colocación de NFT en la estructura genera una unidad sujeta a calificación vigente, NFT personal activo y NFT del invitado colocado activo.",
+    "version": 1,
+    "estado": "C · copia indirecta",
+    "fuente": "TST",
+    "terminos": [
+      "ST04",
+      "Sai’s Team"
+    ],
+    "limite": "No extrapolar a ingresos típicos. Confirmar condiciones originales.",
+    "pendiente": "Versión y fecha efectiva, prueba de ejecución.",
+    "revision": "2026-12-15",
+    "id_manual": "ST04"
+  },
+  "ST-05": {
+    "nombre": "ST05 · §5.1 / C",
+    "valor": "Remuneraciones calculadas en ESCUDO, convertidas y pagadas en REEX Coin.",
+    "version": 1,
+    "estado": "C · copia indirecta",
+    "fuente": "TST",
+    "terminos": [
+      "ST05",
+      "Sai’s Team"
+    ],
+    "limite": "No extrapolar a ingresos típicos. Confirmar condiciones originales.",
+    "pendiente": "Versión y fecha efectiva, prueba de ejecución.",
+    "revision": "2026-12-15",
+    "id_manual": "ST05"
+  },
+  "ST-06": {
+    "nombre": "ST06 · §6.1.2 / C",
+    "valor": "Descendente en mismo nivel interpuesto: ascendente recibe unidades pero no remuneración por esa operación.",
+    "version": 1,
+    "estado": "C · copia indirecta",
+    "fuente": "TST",
+    "terminos": [
+      "ST06",
+      "Sai’s Team"
+    ],
+    "limite": "No extrapolar a ingresos típicos. Confirmar condiciones originales.",
+    "pendiente": "Versión y fecha efectiva, prueba de ejecución.",
+    "revision": "2026-12-15",
+    "id_manual": "ST06"
+  },
+  "ST-07": {
+    "nombre": "ST07 · §6.1.3 / C",
+    "valor": "Descendente en nivel superior interpuesto: ascendente no recibe unidades ni remuneración por esa operación.",
+    "version": 1,
+    "estado": "C · copia indirecta",
+    "fuente": "TST",
+    "terminos": [
+      "ST07",
+      "Sai’s Team"
+    ],
+    "limite": "No extrapolar a ingresos típicos. Confirmar condiciones originales.",
+    "pendiente": "Versión y fecha efectiva, prueba de ejecución.",
+    "revision": "2026-12-15",
+    "id_manual": "ST07"
+  },
+  "ST-08": {
+    "nombre": "ST08 · §6.1.1 / C, interpretación pendiente",
+    "valor": "La cláusula de remuneración diferencial requiere confirmar cómo se implementa el cálculo y el signo en ejemplos concretos.",
+    "version": 1,
+    "estado": "C · copia indirecta",
+    "fuente": "TST",
+    "terminos": [
+      "ST08",
+      "Sai’s Team"
+    ],
+    "limite": "No extrapolar a ingresos típicos. Signo de la fórmula sin validar.",
+    "pendiente": "Versión y fecha efectiva, prueba de ejecución.",
+    "revision": "2026-12-15",
+    "id_manual": "ST08"
+  },
+  "RED-01": {
+    "nombre": "VERRED",
+    "valor": "Identificar red, contrato, token, operación y dirección. No acredita uso ni financiación.",
+    "version": 1,
+    "estado": "P · P · revisar",
+    "fuente": "NBO",
+    "terminos": [
+      "VERRED"
+    ],
+    "limite": "No acredita acceso, solvencia ni legitimidad.",
+    "pendiente": "Verificar red, contrato y operación de ese NFT.",
+    "revision": "2026-12-15",
+    "id_manual": "VERRED"
+  },
+  "EVI-01": {
+    "nombre": "AUSENCIA",
+    "valor": "No se ha probado precio de reventa, liquidez, comprador, retiro a banco ni demanda independiente.",
+    "version": 1,
+    "estado": "U · U · revisar",
+    "fuente": "MMSAI",
+    "terminos": [
+      "AUSENCIA"
+    ],
+    "limite": "No inferir valor de mercado ni conversión.",
+    "pendiente": "Operaciones y retiros verificados.",
+    "revision": "2026-12-15",
+    "id_manual": "AUSENCIA"
+  },
+  "GM-17": {
+    "nombre": "MEZCLA",
+    "valor": "Septiembre contemplaba mezclar. La copia de §8 solo admite una opción. Verificar la versión antes de elegir.",
+    "version": 1,
+    "estado": "P · P · revisar",
+    "fuente": "GMIX",
+    "terminos": [
+      "MEZCLA"
+    ],
+    "limite": "No ofrecer mezcla de monedas.",
+    "pendiente": "Reglas vigentes del canje.",
+    "revision": "2026-12-15",
+    "id_manual": "MEZCLA"
   }
 }

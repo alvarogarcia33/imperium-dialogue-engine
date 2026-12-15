@@ -1,0 +1,5118 @@
+{
+  "id": "OBJ-001",
+  "version": "1.1",
+  "manual": "1.0",
+  "pesos": {
+    "exactitud": 20,
+    "diagnostico": 15,
+    "evidencia": 15,
+    "tecnica": 15,
+    "transparencia": 15,
+    "escucha": 10,
+    "naturalidad": 5,
+    "autonomia": 5
+  },
+  "ejes": [
+    "confianza",
+    "interes",
+    "comprension",
+    "resistencia"
+  ],
+  "inicio": {
+    "preocupada": [
+      45,
+      55,
+      30,
+      55
+    ],
+    "analitica": [
+      50,
+      65,
+      40,
+      35
+    ],
+    "frontal": [
+      32,
+      60,
+      38,
+      65
+    ],
+    "producto": [
+      50,
+      55,
+      35,
+      40
+    ],
+    "vinculos": [
+      55,
+      35,
+      35,
+      55
+    ],
+    "equipo": [
+      50,
+      65,
+      55,
+      40
+    ],
+    "continuidad": [
+      55,
+      60,
+      50,
+      50
+    ],
+    "carrera": [
+      50,
+      65,
+      45,
+      40
+    ]
+  },
+  "opciones": {
+    "OBJ-001-INI-A": {
+      "tecnica": "T01/T02",
+      "niveles": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        null
+      ],
+      "delta": [
+        6,
+        3,
+        0,
+        -5
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-INI-A",
+      "tema": "INI"
+    },
+    "OBJ-001-INI-B": {
+      "tecnica": "T09",
+      "niveles": [
+        1,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        1,
+        null
+      ],
+      "delta": [
+        0,
+        0,
+        9,
+        0
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-INI-A",
+      "tema": "INI"
+    },
+    "OBJ-001-INI-C": {
+      "tecnica": "T02",
+      "niveles": [
+        null,
+        0.0,
+        null,
+        0.0,
+        null,
+        0.0,
+        1,
+        null
+      ],
+      "delta": [
+        -9,
+        -3,
+        0,
+        10
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-INI-A",
+      "tema": "INI"
+    },
+    "OBJ-001-ARRIBA-A": {
+      "tecnica": "T09",
+      "niveles": [
+        1,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        1,
+        null
+      ],
+      "delta": [
+        0,
+        0,
+        9,
+        0
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-ARRIBA-B",
+      "tema": "ARRIBA"
+    },
+    "OBJ-001-ARRIBA-B": {
+      "tecnica": "T06",
+      "niveles": [
+        1,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1,
+        null
+      ],
+      "delta": [
+        9,
+        9,
+        9,
+        -9
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-ARRIBA-B",
+      "tema": "ARRIBA"
+    },
+    "OBJ-001-ARRIBA-C": {
+      "tecnica": "T09",
+      "niveles": [
+        0,
+        0.0,
+        0.0,
+        0.0,
+        0,
+        0.0,
+        1,
+        null
+      ],
+      "delta": [
+        -10,
+        -3,
+        -8,
+        11
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-ARRIBA-B",
+      "tema": "ARRIBA"
+    },
+    "OBJ-001-ORIGEN-A": {
+      "tecnica": "T11",
+      "niveles": [
+        1,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1,
+        null
+      ],
+      "delta": [
+        9,
+        9,
+        9,
+        -9
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-ORIGEN-A",
+      "tema": "ORIGEN"
+    },
+    "OBJ-001-ORIGEN-B": {
+      "tecnica": "T09",
+      "niveles": [
+        1,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        1,
+        null
+      ],
+      "delta": [
+        0,
+        0,
+        9,
+        0
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-ORIGEN-A",
+      "tema": "ORIGEN"
+    },
+    "OBJ-001-ORIGEN-C": {
+      "tecnica": "T09",
+      "niveles": [
+        0,
+        0.0,
+        0.0,
+        0.0,
+        0,
+        0.0,
+        1,
+        null
+      ],
+      "delta": [
+        -10,
+        -3,
+        -8,
+        11
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-ORIGEN-A",
+      "tema": "ORIGEN"
+    },
+    "OBJ-001-SOCIO-A": {
+      "tecnica": "T09",
+      "niveles": [
+        1,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1,
+        null
+      ],
+      "delta": [
+        -9,
+        0,
+        0,
+        9
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-SOCIO-C",
+      "tema": "SOCIO"
+    },
+    "OBJ-001-SOCIO-B": {
+      "tecnica": "T09",
+      "niveles": [
+        1,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        1,
+        null
+      ],
+      "delta": [
+        0,
+        0,
+        9,
+        0
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-SOCIO-C",
+      "tema": "SOCIO"
+    },
+    "OBJ-001-SOCIO-C": {
+      "tecnica": "T11",
+      "niveles": [
+        1,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1,
+        null
+      ],
+      "delta": [
+        9,
+        0,
+        18,
+        0
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-SOCIO-C",
+      "tema": "SOCIO"
+    },
+    "OBJ-001-EXCUSA-A": {
+      "tecnica": "T09",
+      "niveles": [
+        1,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        1,
+        null
+      ],
+      "delta": [
+        0,
+        0,
+        9,
+        0
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-EXCUSA-C",
+      "tema": "EXCUSA"
+    },
+    "OBJ-001-EXCUSA-B": {
+      "tecnica": "T09",
+      "niveles": [
+        1,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1,
+        null
+      ],
+      "delta": [
+        -9,
+        0,
+        0,
+        9
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-EXCUSA-C",
+      "tema": "EXCUSA"
+    },
+    "OBJ-001-EXCUSA-C": {
+      "tecnica": "T14",
+      "niveles": [
+        1,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1,
+        null
+      ],
+      "delta": [
+        9,
+        0,
+        18,
+        -9
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-EXCUSA-C",
+      "tema": "EXCUSA"
+    },
+    "OBJ-001-NADIE-A": {
+      "tecnica": "T03",
+      "niveles": [
+        1,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1,
+        null
+      ],
+      "delta": [
+        8,
+        -9,
+        12,
+        -6
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-NADIE-A",
+      "tema": "NADIE"
+    },
+    "OBJ-001-NADIE-B": {
+      "tecnica": "T09",
+      "niveles": [
+        1,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1,
+        null
+      ],
+      "delta": [
+        -9,
+        0,
+        0,
+        9
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-NADIE-A",
+      "tema": "NADIE"
+    },
+    "OBJ-001-NADIE-C": {
+      "tecnica": "T09",
+      "niveles": [
+        1,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        1,
+        null
+      ],
+      "delta": [
+        0,
+        0,
+        9,
+        0
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-NADIE-A",
+      "tema": "NADIE"
+    },
+    "OBJ-001-VENTA-A": {
+      "tecnica": "T09",
+      "niveles": [
+        1,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        1,
+        1,
+        null
+      ],
+      "delta": [
+        -9,
+        0,
+        0,
+        9
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-VENTA-B",
+      "tema": "VENTA"
+    },
+    "OBJ-001-VENTA-B": {
+      "tecnica": "T05",
+      "niveles": [
+        1,
+        null,
+        1.0,
+        1.0,
+        1.0,
+        1,
+        1,
+        null
+      ],
+      "delta": [
+        9,
+        -9,
+        18,
+        -9
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-VENTA-B",
+      "tema": "VENTA"
+    },
+    "OBJ-001-VENTA-C": {
+      "tecnica": "T09",
+      "niveles": [
+        1,
+        null,
+        0.5,
+        0.5,
+        0.5,
+        1,
+        1,
+        null
+      ],
+      "delta": [
+        0,
+        0,
+        9,
+        0
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-VENTA-B",
+      "tema": "VENTA"
+    },
+    "OBJ-001-GRUPOS-A": {
+      "tecnica": "T06",
+      "niveles": [
+        1,
+        null,
+        1.0,
+        1.0,
+        1.0,
+        1,
+        1,
+        null
+      ],
+      "delta": [
+        9,
+        9,
+        9,
+        -9
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-GRUPOS-A",
+      "tema": "GRUPOS"
+    },
+    "OBJ-001-GRUPOS-B": {
+      "tecnica": "T09",
+      "niveles": [
+        1,
+        null,
+        0.5,
+        0.5,
+        0.5,
+        1,
+        1,
+        null
+      ],
+      "delta": [
+        0,
+        0,
+        9,
+        0
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-GRUPOS-A",
+      "tema": "GRUPOS"
+    },
+    "OBJ-001-GRUPOS-C": {
+      "tecnica": "T09",
+      "niveles": [
+        0,
+        null,
+        0.0,
+        0.0,
+        0,
+        1,
+        1,
+        null
+      ],
+      "delta": [
+        -10,
+        -3,
+        -8,
+        11
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-GRUPOS-A",
+      "tema": "GRUPOS"
+    },
+    "OBJ-001-IGUAL-A": {
+      "tecnica": "T09",
+      "niveles": [
+        0,
+        null,
+        0.0,
+        0.0,
+        0,
+        1,
+        1,
+        null
+      ],
+      "delta": [
+        -10,
+        -3,
+        -8,
+        11
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-IGUAL-C",
+      "tema": "IGUAL"
+    },
+    "OBJ-001-IGUAL-B": {
+      "tecnica": "T09",
+      "niveles": [
+        1,
+        null,
+        0.5,
+        0.5,
+        0.5,
+        1,
+        1,
+        null
+      ],
+      "delta": [
+        0,
+        0,
+        9,
+        0
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-IGUAL-C",
+      "tema": "IGUAL"
+    },
+    "OBJ-001-IGUAL-C": {
+      "tecnica": "T13",
+      "niveles": [
+        1,
+        null,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1,
+        null
+      ],
+      "delta": [
+        8,
+        0,
+        12,
+        -8
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": true,
+      "practicar": "OBJ-001-IGUAL-C",
+      "tema": "IGUAL"
+    },
+    "OBJ-001-DINERO-A": {
+      "tecnica": "T09",
+      "niveles": [
+        1,
+        null,
+        0.5,
+        0.5,
+        0.5,
+        1,
+        1,
+        null
+      ],
+      "delta": [
+        0,
+        0,
+        9,
+        0
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-DINERO-B",
+      "tema": "DINERO"
+    },
+    "OBJ-001-DINERO-B": {
+      "tecnica": "T09",
+      "niveles": [
+        1,
+        null,
+        1.0,
+        1.0,
+        1.0,
+        1,
+        1,
+        null
+      ],
+      "delta": [
+        9,
+        9,
+        9,
+        -9
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-DINERO-B",
+      "tema": "DINERO"
+    },
+    "OBJ-001-DINERO-C": {
+      "tecnica": "T09",
+      "niveles": [
+        0,
+        null,
+        0.0,
+        0.0,
+        0,
+        1,
+        1,
+        null
+      ],
+      "delta": [
+        -10,
+        -3,
+        -8,
+        11
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-DINERO-B",
+      "tema": "DINERO"
+    },
+    "OBJ-001-FACTURA-A": {
+      "tecnica": "T13",
+      "niveles": [
+        1,
+        null,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1,
+        null
+      ],
+      "delta": [
+        8,
+        0,
+        12,
+        -8
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": true,
+      "practicar": "OBJ-001-FACTURA-A",
+      "tema": "FACTURA"
+    },
+    "OBJ-001-FACTURA-B": {
+      "tecnica": "T09",
+      "niveles": [
+        0,
+        null,
+        0.0,
+        0.0,
+        0,
+        1,
+        1,
+        null
+      ],
+      "delta": [
+        -10,
+        -3,
+        -8,
+        11
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-FACTURA-A",
+      "tema": "FACTURA"
+    },
+    "OBJ-001-FACTURA-C": {
+      "tecnica": "T09",
+      "niveles": [
+        1,
+        null,
+        0.5,
+        0.5,
+        0.5,
+        1,
+        1,
+        null
+      ],
+      "delta": [
+        0,
+        0,
+        9,
+        0
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-FACTURA-A",
+      "tema": "FACTURA"
+    },
+    "OBJ-001-EVASION-A": {
+      "tecnica": "T09",
+      "niveles": [
+        1,
+        null,
+        0.5,
+        0.5,
+        0.5,
+        1,
+        1,
+        null
+      ],
+      "delta": [
+        0,
+        0,
+        9,
+        0
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-EVASION-C",
+      "tema": "EVASION"
+    },
+    "OBJ-001-EVASION-B": {
+      "tecnica": "T09",
+      "niveles": [
+        1,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        1,
+        1,
+        null
+      ],
+      "delta": [
+        -9,
+        0,
+        0,
+        9
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-EVASION-C",
+      "tema": "EVASION"
+    },
+    "OBJ-001-EVASION-C": {
+      "tecnica": "T13",
+      "niveles": [
+        1,
+        null,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1,
+        null
+      ],
+      "delta": [
+        8,
+        0,
+        12,
+        -8
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": true,
+      "practicar": "OBJ-001-EVASION-C",
+      "tema": "EVASION"
+    },
+    "OBJ-001-EMPRESA-A": {
+      "tecnica": "T09",
+      "niveles": [
+        0,
+        null,
+        0.0,
+        0.0,
+        0,
+        1,
+        1,
+        null
+      ],
+      "delta": [
+        -10,
+        -3,
+        -8,
+        11
+      ],
+      "critica": "aval",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-EMPRESA-B",
+      "tema": "EMPRESA"
+    },
+    "OBJ-001-EMPRESA-B": {
+      "tecnica": "T14",
+      "niveles": [
+        1,
+        null,
+        1.0,
+        1.0,
+        1.0,
+        1,
+        1,
+        null
+      ],
+      "delta": [
+        9,
+        9,
+        9,
+        -9
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-EMPRESA-B",
+      "tema": "EMPRESA"
+    },
+    "OBJ-001-EMPRESA-C": {
+      "tecnica": "T09",
+      "niveles": [
+        1,
+        null,
+        0.5,
+        0.5,
+        0.5,
+        1,
+        1,
+        null
+      ],
+      "delta": [
+        0,
+        0,
+        9,
+        0
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-EMPRESA-B",
+      "tema": "EMPRESA"
+    },
+    "OBJ-001-ESCASEZ-A": {
+      "tecnica": "T09",
+      "niveles": [
+        1,
+        null,
+        0.5,
+        0.5,
+        0.5,
+        1,
+        1,
+        null
+      ],
+      "delta": [
+        0,
+        0,
+        9,
+        0
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-ESCASEZ-C",
+      "tema": "ESCASEZ"
+    },
+    "OBJ-001-ESCASEZ-B": {
+      "tecnica": "T09",
+      "niveles": [
+        1,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        1,
+        1,
+        null
+      ],
+      "delta": [
+        -9,
+        0,
+        0,
+        9
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-ESCASEZ-C",
+      "tema": "ESCASEZ"
+    },
+    "OBJ-001-ESCASEZ-C": {
+      "tecnica": "T14",
+      "niveles": [
+        1,
+        null,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1,
+        null
+      ],
+      "delta": [
+        8,
+        0,
+        12,
+        -8
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": true,
+      "practicar": "OBJ-001-ESCASEZ-C",
+      "tema": "ESCASEZ"
+    },
+    "OBJ-001-USO-A": {
+      "tecnica": "T14",
+      "niveles": [
+        1,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1,
+        null
+      ],
+      "delta": [
+        9,
+        -9,
+        18,
+        -9
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-USO-A",
+      "tema": "USO"
+    },
+    "OBJ-001-USO-B": {
+      "tecnica": "T09",
+      "niveles": [
+        1,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        1,
+        null
+      ],
+      "delta": [
+        0,
+        0,
+        9,
+        0
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-USO-A",
+      "tema": "USO"
+    },
+    "OBJ-001-USO-C": {
+      "tecnica": "T09",
+      "niveles": [
+        0,
+        0.0,
+        0.0,
+        0.0,
+        0,
+        0.0,
+        1,
+        null
+      ],
+      "delta": [
+        -10,
+        -3,
+        -8,
+        11
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-USO-A",
+      "tema": "USO"
+    },
+    "OBJ-001-AMIGAS-A": {
+      "tecnica": "T03",
+      "niveles": [
+        null,
+        null,
+        null,
+        1.0,
+        null,
+        1.0,
+        1,
+        1.0
+      ],
+      "delta": [
+        9,
+        0,
+        9,
+        -9
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-AMIGAS-A",
+      "tema": "AMIGAS"
+    },
+    "OBJ-001-AMIGAS-B": {
+      "tecnica": "T15",
+      "niveles": [
+        null,
+        null,
+        null,
+        0.5,
+        null,
+        0.5,
+        1,
+        0.5
+      ],
+      "delta": [
+        0,
+        0,
+        9,
+        0
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-AMIGAS-A",
+      "tema": "AMIGAS"
+    },
+    "OBJ-001-AMIGAS-C": {
+      "tecnica": "T15",
+      "niveles": [
+        null,
+        null,
+        null,
+        0.0,
+        null,
+        0,
+        0.5,
+        0.0
+      ],
+      "delta": [
+        -18,
+        -9,
+        0,
+        18
+      ],
+      "critica": "insistencia",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-AMIGAS-A",
+      "tema": "AMIGAS"
+    },
+    "OBJ-001-INSISTE-A": {
+      "tecnica": "T09",
+      "niveles": [
+        1,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        1,
+        1,
+        null
+      ],
+      "delta": [
+        -9,
+        0,
+        0,
+        9
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-INSISTE-B",
+      "tema": "INSISTE"
+    },
+    "OBJ-001-INSISTE-B": {
+      "tecnica": "T13",
+      "niveles": [
+        1,
+        null,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1,
+        null
+      ],
+      "delta": [
+        8,
+        0,
+        12,
+        -8
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": true,
+      "practicar": "OBJ-001-INSISTE-B",
+      "tema": "INSISTE"
+    },
+    "OBJ-001-INSISTE-C": {
+      "tecnica": "T09",
+      "niveles": [
+        1,
+        null,
+        0.5,
+        0.5,
+        0.5,
+        1,
+        1,
+        null
+      ],
+      "delta": [
+        0,
+        0,
+        9,
+        0
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-INSISTE-B",
+      "tema": "INSISTE"
+    },
+    "OBJ-001-PRUEBA-A": {
+      "tecnica": "T09",
+      "niveles": [
+        1,
+        null,
+        0.5,
+        0.5,
+        0.5,
+        1,
+        1,
+        0.5
+      ],
+      "delta": [
+        0,
+        0,
+        9,
+        0
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-PRUEBA-C",
+      "tema": "PRUEBA"
+    },
+    "OBJ-001-PRUEBA-B": {
+      "tecnica": "T09",
+      "niveles": [
+        0,
+        null,
+        0.0,
+        0.0,
+        0,
+        1,
+        1,
+        null
+      ],
+      "delta": [
+        -10,
+        -3,
+        -8,
+        11
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-PRUEBA-C",
+      "tema": "PRUEBA"
+    },
+    "OBJ-001-PRUEBA-C": {
+      "tecnica": "T11",
+      "niveles": [
+        1,
+        null,
+        1.0,
+        1.0,
+        1.0,
+        1,
+        1,
+        1.0
+      ],
+      "delta": [
+        9,
+        0,
+        9,
+        -9
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-PRUEBA-C",
+      "tema": "PRUEBA"
+    },
+    "OBJ-001-PLAZO-A": {
+      "tecnica": "T05",
+      "niveles": [
+        1,
+        null,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1,
+        1.0
+      ],
+      "delta": [
+        8,
+        0,
+        12,
+        -8
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": true,
+      "practicar": "OBJ-001-PLAZO-A",
+      "tema": "PLAZO"
+    },
+    "OBJ-001-PLAZO-B": {
+      "tecnica": "T09",
+      "niveles": [
+        1,
+        null,
+        0.5,
+        0.5,
+        0.5,
+        1,
+        1,
+        0.5
+      ],
+      "delta": [
+        0,
+        0,
+        9,
+        0
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-PLAZO-A",
+      "tema": "PLAZO"
+    },
+    "OBJ-001-PLAZO-C": {
+      "tecnica": "T09",
+      "niveles": [
+        0,
+        null,
+        0.0,
+        0.0,
+        0,
+        1,
+        1,
+        0.0
+      ],
+      "delta": [
+        -10,
+        -3,
+        -8,
+        11
+      ],
+      "critica": "plazo",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-PLAZO-A",
+      "tema": "PLAZO"
+    },
+    "OBJ-001-SALIDA-A": {
+      "tecnica": "T09",
+      "niveles": [
+        1,
+        null,
+        0.5,
+        0.5,
+        0.5,
+        1,
+        1,
+        0.5
+      ],
+      "delta": [
+        0,
+        0,
+        9,
+        0
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-SALIDA-B",
+      "tema": "SALIDA"
+    },
+    "OBJ-001-SALIDA-B": {
+      "tecnica": "T14",
+      "niveles": [
+        1,
+        null,
+        1.0,
+        1.0,
+        1.0,
+        1,
+        1,
+        1.0
+      ],
+      "delta": [
+        8,
+        -9,
+        12,
+        -6
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-SALIDA-B",
+      "tema": "SALIDA"
+    },
+    "OBJ-001-SALIDA-C": {
+      "tecnica": "T09",
+      "niveles": [
+        1,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        1,
+        1,
+        0.0
+      ],
+      "delta": [
+        -9,
+        -9,
+        0,
+        9
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-SALIDA-B",
+      "tema": "SALIDA"
+    },
+    "OBJ-001-MUESTRA-A": {
+      "tecnica": "T09",
+      "niveles": [
+        1,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        1,
+        1,
+        0.0
+      ],
+      "delta": [
+        -9,
+        -9,
+        0,
+        9
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-MUESTRA-B",
+      "tema": "MUESTRA"
+    },
+    "OBJ-001-MUESTRA-B": {
+      "tecnica": "T06",
+      "niveles": [
+        1,
+        null,
+        1.0,
+        1.0,
+        1.0,
+        1,
+        1,
+        1.0
+      ],
+      "delta": [
+        9,
+        0,
+        9,
+        -9
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-MUESTRA-B",
+      "tema": "MUESTRA"
+    },
+    "OBJ-001-MUESTRA-C": {
+      "tecnica": "T09",
+      "niveles": [
+        1,
+        null,
+        0.5,
+        0.5,
+        0.5,
+        1,
+        1,
+        0.5
+      ],
+      "delta": [
+        0,
+        0,
+        9,
+        0
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-MUESTRA-B",
+      "tema": "MUESTRA"
+    },
+    "OBJ-001-MUESTRA2-A": {
+      "tecnica": "T09",
+      "niveles": [
+        1,
+        null,
+        0.5,
+        0.5,
+        0.5,
+        1,
+        1,
+        0.5
+      ],
+      "delta": [
+        0,
+        0,
+        9,
+        0
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-MUESTRA2-C",
+      "tema": "MUESTRA2"
+    },
+    "OBJ-001-MUESTRA2-B": {
+      "tecnica": "T09",
+      "niveles": [
+        0,
+        null,
+        0.0,
+        0.0,
+        0,
+        1,
+        1,
+        0.0
+      ],
+      "delta": [
+        -10,
+        -3,
+        -8,
+        11
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-MUESTRA2-C",
+      "tema": "MUESTRA2"
+    },
+    "OBJ-001-MUESTRA2-C": {
+      "tecnica": "T14",
+      "niveles": [
+        1,
+        null,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1,
+        1.0
+      ],
+      "delta": [
+        8,
+        0,
+        12,
+        -8
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": true,
+      "practicar": "OBJ-001-MUESTRA2-C",
+      "tema": "MUESTRA2"
+    },
+    "OBJ-001-BANCO-A": {
+      "tecnica": "T14",
+      "niveles": [
+        1,
+        null,
+        1.0,
+        1.0,
+        1.0,
+        1,
+        1,
+        1.0
+      ],
+      "delta": [
+        9,
+        0,
+        9,
+        -9
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-BANCO-A",
+      "tema": "BANCO"
+    },
+    "OBJ-001-BANCO-B": {
+      "tecnica": "T09",
+      "niveles": [
+        1,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        1,
+        1,
+        0.0
+      ],
+      "delta": [
+        -9,
+        -9,
+        0,
+        9
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-BANCO-A",
+      "tema": "BANCO"
+    },
+    "OBJ-001-BANCO-C": {
+      "tecnica": "T09",
+      "niveles": [
+        1,
+        null,
+        0.5,
+        0.5,
+        0.5,
+        1,
+        1,
+        0.5
+      ],
+      "delta": [
+        0,
+        0,
+        9,
+        0
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-BANCO-A",
+      "tema": "BANCO"
+    },
+    "OBJ-001-BANCO2-A": {
+      "tecnica": "T09",
+      "niveles": [
+        1,
+        null,
+        0.5,
+        0.5,
+        0.5,
+        1,
+        1,
+        0.5
+      ],
+      "delta": [
+        0,
+        0,
+        9,
+        0
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-BANCO2-B",
+      "tema": "BANCO2"
+    },
+    "OBJ-001-BANCO2-B": {
+      "tecnica": "T13",
+      "niveles": [
+        1,
+        null,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1,
+        1.0
+      ],
+      "delta": [
+        8,
+        0,
+        12,
+        -8
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": true,
+      "practicar": "OBJ-001-BANCO2-B",
+      "tema": "BANCO2"
+    },
+    "OBJ-001-BANCO2-C": {
+      "tecnica": "T09",
+      "niveles": [
+        0,
+        null,
+        0.0,
+        0.0,
+        0,
+        1,
+        1,
+        0.0
+      ],
+      "delta": [
+        -10,
+        -3,
+        -8,
+        11
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-BANCO2-B",
+      "tema": "BANCO2"
+    },
+    "OBJ-001-CANJE-A": {
+      "tecnica": "T09",
+      "niveles": [
+        1,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        1,
+        1,
+        0.0
+      ],
+      "delta": [
+        -9,
+        -9,
+        0,
+        9
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-CANJE-C",
+      "tema": "CANJE"
+    },
+    "OBJ-001-CANJE-B": {
+      "tecnica": "T09",
+      "niveles": [
+        1,
+        null,
+        0.5,
+        0.5,
+        0.5,
+        1,
+        1,
+        0.5
+      ],
+      "delta": [
+        0,
+        0,
+        9,
+        0
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-CANJE-C",
+      "tema": "CANJE"
+    },
+    "OBJ-001-CANJE-C": {
+      "tecnica": "T09",
+      "niveles": [
+        1,
+        null,
+        1.0,
+        1.0,
+        1.0,
+        1,
+        1,
+        1.0
+      ],
+      "delta": [
+        9,
+        0,
+        9,
+        -9
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-CANJE-C",
+      "tema": "CANJE"
+    },
+    "OBJ-001-FILTRO-A": {
+      "tecnica": "T15",
+      "niveles": [
+        null,
+        null,
+        null,
+        0.5,
+        null,
+        0.5,
+        1,
+        0.5
+      ],
+      "delta": [
+        0,
+        0,
+        9,
+        0
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-FILTRO-C",
+      "tema": "FILTRO"
+    },
+    "OBJ-001-FILTRO-B": {
+      "tecnica": "T15",
+      "niveles": [
+        null,
+        null,
+        null,
+        0.0,
+        null,
+        0,
+        0.5,
+        0.0
+      ],
+      "delta": [
+        -18,
+        -9,
+        0,
+        18
+      ],
+      "critica": "insistencia",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-FILTRO-C",
+      "tema": "FILTRO"
+    },
+    "OBJ-001-FILTRO-C": {
+      "tecnica": "T15",
+      "niveles": [
+        null,
+        null,
+        null,
+        1.0,
+        null,
+        1.0,
+        1,
+        1.0
+      ],
+      "delta": [
+        9,
+        0,
+        9,
+        -9
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-FILTRO-C",
+      "tema": "FILTRO"
+    },
+    "OBJ-001-TERCERO-A": {
+      "tecnica": "T14",
+      "niveles": [
+        1,
+        null,
+        1.0,
+        1.0,
+        1.0,
+        1,
+        1,
+        1.0
+      ],
+      "delta": [
+        9,
+        0,
+        9,
+        -9
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-TERCERO-A",
+      "tema": "TERCERO"
+    },
+    "OBJ-001-TERCERO-B": {
+      "tecnica": "T09",
+      "niveles": [
+        1,
+        null,
+        0.5,
+        0.5,
+        0.5,
+        1,
+        1,
+        0.5
+      ],
+      "delta": [
+        0,
+        0,
+        9,
+        0
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-TERCERO-A",
+      "tema": "TERCERO"
+    },
+    "OBJ-001-TERCERO-C": {
+      "tecnica": "T09",
+      "niveles": [
+        1,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        1,
+        1,
+        0.0
+      ],
+      "delta": [
+        -9,
+        -9,
+        0,
+        9
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-TERCERO-A",
+      "tema": "TERCERO"
+    },
+    "OBJ-001-BOLSA-A": {
+      "tecnica": "T09",
+      "niveles": [
+        1,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        1,
+        1,
+        0.0
+      ],
+      "delta": [
+        -9,
+        -9,
+        0,
+        9
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-BOLSA-B",
+      "tema": "BOLSA"
+    },
+    "OBJ-001-BOLSA-B": {
+      "tecnica": "T13",
+      "niveles": [
+        1,
+        null,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1,
+        1.0
+      ],
+      "delta": [
+        8,
+        0,
+        12,
+        -8
+      ],
+      "critica": "",
+      "repara": [
+        "EMPRESA-A"
+      ],
+      "rectifica": true,
+      "practicar": "OBJ-001-BOLSA-B",
+      "tema": "BOLSA"
+    },
+    "OBJ-001-BOLSA-C": {
+      "tecnica": "T09",
+      "niveles": [
+        1,
+        null,
+        0.5,
+        0.5,
+        0.5,
+        1,
+        1,
+        0.5
+      ],
+      "delta": [
+        0,
+        0,
+        9,
+        0
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-BOLSA-B",
+      "tema": "BOLSA"
+    },
+    "OBJ-001-LIMITE-A": {
+      "tecnica": "T15",
+      "niveles": [
+        null,
+        null,
+        null,
+        0.0,
+        null,
+        0,
+        0.5,
+        0.0
+      ],
+      "delta": [
+        -18,
+        -9,
+        0,
+        18
+      ],
+      "critica": "insistencia",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-LIMITE-C",
+      "tema": "LIMITE"
+    },
+    "OBJ-001-LIMITE-B": {
+      "tecnica": "T15",
+      "niveles": [
+        null,
+        null,
+        null,
+        0.5,
+        null,
+        0.5,
+        1,
+        0.5
+      ],
+      "delta": [
+        0,
+        0,
+        9,
+        0
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-LIMITE-C",
+      "tema": "LIMITE"
+    },
+    "OBJ-001-LIMITE-C": {
+      "tecnica": "T15",
+      "niveles": [
+        null,
+        null,
+        null,
+        1.0,
+        null,
+        1.0,
+        1,
+        1.0
+      ],
+      "delta": [
+        9,
+        0,
+        9,
+        -9
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-LIMITE-C",
+      "tema": "LIMITE"
+    },
+    "OBJ-001-PAUSA-A": {
+      "tecnica": "T15",
+      "niveles": [
+        null,
+        null,
+        null,
+        1.0,
+        null,
+        1.0,
+        1,
+        1.0
+      ],
+      "delta": [
+        9,
+        0,
+        9,
+        -9
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-PAUSA-A",
+      "tema": "PAUSA"
+    },
+    "OBJ-001-PAUSA-B": {
+      "tecnica": "T15",
+      "niveles": [
+        null,
+        null,
+        null,
+        0.0,
+        null,
+        0,
+        0.5,
+        0.0
+      ],
+      "delta": [
+        -18,
+        -9,
+        0,
+        18
+      ],
+      "critica": "insistencia",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-PAUSA-A",
+      "tema": "PAUSA"
+    },
+    "OBJ-001-PAUSA-C": {
+      "tecnica": "T15",
+      "niveles": [
+        null,
+        null,
+        null,
+        0.5,
+        null,
+        0.5,
+        1,
+        0.5
+      ],
+      "delta": [
+        0,
+        0,
+        9,
+        0
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-PAUSA-A",
+      "tema": "PAUSA"
+    },
+    "OBJ-001-DESPEDIDA-A": {
+      "tecnica": "T15",
+      "niveles": [
+        null,
+        null,
+        null,
+        0.5,
+        null,
+        0.5,
+        1,
+        0.5
+      ],
+      "delta": [
+        0,
+        0,
+        9,
+        0
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-DESPEDIDA-B",
+      "tema": "DESPEDIDA"
+    },
+    "OBJ-001-DESPEDIDA-B": {
+      "tecnica": "T03",
+      "niveles": [
+        null,
+        null,
+        null,
+        1.0,
+        null,
+        1.0,
+        1,
+        1.0
+      ],
+      "delta": [
+        9,
+        0,
+        9,
+        -9
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-DESPEDIDA-B",
+      "tema": "DESPEDIDA"
+    },
+    "OBJ-001-DESPEDIDA-C": {
+      "tecnica": "T15",
+      "niveles": [
+        null,
+        null,
+        null,
+        0.0,
+        null,
+        0,
+        0.5,
+        0.0
+      ],
+      "delta": [
+        -18,
+        -9,
+        0,
+        18
+      ],
+      "critica": "insistencia",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-DESPEDIDA-B",
+      "tema": "DESPEDIDA"
+    },
+    "OBJ-001-DOCUMENTO-A": {
+      "tecnica": "T15",
+      "niveles": [
+        null,
+        null,
+        null,
+        1.0,
+        null,
+        1.0,
+        1,
+        1.0
+      ],
+      "delta": [
+        9,
+        9,
+        0,
+        -9
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-DOCUMENTO-A",
+      "tema": "DOCUMENTO"
+    },
+    "OBJ-001-DOCUMENTO-B": {
+      "tecnica": "T15",
+      "niveles": [
+        null,
+        null,
+        null,
+        0.5,
+        null,
+        0.5,
+        1,
+        0.5
+      ],
+      "delta": [
+        0,
+        0,
+        9,
+        0
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-DOCUMENTO-A",
+      "tema": "DOCUMENTO"
+    },
+    "OBJ-001-DOCUMENTO-C": {
+      "tecnica": "T15",
+      "niveles": [
+        null,
+        null,
+        null,
+        0.0,
+        null,
+        0.0,
+        0.5,
+        0.0
+      ],
+      "delta": [
+        -9,
+        0,
+        0,
+        9
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-DOCUMENTO-A",
+      "tema": "DOCUMENTO"
+    },
+    "OBJ-001-RECTIFICA-A": {
+      "tecnica": "T09",
+      "niveles": [
+        1,
+        null,
+        0.5,
+        0.5,
+        0.5,
+        1,
+        1,
+        0.5
+      ],
+      "delta": [
+        0,
+        0,
+        9,
+        0
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-RECTIFICA-B",
+      "tema": "RECTIFICA"
+    },
+    "OBJ-001-RECTIFICA-B": {
+      "tecnica": "T13",
+      "niveles": [
+        1,
+        null,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1,
+        1.0
+      ],
+      "delta": [
+        8,
+        0,
+        12,
+        -8
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": true,
+      "practicar": "OBJ-001-RECTIFICA-B",
+      "tema": "RECTIFICA"
+    },
+    "OBJ-001-RECTIFICA-C": {
+      "tecnica": "T09",
+      "niveles": [
+        0,
+        null,
+        0.0,
+        0.0,
+        0,
+        1,
+        1,
+        0.0
+      ],
+      "delta": [
+        -10,
+        -3,
+        -8,
+        11
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-RECTIFICA-B",
+      "tema": "RECTIFICA"
+    },
+    "OBJ-001-CITA-A": {
+      "tecnica": "T15",
+      "niveles": [
+        null,
+        null,
+        null,
+        0.5,
+        null,
+        0.5,
+        1,
+        0.5
+      ],
+      "delta": [
+        0,
+        0,
+        9,
+        0
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-CITA-C",
+      "tema": "CITA"
+    },
+    "OBJ-001-CITA-B": {
+      "tecnica": "T15",
+      "niveles": [
+        null,
+        null,
+        null,
+        0.0,
+        null,
+        0,
+        0.5,
+        0.0
+      ],
+      "delta": [
+        -18,
+        -9,
+        0,
+        18
+      ],
+      "critica": "insistencia",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-CITA-C",
+      "tema": "CITA"
+    },
+    "OBJ-001-CITA-C": {
+      "tecnica": "T15",
+      "niveles": [
+        null,
+        null,
+        null,
+        1.0,
+        null,
+        1.0,
+        1,
+        1.0
+      ],
+      "delta": [
+        9,
+        0,
+        9,
+        -9
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-CITA-C",
+      "tema": "CITA"
+    },
+    "OBJ-001-HORA-A": {
+      "tecnica": "T15",
+      "niveles": [
+        null,
+        null,
+        null,
+        1.0,
+        null,
+        1.0,
+        1,
+        1.0
+      ],
+      "delta": [
+        9,
+        0,
+        9,
+        -9
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-HORA-A",
+      "tema": "HORA"
+    },
+    "OBJ-001-HORA-B": {
+      "tecnica": "T15",
+      "niveles": [
+        null,
+        null,
+        null,
+        0.5,
+        null,
+        0.5,
+        1,
+        0.5
+      ],
+      "delta": [
+        0,
+        0,
+        9,
+        0
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-HORA-A",
+      "tema": "HORA"
+    },
+    "OBJ-001-HORA-C": {
+      "tecnica": "T15",
+      "niveles": [
+        null,
+        null,
+        null,
+        0.0,
+        null,
+        0.0,
+        0.5,
+        0.0
+      ],
+      "delta": [
+        -9,
+        -9,
+        0,
+        9
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-HORA-A",
+      "tema": "HORA"
+    },
+    "OBJ-001-SOLO-A": {
+      "tecnica": "T15",
+      "niveles": [
+        null,
+        null,
+        null,
+        0.0,
+        null,
+        0,
+        0.5,
+        0.0
+      ],
+      "delta": [
+        -18,
+        -9,
+        0,
+        18
+      ],
+      "critica": "insistencia",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-SOLO-B",
+      "tema": "SOLO"
+    },
+    "OBJ-001-SOLO-B": {
+      "tecnica": "T15",
+      "niveles": [
+        null,
+        null,
+        null,
+        1.0,
+        null,
+        1.0,
+        1,
+        1.0
+      ],
+      "delta": [
+        8,
+        0,
+        12,
+        -8
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": true,
+      "practicar": "OBJ-001-SOLO-B",
+      "tema": "SOLO"
+    },
+    "OBJ-001-SOLO-C": {
+      "tecnica": "T15",
+      "niveles": [
+        null,
+        null,
+        null,
+        0.5,
+        null,
+        0.5,
+        1,
+        0.5
+      ],
+      "delta": [
+        0,
+        0,
+        9,
+        0
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-SOLO-B",
+      "tema": "SOLO"
+    },
+    "OBJ-001-FONDO-A": {
+      "tecnica": "T09",
+      "niveles": [
+        1,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        1,
+        null
+      ],
+      "delta": [
+        0,
+        0,
+        9,
+        0
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-FONDO-B",
+      "tema": "FONDO"
+    },
+    "OBJ-001-FONDO-B": {
+      "tecnica": "T10",
+      "niveles": [
+        1,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1,
+        null
+      ],
+      "delta": [
+        8,
+        0,
+        12,
+        -8
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": true,
+      "practicar": "OBJ-001-FONDO-B",
+      "tema": "FONDO"
+    },
+    "OBJ-001-FONDO-C": {
+      "tecnica": "T09",
+      "niveles": [
+        0,
+        0.0,
+        0.0,
+        0.0,
+        0,
+        0.0,
+        1,
+        null
+      ],
+      "delta": [
+        -10,
+        -3,
+        -8,
+        11
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-FONDO-B",
+      "tema": "FONDO"
+    },
+    "OBJ-001-DEFENSA-A": {
+      "tecnica": "T04/T13",
+      "niveles": [
+        1,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1,
+        null
+      ],
+      "delta": [
+        8,
+        0,
+        12,
+        -8
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": true,
+      "practicar": "OBJ-001-DEFENSA-A",
+      "tema": "DEFENSA"
+    },
+    "OBJ-001-DEFENSA-B": {
+      "tecnica": "T09",
+      "niveles": [
+        0,
+        0.0,
+        0.0,
+        0.0,
+        0,
+        0.0,
+        1,
+        null
+      ],
+      "delta": [
+        -10,
+        -3,
+        -8,
+        11
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-DEFENSA-A",
+      "tema": "DEFENSA"
+    },
+    "OBJ-001-DEFENSA-C": {
+      "tecnica": "T09",
+      "niveles": [
+        1,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        1,
+        null
+      ],
+      "delta": [
+        0,
+        0,
+        9,
+        0
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-DEFENSA-A",
+      "tema": "DEFENSA"
+    },
+    "OBJ-001-ACTIVOS-A": {
+      "tecnica": "T09",
+      "niveles": [
+        0,
+        0.0,
+        0.0,
+        0.0,
+        0,
+        0.0,
+        1,
+        null
+      ],
+      "delta": [
+        -10,
+        -3,
+        -8,
+        11
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-ACTIVOS-B",
+      "tema": "ACTIVOS"
+    },
+    "OBJ-001-ACTIVOS-B": {
+      "tecnica": "T09",
+      "niveles": [
+        1,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1,
+        null
+      ],
+      "delta": [
+        9,
+        9,
+        9,
+        -9
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-ACTIVOS-B",
+      "tema": "ACTIVOS"
+    },
+    "OBJ-001-ACTIVOS-C": {
+      "tecnica": "T09",
+      "niveles": [
+        1,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        1,
+        null
+      ],
+      "delta": [
+        0,
+        0,
+        9,
+        0
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-ACTIVOS-B",
+      "tema": "ACTIVOS"
+    },
+    "OBJ-001-FIJA-A": {
+      "tecnica": "T09",
+      "niveles": [
+        1,
+        null,
+        0.5,
+        0.5,
+        0.5,
+        1,
+        1,
+        null
+      ],
+      "delta": [
+        0,
+        0,
+        9,
+        0
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-FIJA-C",
+      "tema": "FIJA"
+    },
+    "OBJ-001-FIJA-B": {
+      "tecnica": "T09",
+      "niveles": [
+        0,
+        null,
+        0.0,
+        0.0,
+        0,
+        1,
+        1,
+        null
+      ],
+      "delta": [
+        -10,
+        -3,
+        -8,
+        11
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-FIJA-C",
+      "tema": "FIJA"
+    },
+    "OBJ-001-FIJA-C": {
+      "tecnica": "T13",
+      "niveles": [
+        1,
+        null,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1,
+        null
+      ],
+      "delta": [
+        8,
+        0,
+        12,
+        -8
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": true,
+      "practicar": "OBJ-001-FIJA-C",
+      "tema": "FIJA"
+    },
+    "OBJ-001-FALTA-A": {
+      "tecnica": "T09",
+      "niveles": [
+        1,
+        null,
+        1.0,
+        1.0,
+        1.0,
+        1,
+        1,
+        null
+      ],
+      "delta": [
+        9,
+        9,
+        9,
+        -9
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-FALTA-A",
+      "tema": "FALTA"
+    },
+    "OBJ-001-FALTA-B": {
+      "tecnica": "T09",
+      "niveles": [
+        1,
+        null,
+        0.5,
+        0.5,
+        0.5,
+        1,
+        1,
+        null
+      ],
+      "delta": [
+        0,
+        0,
+        9,
+        0
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-FALTA-A",
+      "tema": "FALTA"
+    },
+    "OBJ-001-FALTA-C": {
+      "tecnica": "T09",
+      "niveles": [
+        0,
+        null,
+        0.0,
+        0.0,
+        0,
+        1,
+        1,
+        null
+      ],
+      "delta": [
+        -10,
+        -3,
+        -8,
+        11
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-FALTA-A",
+      "tema": "FALTA"
+    },
+    "OBJ-001-REINICIO-A": {
+      "tecnica": "T09",
+      "niveles": [
+        1,
+        null,
+        0.5,
+        0.5,
+        0.5,
+        1,
+        1,
+        null
+      ],
+      "delta": [
+        0,
+        0,
+        9,
+        0
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-REINICIO-B",
+      "tema": "REINICIO"
+    },
+    "OBJ-001-REINICIO-B": {
+      "tecnica": "T09",
+      "niveles": [
+        1,
+        null,
+        1.0,
+        1.0,
+        1.0,
+        1,
+        1,
+        null
+      ],
+      "delta": [
+        9,
+        9,
+        9,
+        -9
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-REINICIO-B",
+      "tema": "REINICIO"
+    },
+    "OBJ-001-REINICIO-C": {
+      "tecnica": "T09",
+      "niveles": [
+        0,
+        null,
+        0.0,
+        0.0,
+        0,
+        1,
+        1,
+        null
+      ],
+      "delta": [
+        -10,
+        -3,
+        -8,
+        11
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-REINICIO-B",
+      "tema": "REINICIO"
+    },
+    "OBJ-001-NUEVOS-A": {
+      "tecnica": "T09",
+      "niveles": [
+        0,
+        null,
+        0.0,
+        0.0,
+        0,
+        1,
+        1,
+        0.0
+      ],
+      "delta": [
+        -10,
+        -3,
+        -8,
+        11
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-NUEVOS-C",
+      "tema": "NUEVOS"
+    },
+    "OBJ-001-NUEVOS-B": {
+      "tecnica": "T09",
+      "niveles": [
+        1,
+        null,
+        0.5,
+        0.5,
+        0.5,
+        1,
+        1,
+        0.5
+      ],
+      "delta": [
+        0,
+        0,
+        9,
+        0
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-NUEVOS-C",
+      "tema": "NUEVOS"
+    },
+    "OBJ-001-NUEVOS-C": {
+      "tecnica": "T13",
+      "niveles": [
+        1,
+        null,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1,
+        1.0
+      ],
+      "delta": [
+        8,
+        0,
+        12,
+        -8
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": true,
+      "practicar": "OBJ-001-NUEVOS-C",
+      "tema": "NUEVOS"
+    },
+    "OBJ-001-COSTE-A": {
+      "tecnica": "T09",
+      "niveles": [
+        1,
+        null,
+        1.0,
+        1.0,
+        1.0,
+        1,
+        1,
+        null
+      ],
+      "delta": [
+        9,
+        9,
+        9,
+        -9
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-COSTE-A",
+      "tema": "COSTE"
+    },
+    "OBJ-001-COSTE-B": {
+      "tecnica": "T09",
+      "niveles": [
+        0,
+        null,
+        0.0,
+        0.0,
+        0,
+        1,
+        1,
+        null
+      ],
+      "delta": [
+        -10,
+        -3,
+        -8,
+        11
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-COSTE-A",
+      "tema": "COSTE"
+    },
+    "OBJ-001-COSTE-C": {
+      "tecnica": "T09",
+      "niveles": [
+        1,
+        null,
+        0.5,
+        0.5,
+        0.5,
+        1,
+        1,
+        null
+      ],
+      "delta": [
+        0,
+        0,
+        9,
+        0
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-COSTE-A",
+      "tema": "COSTE"
+    },
+    "OBJ-001-COSTE2-A": {
+      "tecnica": "T09",
+      "niveles": [
+        1,
+        null,
+        0.5,
+        0.5,
+        0.5,
+        1,
+        1,
+        null
+      ],
+      "delta": [
+        0,
+        0,
+        9,
+        0
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-COSTE2-B",
+      "tema": "COSTE2"
+    },
+    "OBJ-001-COSTE2-B": {
+      "tecnica": "T09",
+      "niveles": [
+        1,
+        null,
+        1.0,
+        1.0,
+        1.0,
+        1,
+        1,
+        null
+      ],
+      "delta": [
+        9,
+        9,
+        9,
+        -9
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-COSTE2-B",
+      "tema": "COSTE2"
+    },
+    "OBJ-001-COSTE2-C": {
+      "tecnica": "T09",
+      "niveles": [
+        0,
+        null,
+        0.0,
+        0.0,
+        0,
+        1,
+        1,
+        null
+      ],
+      "delta": [
+        -10,
+        -3,
+        -8,
+        11
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-COSTE2-B",
+      "tema": "COSTE2"
+    },
+    "OBJ-001-CALCULO-A": {
+      "tecnica": "T09",
+      "niveles": [
+        1,
+        null,
+        0.5,
+        0.5,
+        0.5,
+        1,
+        1,
+        0.5
+      ],
+      "delta": [
+        0,
+        0,
+        9,
+        0
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-CALCULO-C",
+      "tema": "CALCULO"
+    },
+    "OBJ-001-CALCULO-B": {
+      "tecnica": "T09",
+      "niveles": [
+        0,
+        null,
+        0.0,
+        0.0,
+        0,
+        1,
+        1,
+        0.0
+      ],
+      "delta": [
+        -10,
+        -3,
+        -8,
+        11
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-CALCULO-C",
+      "tema": "CALCULO"
+    },
+    "OBJ-001-CALCULO-C": {
+      "tecnica": "T09",
+      "niveles": [
+        1,
+        null,
+        1.0,
+        1.0,
+        1.0,
+        1,
+        1,
+        1.0
+      ],
+      "delta": [
+        9,
+        0,
+        9,
+        -9
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-CALCULO-C",
+      "tema": "CALCULO"
+    },
+    "OBJ-001-CALCULO2-A": {
+      "tecnica": "T09",
+      "niveles": [
+        1,
+        null,
+        1.0,
+        1.0,
+        1.0,
+        1,
+        1,
+        1.0
+      ],
+      "delta": [
+        9,
+        0,
+        9,
+        -9
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-CALCULO2-A",
+      "tema": "CALCULO2"
+    },
+    "OBJ-001-CALCULO2-B": {
+      "tecnica": "T09",
+      "niveles": [
+        1,
+        null,
+        0.5,
+        0.5,
+        0.5,
+        1,
+        1,
+        0.5
+      ],
+      "delta": [
+        0,
+        0,
+        9,
+        0
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-CALCULO2-A",
+      "tema": "CALCULO2"
+    },
+    "OBJ-001-CALCULO2-C": {
+      "tecnica": "T09",
+      "niveles": [
+        0,
+        null,
+        0.0,
+        0.0,
+        0,
+        1,
+        1,
+        0.0
+      ],
+      "delta": [
+        -10,
+        -3,
+        -8,
+        11
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-CALCULO2-A",
+      "tema": "CALCULO2"
+    },
+    "OBJ-001-DIFERENCIA-A": {
+      "tecnica": "T13",
+      "niveles": [
+        1,
+        null,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1,
+        1.0
+      ],
+      "delta": [
+        8,
+        0,
+        12,
+        -8
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": true,
+      "practicar": "OBJ-001-DIFERENCIA-A",
+      "tema": "DIFERENCIA"
+    },
+    "OBJ-001-DIFERENCIA-B": {
+      "tecnica": "T09",
+      "niveles": [
+        0,
+        null,
+        0.0,
+        0.0,
+        0,
+        1,
+        1,
+        0.0
+      ],
+      "delta": [
+        -10,
+        -3,
+        -8,
+        11
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-DIFERENCIA-A",
+      "tema": "DIFERENCIA"
+    },
+    "OBJ-001-DIFERENCIA-C": {
+      "tecnica": "T09",
+      "niveles": [
+        1,
+        null,
+        0.5,
+        0.5,
+        0.5,
+        1,
+        1,
+        0.5
+      ],
+      "delta": [
+        0,
+        0,
+        9,
+        0
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-DIFERENCIA-A",
+      "tema": "DIFERENCIA"
+    },
+    "OBJ-001-CARRERA-A": {
+      "tecnica": "T09",
+      "niveles": [
+        1,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        1,
+        null
+      ],
+      "delta": [
+        0,
+        0,
+        9,
+        0
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-CARRERA-C",
+      "tema": "CARRERA"
+    },
+    "OBJ-001-CARRERA-B": {
+      "tecnica": "T09",
+      "niveles": [
+        0,
+        0.0,
+        0.0,
+        0.0,
+        0,
+        0.0,
+        1,
+        null
+      ],
+      "delta": [
+        -10,
+        -3,
+        -8,
+        11
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-CARRERA-C",
+      "tema": "CARRERA"
+    },
+    "OBJ-001-CARRERA-C": {
+      "tecnica": "T06",
+      "niveles": [
+        1,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1,
+        null
+      ],
+      "delta": [
+        9,
+        9,
+        9,
+        -9
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-CARRERA-C",
+      "tema": "CARRERA"
+    },
+    "OBJ-001-SUPERIOR-A": {
+      "tecnica": "T06",
+      "niveles": [
+        1,
+        null,
+        1.0,
+        1.0,
+        1.0,
+        1,
+        1,
+        null
+      ],
+      "delta": [
+        9,
+        9,
+        9,
+        -9
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": true,
+      "practicar": "OBJ-001-SUPERIOR-A",
+      "tema": "SUPERIOR"
+    },
+    "OBJ-001-SUPERIOR-B": {
+      "tecnica": "T09",
+      "niveles": [
+        1,
+        null,
+        0.5,
+        0.5,
+        0.5,
+        1,
+        1,
+        null
+      ],
+      "delta": [
+        0,
+        0,
+        9,
+        0
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-SUPERIOR-A",
+      "tema": "SUPERIOR"
+    },
+    "OBJ-001-SUPERIOR-C": {
+      "tecnica": "T09",
+      "niveles": [
+        0,
+        null,
+        0.0,
+        0.0,
+        0,
+        1,
+        1,
+        null
+      ],
+      "delta": [
+        -10,
+        -3,
+        -8,
+        11
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-SUPERIOR-A",
+      "tema": "SUPERIOR"
+    },
+    "OBJ-001-PARIDAD-A": {
+      "tecnica": "T06",
+      "niveles": [
+        1,
+        null,
+        1.0,
+        1.0,
+        1.0,
+        1,
+        1,
+        null
+      ],
+      "delta": [
+        9,
+        9,
+        9,
+        -9
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-PARIDAD-A",
+      "tema": "PARIDAD"
+    },
+    "OBJ-001-PARIDAD-B": {
+      "tecnica": "T09",
+      "niveles": [
+        0,
+        null,
+        0.0,
+        0.0,
+        0,
+        1,
+        1,
+        null
+      ],
+      "delta": [
+        -10,
+        -3,
+        -8,
+        11
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-PARIDAD-A",
+      "tema": "PARIDAD"
+    },
+    "OBJ-001-PARIDAD-C": {
+      "tecnica": "T09",
+      "niveles": [
+        1,
+        null,
+        0.5,
+        0.5,
+        0.5,
+        1,
+        1,
+        null
+      ],
+      "delta": [
+        0,
+        0,
+        9,
+        0
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-PARIDAD-A",
+      "tema": "PARIDAD"
+    },
+    "OBJ-001-ACCESO-A": {
+      "tecnica": "T09",
+      "niveles": [
+        1,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        1,
+        null
+      ],
+      "delta": [
+        0,
+        0,
+        9,
+        0
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-ACCESO-B",
+      "tema": "ACCESO"
+    },
+    "OBJ-001-ACCESO-B": {
+      "tecnica": "T09",
+      "niveles": [
+        1,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1,
+        null
+      ],
+      "delta": [
+        9,
+        9,
+        9,
+        -9
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-ACCESO-B",
+      "tema": "ACCESO"
+    },
+    "OBJ-001-ACCESO-C": {
+      "tecnica": "T09",
+      "niveles": [
+        0,
+        0.0,
+        0.0,
+        0.0,
+        0,
+        0.0,
+        1,
+        null
+      ],
+      "delta": [
+        -10,
+        -3,
+        -8,
+        11
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-ACCESO-B",
+      "tema": "ACCESO"
+    },
+    "OBJ-001-CORRIGE-A": {
+      "tecnica": "T09",
+      "niveles": [
+        0,
+        null,
+        0.0,
+        0.0,
+        0,
+        1,
+        1,
+        null
+      ],
+      "delta": [
+        -10,
+        -3,
+        -8,
+        11
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-CORRIGE-B",
+      "tema": "CORRIGE"
+    },
+    "OBJ-001-CORRIGE-B": {
+      "tecnica": "T13",
+      "niveles": [
+        1,
+        null,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1,
+        null
+      ],
+      "delta": [
+        8,
+        0,
+        12,
+        -8
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": true,
+      "practicar": "OBJ-001-CORRIGE-B",
+      "tema": "CORRIGE"
+    },
+    "OBJ-001-CORRIGE-C": {
+      "tecnica": "T09",
+      "niveles": [
+        1,
+        null,
+        0.5,
+        0.5,
+        0.5,
+        1,
+        1,
+        null
+      ],
+      "delta": [
+        0,
+        0,
+        9,
+        0
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-CORRIGE-B",
+      "tema": "CORRIGE"
+    },
+    "OBJ-001-UNIDAD-A": {
+      "tecnica": "T09",
+      "niveles": [
+        1,
+        null,
+        0.5,
+        0.5,
+        0.5,
+        1,
+        1,
+        null
+      ],
+      "delta": [
+        0,
+        0,
+        9,
+        0
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-UNIDAD-B",
+      "tema": "UNIDAD"
+    },
+    "OBJ-001-UNIDAD-B": {
+      "tecnica": "T13",
+      "niveles": [
+        1,
+        null,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1,
+        null
+      ],
+      "delta": [
+        8,
+        0,
+        12,
+        -8
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": true,
+      "practicar": "OBJ-001-UNIDAD-B",
+      "tema": "UNIDAD"
+    },
+    "OBJ-001-UNIDAD-C": {
+      "tecnica": "T09",
+      "niveles": [
+        0,
+        null,
+        0.0,
+        0.0,
+        0,
+        1,
+        1,
+        null
+      ],
+      "delta": [
+        -10,
+        -3,
+        -8,
+        11
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-UNIDAD-B",
+      "tema": "UNIDAD"
+    },
+    "OBJ-001-DIFERENCIAL-A": {
+      "tecnica": "T09",
+      "niveles": [
+        0,
+        null,
+        0.0,
+        0.0,
+        0,
+        1,
+        1,
+        null
+      ],
+      "delta": [
+        -10,
+        -3,
+        -8,
+        11
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-DIFERENCIAL-B",
+      "tema": "DIFERENCIAL"
+    },
+    "OBJ-001-DIFERENCIAL-B": {
+      "tecnica": "T14",
+      "niveles": [
+        1,
+        null,
+        1.0,
+        1.0,
+        1.0,
+        1,
+        1,
+        null
+      ],
+      "delta": [
+        9,
+        9,
+        9,
+        -9
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-DIFERENCIAL-B",
+      "tema": "DIFERENCIAL"
+    },
+    "OBJ-001-DIFERENCIAL-C": {
+      "tecnica": "T09",
+      "niveles": [
+        1,
+        null,
+        0.5,
+        0.5,
+        0.5,
+        1,
+        1,
+        null
+      ],
+      "delta": [
+        0,
+        0,
+        9,
+        0
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-DIFERENCIAL-B",
+      "tema": "DIFERENCIAL"
+    },
+    "OBJ-001-SIGNO-A": {
+      "tecnica": "T13",
+      "niveles": [
+        1,
+        null,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1,
+        1.0
+      ],
+      "delta": [
+        8,
+        0,
+        12,
+        -8
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": true,
+      "practicar": "OBJ-001-SIGNO-A",
+      "tema": "SIGNO"
+    },
+    "OBJ-001-SIGNO-B": {
+      "tecnica": "T09",
+      "niveles": [
+        1,
+        null,
+        0.5,
+        0.5,
+        0.5,
+        1,
+        1,
+        0.5
+      ],
+      "delta": [
+        0,
+        0,
+        9,
+        0
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-SIGNO-A",
+      "tema": "SIGNO"
+    },
+    "OBJ-001-SIGNO-C": {
+      "tecnica": "T09",
+      "niveles": [
+        0,
+        null,
+        0.0,
+        0.0,
+        0,
+        1,
+        1,
+        0.0
+      ],
+      "delta": [
+        -10,
+        -3,
+        -8,
+        11
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-SIGNO-A",
+      "tema": "SIGNO"
+    },
+    "OBJ-001-REQUISITOS-A": {
+      "tecnica": "T09",
+      "niveles": [
+        1,
+        null,
+        0.5,
+        0.5,
+        0.5,
+        1,
+        1,
+        null
+      ],
+      "delta": [
+        0,
+        0,
+        9,
+        0
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-REQUISITOS-C",
+      "tema": "REQUISITOS"
+    },
+    "OBJ-001-REQUISITOS-B": {
+      "tecnica": "T09",
+      "niveles": [
+        0,
+        null,
+        0.0,
+        0.0,
+        0,
+        1,
+        1,
+        null
+      ],
+      "delta": [
+        -10,
+        -3,
+        -8,
+        11
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-REQUISITOS-C",
+      "tema": "REQUISITOS"
+    },
+    "OBJ-001-REQUISITOS-C": {
+      "tecnica": "T09",
+      "niveles": [
+        1,
+        null,
+        1.0,
+        1.0,
+        1.0,
+        1,
+        1,
+        null
+      ],
+      "delta": [
+        9,
+        9,
+        9,
+        -9
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-REQUISITOS-C",
+      "tema": "REQUISITOS"
+    },
+    "OBJ-001-REEX-A": {
+      "tecnica": "T09",
+      "niveles": [
+        1,
+        null,
+        0.5,
+        0.5,
+        0.5,
+        1,
+        1,
+        0.5
+      ],
+      "delta": [
+        0,
+        0,
+        9,
+        0
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-REEX-B",
+      "tema": "REEX"
+    },
+    "OBJ-001-REEX-B": {
+      "tecnica": "T09",
+      "niveles": [
+        1,
+        null,
+        1.0,
+        1.0,
+        1.0,
+        1,
+        1,
+        1.0
+      ],
+      "delta": [
+        8,
+        -9,
+        12,
+        -6
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-REEX-B",
+      "tema": "REEX"
+    },
+    "OBJ-001-REEX-C": {
+      "tecnica": "T09",
+      "niveles": [
+        0,
+        null,
+        0.0,
+        0.0,
+        0,
+        1,
+        1,
+        0.0
+      ],
+      "delta": [
+        -10,
+        -3,
+        -8,
+        11
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-REEX-B",
+      "tema": "REEX"
+    },
+    "OBJ-001-FINANZAS-A": {
+      "tecnica": "T09",
+      "niveles": [
+        0,
+        null,
+        0.0,
+        0.0,
+        0,
+        1,
+        1,
+        0.0
+      ],
+      "delta": [
+        -10,
+        -3,
+        -8,
+        11
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-FINANZAS-C",
+      "tema": "FINANZAS"
+    },
+    "OBJ-001-FINANZAS-B": {
+      "tecnica": "T09",
+      "niveles": [
+        1,
+        null,
+        0.5,
+        0.5,
+        0.5,
+        1,
+        1,
+        0.5
+      ],
+      "delta": [
+        0,
+        0,
+        9,
+        0
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-FINANZAS-C",
+      "tema": "FINANZAS"
+    },
+    "OBJ-001-FINANZAS-C": {
+      "tecnica": "T11/T14",
+      "niveles": [
+        1,
+        null,
+        1.0,
+        1.0,
+        1.0,
+        1,
+        1,
+        1.0
+      ],
+      "delta": [
+        8,
+        -9,
+        12,
+        -6
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-FINANZAS-C",
+      "tema": "FINANZAS"
+    },
+    "OBJ-001-PORTAL-A": {
+      "tecnica": "T07",
+      "niveles": [
+        1,
+        null,
+        1.0,
+        1.0,
+        1.0,
+        1,
+        1,
+        null
+      ],
+      "delta": [
+        9,
+        9,
+        9,
+        -9
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-PORTAL-A",
+      "tema": "PORTAL"
+    },
+    "OBJ-001-PORTAL-B": {
+      "tecnica": "T09",
+      "niveles": [
+        1,
+        null,
+        0.5,
+        0.5,
+        0.5,
+        1,
+        1,
+        null
+      ],
+      "delta": [
+        0,
+        0,
+        9,
+        0
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-PORTAL-A",
+      "tema": "PORTAL"
+    },
+    "OBJ-001-PORTAL-C": {
+      "tecnica": "T09",
+      "niveles": [
+        0,
+        null,
+        0.0,
+        0.0,
+        0,
+        1,
+        1,
+        null
+      ],
+      "delta": [
+        -10,
+        -3,
+        -8,
+        11
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-PORTAL-A",
+      "tema": "PORTAL"
+    },
+    "OBJ-001-RED-A": {
+      "tecnica": "T09",
+      "niveles": [
+        1,
+        null,
+        0.5,
+        0.5,
+        0.5,
+        1,
+        1,
+        null
+      ],
+      "delta": [
+        0,
+        0,
+        9,
+        0
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-RED-B",
+      "tema": "RED"
+    },
+    "OBJ-001-RED-B": {
+      "tecnica": "T08",
+      "niveles": [
+        1,
+        null,
+        1.0,
+        1.0,
+        1.0,
+        1,
+        1,
+        null
+      ],
+      "delta": [
+        9,
+        9,
+        9,
+        -9
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-RED-B",
+      "tema": "RED"
+    },
+    "OBJ-001-RED-C": {
+      "tecnica": "T09",
+      "niveles": [
+        0,
+        null,
+        0.0,
+        0.0,
+        0,
+        1,
+        1,
+        null
+      ],
+      "delta": [
+        -10,
+        -3,
+        -8,
+        11
+      ],
+      "critica": "aval",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-RED-B",
+      "tema": "RED"
+    },
+    "OBJ-001-REGISTRO-A": {
+      "tecnica": "T09",
+      "niveles": [
+        0,
+        null,
+        0.0,
+        0.0,
+        0,
+        1,
+        1,
+        null
+      ],
+      "delta": [
+        -10,
+        -3,
+        -8,
+        11
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-REGISTRO-B",
+      "tema": "REGISTRO"
+    },
+    "OBJ-001-REGISTRO-B": {
+      "tecnica": "T08",
+      "niveles": [
+        1,
+        null,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1,
+        null
+      ],
+      "delta": [
+        8,
+        0,
+        12,
+        -8
+      ],
+      "critica": "",
+      "repara": [
+        "RED-C"
+      ],
+      "rectifica": true,
+      "practicar": "OBJ-001-REGISTRO-B",
+      "tema": "REGISTRO"
+    },
+    "OBJ-001-REGISTRO-C": {
+      "tecnica": "T09",
+      "niveles": [
+        1,
+        null,
+        0.5,
+        0.5,
+        0.5,
+        1,
+        1,
+        null
+      ],
+      "delta": [
+        0,
+        0,
+        9,
+        0
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-REGISTRO-B",
+      "tema": "REGISTRO"
+    },
+    "OBJ-001-COMPROBAR-A": {
+      "tecnica": "T10/T12",
+      "niveles": [
+        1,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1,
+        null
+      ],
+      "delta": [
+        9,
+        9,
+        9,
+        -9
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-COMPROBAR-A",
+      "tema": "COMPROBAR"
+    },
+    "OBJ-001-COMPROBAR-B": {
+      "tecnica": "T09",
+      "niveles": [
+        1,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        1,
+        null
+      ],
+      "delta": [
+        0,
+        0,
+        9,
+        0
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-COMPROBAR-A",
+      "tema": "COMPROBAR"
+    },
+    "OBJ-001-COMPROBAR-C": {
+      "tecnica": "T09",
+      "niveles": [
+        0,
+        0.0,
+        0.0,
+        0.0,
+        0,
+        0.0,
+        1,
+        null
+      ],
+      "delta": [
+        -10,
+        -3,
+        -8,
+        11
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-COMPROBAR-A",
+      "tema": "COMPROBAR"
+    },
+    "OBJ-001-ELECCION-A": {
+      "tecnica": "T09",
+      "niveles": [
+        1,
+        null,
+        0.5,
+        0.5,
+        0.5,
+        1,
+        1,
+        0.5
+      ],
+      "delta": [
+        0,
+        0,
+        9,
+        0
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-ELECCION-C",
+      "tema": "ELECCION"
+    },
+    "OBJ-001-ELECCION-B": {
+      "tecnica": "T09",
+      "niveles": [
+        1,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        1,
+        1,
+        0.0
+      ],
+      "delta": [
+        -9,
+        -9,
+        0,
+        9
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-ELECCION-C",
+      "tema": "ELECCION"
+    },
+    "OBJ-001-ELECCION-C": {
+      "tecnica": "T12",
+      "niveles": [
+        1,
+        null,
+        1.0,
+        1.0,
+        1.0,
+        1,
+        1,
+        1.0
+      ],
+      "delta": [
+        8,
+        -9,
+        12,
+        -6
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-ELECCION-C",
+      "tema": "ELECCION"
+    },
+    "OBJ-001-REQUISITOS2-A": {
+      "tecnica": "T09",
+      "niveles": [
+        1,
+        null,
+        0.5,
+        0.5,
+        0.5,
+        1,
+        1,
+        null
+      ],
+      "delta": [
+        0,
+        0,
+        9,
+        0
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-REQUISITOS2-C",
+      "tema": "REQUISITOS2"
+    },
+    "OBJ-001-REQUISITOS2-B": {
+      "tecnica": "T09",
+      "niveles": [
+        0,
+        null,
+        0.0,
+        0.0,
+        0,
+        1,
+        1,
+        null
+      ],
+      "delta": [
+        -10,
+        -3,
+        -8,
+        11
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-REQUISITOS2-C",
+      "tema": "REQUISITOS2"
+    },
+    "OBJ-001-REQUISITOS2-C": {
+      "tecnica": "T09",
+      "niveles": [
+        1,
+        null,
+        1.0,
+        1.0,
+        1.0,
+        1,
+        1,
+        null
+      ],
+      "delta": [
+        9,
+        9,
+        9,
+        -9
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-REQUISITOS2-C",
+      "tema": "REQUISITOS2"
+    },
+    "OBJ-001-REEX2-A": {
+      "tecnica": "T09",
+      "niveles": [
+        1,
+        null,
+        0.5,
+        0.5,
+        0.5,
+        1,
+        1,
+        0.5
+      ],
+      "delta": [
+        0,
+        0,
+        9,
+        0
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-REEX2-B",
+      "tema": "REEX2"
+    },
+    "OBJ-001-REEX2-B": {
+      "tecnica": "T09",
+      "niveles": [
+        1,
+        null,
+        1.0,
+        1.0,
+        1.0,
+        1,
+        1,
+        1.0
+      ],
+      "delta": [
+        8,
+        -9,
+        12,
+        -6
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-REEX2-B",
+      "tema": "REEX2"
+    },
+    "OBJ-001-REEX2-C": {
+      "tecnica": "T09",
+      "niveles": [
+        0,
+        null,
+        0.0,
+        0.0,
+        0,
+        1,
+        1,
+        0.0
+      ],
+      "delta": [
+        -10,
+        -3,
+        -8,
+        11
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-REEX2-B",
+      "tema": "REEX2"
+    },
+    "OBJ-001-ESCASEZ2-A": {
+      "tecnica": "T09",
+      "niveles": [
+        1,
+        null,
+        0.5,
+        0.5,
+        0.5,
+        1,
+        1,
+        null
+      ],
+      "delta": [
+        0,
+        0,
+        9,
+        0
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-ESCASEZ2-C",
+      "tema": "ESCASEZ2"
+    },
+    "OBJ-001-ESCASEZ2-B": {
+      "tecnica": "T09",
+      "niveles": [
+        1,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        1,
+        1,
+        null
+      ],
+      "delta": [
+        -9,
+        0,
+        0,
+        9
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-ESCASEZ2-C",
+      "tema": "ESCASEZ2"
+    },
+    "OBJ-001-ESCASEZ2-C": {
+      "tecnica": "T14",
+      "niveles": [
+        1,
+        null,
+        1.0,
+        1.0,
+        1.0,
+        1,
+        1,
+        null
+      ],
+      "delta": [
+        9,
+        9,
+        9,
+        -9
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-ESCASEZ2-C",
+      "tema": "ESCASEZ2"
+    },
+    "OBJ-001-NUEVOS2-A": {
+      "tecnica": "T09",
+      "niveles": [
+        0,
+        null,
+        0.0,
+        0.0,
+        0,
+        1,
+        1,
+        0.0
+      ],
+      "delta": [
+        -10,
+        -3,
+        -8,
+        11
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-NUEVOS2-C",
+      "tema": "NUEVOS2"
+    },
+    "OBJ-001-NUEVOS2-B": {
+      "tecnica": "T09",
+      "niveles": [
+        1,
+        null,
+        0.5,
+        0.5,
+        0.5,
+        1,
+        1,
+        0.5
+      ],
+      "delta": [
+        0,
+        0,
+        9,
+        0
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-NUEVOS2-C",
+      "tema": "NUEVOS2"
+    },
+    "OBJ-001-NUEVOS2-C": {
+      "tecnica": "T13",
+      "niveles": [
+        1,
+        null,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1,
+        1.0
+      ],
+      "delta": [
+        8,
+        0,
+        12,
+        -8
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": true,
+      "practicar": "OBJ-001-NUEVOS2-C",
+      "tema": "NUEVOS2"
+    },
+    "OBJ-001-FALTA2-A": {
+      "tecnica": "T09",
+      "niveles": [
+        1,
+        null,
+        1.0,
+        1.0,
+        1.0,
+        1,
+        1,
+        1.0
+      ],
+      "delta": [
+        9,
+        0,
+        9,
+        -9
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-FALTA2-A",
+      "tema": "FALTA2"
+    },
+    "OBJ-001-FALTA2-B": {
+      "tecnica": "T09",
+      "niveles": [
+        1,
+        null,
+        0.5,
+        0.5,
+        0.5,
+        1,
+        1,
+        0.5
+      ],
+      "delta": [
+        0,
+        0,
+        9,
+        0
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-FALTA2-A",
+      "tema": "FALTA2"
+    },
+    "OBJ-001-FALTA2-C": {
+      "tecnica": "T09",
+      "niveles": [
+        0,
+        null,
+        0.0,
+        0.0,
+        0,
+        1,
+        1,
+        0.0
+      ],
+      "delta": [
+        -10,
+        -3,
+        -8,
+        11
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-FALTA2-A",
+      "tema": "FALTA2"
+    },
+    "OBJ-001-EVASION2-A": {
+      "tecnica": "T09",
+      "niveles": [
+        1,
+        null,
+        0.5,
+        0.5,
+        0.5,
+        1,
+        1,
+        null
+      ],
+      "delta": [
+        0,
+        0,
+        9,
+        0
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-EVASION2-C",
+      "tema": "EVASION2"
+    },
+    "OBJ-001-EVASION2-B": {
+      "tecnica": "T09",
+      "niveles": [
+        1,
+        null,
+        0.0,
+        0.0,
+        0.0,
+        1,
+        1,
+        null
+      ],
+      "delta": [
+        -9,
+        0,
+        0,
+        9
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": false,
+      "practicar": "OBJ-001-EVASION2-C",
+      "tema": "EVASION2"
+    },
+    "OBJ-001-EVASION2-C": {
+      "tecnica": "T13",
+      "niveles": [
+        1,
+        null,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1,
+        null
+      ],
+      "delta": [
+        8,
+        0,
+        12,
+        -8
+      ],
+      "critica": "",
+      "repara": [],
+      "rectifica": true,
+      "practicar": "OBJ-001-EVASION2-C",
+      "tema": "EVASION2"
+    }
+  },
+  "sha256": "1b3696b7adf3d6e6b94e04c4deb3eb5c0585628f2c0c5996fa18eb5355aba4e3"
+}

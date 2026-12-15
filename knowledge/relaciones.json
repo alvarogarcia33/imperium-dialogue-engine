@@ -48,5 +48,120 @@
     "origen": "OBJ-015",
     "tipo": "revisar_con",
     "destino": "OBJ-012"
+  },
+  {
+    "origen": "GM-06",
+    "tipo": "revisar_juntos",
+    "destino": "GM-08"
+  },
+  {
+    "origen": "GM-08",
+    "tipo": "revisar_juntos",
+    "destino": "GM-05"
+  },
+  {
+    "origen": "GM-04",
+    "tipo": "revisar_juntos",
+    "destino": "GM-09"
+  },
+  {
+    "origen": "GM-09",
+    "tipo": "revisar_juntos",
+    "destino": "GM-17"
+  },
+  {
+    "origen": "GM-09",
+    "tipo": "revisar_juntos",
+    "destino": "GM-15"
+  },
+  {
+    "origen": "GM-15",
+    "tipo": "revisar_juntos",
+    "destino": "SAI-010"
+  },
+  {
+    "origen": "GM-11",
+    "tipo": "revisar_juntos",
+    "destino": "GM-15"
+  },
+  {
+    "origen": "GM-14",
+    "tipo": "revisar_juntos",
+    "destino": "SAI-009"
+  },
+  {
+    "origen": "GM-09",
+    "tipo": "revisar_juntos",
+    "destino": "GM-16"
+  },
+  {
+    "origen": "GM-04",
+    "tipo": "revisar_juntos",
+    "destino": "ST-01"
+  },
+  {
+    "origen": "ST-01",
+    "tipo": "revisar_juntos",
+    "destino": "ST-04"
+  },
+  {
+    "origen": "ST-04",
+    "tipo": "revisar_juntos",
+    "destino": "ST-06"
+  },
+  {
+    "origen": "ST-06",
+    "tipo": "revisar_juntos",
+    "destino": "ST-07"
+  },
+  {
+    "origen": "ST-07",
+    "tipo": "revisar_juntos",
+    "destino": "ST-08"
+  },
+  {
+    "origen": "ST-08",
+    "tipo": "revisar_juntos",
+    "destino": "ST-05"
+  },
+  {
+    "origen": "RED-01",
+    "tipo": "revisar_juntos",
+    "destino": "LOI-006"
+  },
+  {
+    "origen": "LOI-006",
+    "tipo": "revisar_juntos",
+    "destino": "EVI-01"
+  },
+  {
+    "origen": "EVI-01",
+    "tipo": "revisar_juntos",
+    "destino": "OBJ-012"
+  },
+  {
+    "origen": "GM-03",
+    "tipo": "revisar_juntos",
+    "destino": "GM-10"
+  },
+  {
+    "origen": "GM-02",
+    "tipo": "revisar_juntos",
+    "destino": "SAI-003"
+  },
+  {
+    "origen": "GM-01",
+    "tipo": "revisar_juntos",
+    "destino": "LOI-006"
+  },
+  {
+    "origen": "GM-09",
+    "tipo": "revisar_juntos",
+    "destino": "EVI-01"
+  },
+  {
+    "origen": "RSL-01",
+    "tipo": "revisar_juntos",
+    "destino": "OBJ-011"
   }
 ]

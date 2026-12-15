@@ -42,8 +42,23 @@ El archivo conserva fuentes registradas, referencias y extractos incorporados. N
 
 ## Módulo 02 · Objeciones
 
-IMP-OBJ comparte el contrato imperium.puente/0.1. OBJ-001 reutiliza PER-LAURA y PER-ALVARO y usa ESC-OBJ-001 para un segundo encuentro independiente. El perfil es una clave definida por cada conversación. OBJ-001 admite preocupada, analitica y frontal. La selección sorpresa se resuelve una vez por partida antes de la primera decisión.
+IMP-OBJ comparte el contrato imperium.puente/0.1. OBJ-001 reutiliza PER-LAURA y PER-ALVARO y usa ESC-OBJ-001 para un segundo encuentro independiente. El perfil es una clave definida por cada conversación. OBJ-001 mantiene preocupada, analitica y frontal y agrega producto, vinculos, equipo, continuidad y carrera. La selección sorpresa se resuelve una vez por partida antes de la primera decisión.
 
 Leer evaluacion.minimo y evaluacion.maximo del JSON. El rango de prospección sigue siendo 3–5 y el de objeciones es 4–8. La extensión no exige un nuevo esquema. Las etiquetas de emoción y gesto son indicaciones para el adaptador. La réplica terminal pertenece a la transición. No trasladar automáticamente el permiso de contacto entre encuentros.
 
 OBJ-002 reutiliza PER-JUAN y PER-ALVARO en ESC-OBJ-002, taller de Juan. Se carga por separado de PR-002. Perfiles plazo, interes y numeros. La elección C de INI conduce respectivamente a PLAZO, VENTAJA o GRUPOS. El texto de las hojas de cálculo es ficticio. Evitar exponer las respuestas o los plazos del turno siguiente antes de votar.
+
+## Complemento SAI para OBJ-001 v1.1
+
+Conservar el reductor de diálogo. Cargar knowledge/OBJ-001.rubrica.json junto al JSON de conversación desde la misma revisión. Verificar que sha256 del complemento coincide con el hash de la conversación en el índice y los bytes recibidos. Comprobar id y version. Ante divergencia, detener la calificación y pedir revisión. En el laboratorio se integran los datos al compilar. Solo se habilita en el piloto.
+
+    import {evaluateSAI} from './integration/evaluate-sai.mjs'
+    const report = evaluateSAI(data, rubric, finalState)
+
+finalState es el estado terminado de dialogue.mjs. Las elecciones usan optionId, nunca la posición visual. Resolver la variante una vez. Barajar la vista por turno y conservar el orden al retroceder. No persistir datos de una versión antigua sobre la nueva.
+
+niveles sigue el orden de pesos. Cada evidencia observable aporta 0, 0.5 o 1 por dimensión en cada decisión. El complemento promedia las observaciones de cada dimensión durante el recorrido, excluye null y normaliza por la suma de pesos observados. Esta media temporal es la convención aplicada para agregar el historial. Los pesos son 20, 15, 15, 15, 15, 10, 5 y 5. Se conserva base, coverage y score. Una falta crítica activa limita score a 49. Una reparación dirigida elimina solo la alerta identificada y conserva la penalización original. La insistencia después de una negativa permanece en el registro. Dominio desde 90, competente desde 75, en desarrollo desde 60, repetir por debajo de 60. El resultado comercial y la reacción no alteran la nota.
+
+Los cuatro ejes editoriales de 0 a 100 empiezan en inicio[profile]. Se aplican los delta con saturación en cada paso. records guarda frase, consecuencia, rectificación, alerta reparada, evidencia y respuesta de ensayo. critical enumera faltas vigentes. practice prioriza una falta abierta y luego la primera intervención más débil. open recuerda los límites generales. El historial de nodos retiene los puntos específicos pendientes. La memoria usa ramificaciones escritas para el modo de tres puertas. No hay clasificación automática de lenguaje libre. Los estados no son medidas psicológicas.
+
+Al revisar la rúbrica editar sus referencias por ID. Recalcular la huella únicamente tras revisar el cambio de texto con el nuevo contenido. Ejecutar tools/build.py y todas las pruebas. El archivo complementario también es necesario para trasladar la evaluación completa fuera del laboratorio.

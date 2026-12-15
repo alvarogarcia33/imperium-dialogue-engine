@@ -25,3 +25,11 @@ save(c,db)
 lab=Path('lab/Imperium-MetaEdu.html')
 first,rest=lab.read_text(encoding='utf8').split('id="datos">')
 lab.write_text(first+'id="datos">'+json.dumps(db,ensure_ascii=False,separators=(',',':')).replace('<',r'\u003c')+'</script>'+rest.split('</script>',1)[1],encoding='utf8')
+
+# Offline companion for the pilot. The original dialogue contract is unchanged.
+rubric=read('knowledge/OBJ-001.rubrica.json')
+assert rubric['sha256']==items['OBJ-001']['sha256'], 'Revisar y volver a vincular la rúbrica tras una edición'
+src=Path('integration/evaluate-sai.mjs').read_text(encoding='utf8').replace('export function evaluateSAI','function evaluateSAI')
+page=lab.read_text(encoding='utf8')
+before,after=page.split('/*SAI_START*/')
+lab.write_text(before+'/*SAI_START*/\nconst saiRubric='+json.dumps(rubric,ensure_ascii=False,separators=(',',':')).replace('<',r'\u003c')+';\n'+src+'/*SAI_END*/'+after.split('/*SAI_END*/')[1],encoding='utf8')

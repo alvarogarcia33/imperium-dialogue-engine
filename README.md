@@ -2,7 +2,9 @@
 
 Fuente central de conversaciones, conocimiento y evaluación de Imperium. La edición MetaEdu entrena prospección en 30 segundos. El motor cinematográfico mantiene sus propios recursos y su dirección audiovisual.
 
-## Módulo 02 · Manejo de objeciones
+## Módulo 02 · Manejo de objeciones · prioridad formativa
+
+El [Manual Maestro SAI v1.0](docs/Manual_Maestro_SAI_v1.0.md) es el documento rector. Consultar [instrucciones y discrepancias](docs/EDICION-SAI.md). Los términos oficiales vigentes prevalecen en hechos y condiciones. El piloto de Laura v1.1 sigue en revisión. Usar su [rúbrica de ocho dimensiones](knowledge/OBJ-001.rubrica.json) con [evaluateSAI](integration/evaluate-sai.mjs) al final. Los puntos por puerta siguen disponibles para compatibilidad.
 
 [OBJ-001 · ¿Esto es una pirámide?](conversations/drafts/OBJ-001.json) · [Guía del instructor](docs/OBJ-001.md). Selecciona el módulo 02 en el laboratorio o abre lab/Imperium-MetaEdu.html#OBJ-001. Uso en ensayo mediante python tools/consume.py OBJ-001 --preview. Elige una clave de variantes del archivo y respeta sus límites de decisiones.
 
@@ -26,7 +28,7 @@ Fuente central de conversaciones, conocimiento y evaluación de Imperium. La edi
 | [PR-002 · El reencuentro](conversations/drafts/PR-002.json) | 27 | 81 | 159 | 315 |
 | [PR-003 · Un nuevo contacto](conversations/drafts/PR-003.json) | 25 | 75 | 129 | 237 |
 | [PR-010 · Crear la oportunidad](conversations/drafts/PR-010.json) | 21 | 63 | 129 | 237 |
-| [OBJ-001 · ¿Esto es una pirámide?](conversations/drafts/OBJ-001.json) | 20 | 60 | 615 | 1107 |
+| [OBJ-001 · ¿Esto es una pirámide?](conversations/drafts/OBJ-001.json) | 70 | 210 | 752 | 1830 |
 | [OBJ-002 · Siempre ganan los que entran primero](conversations/drafts/OBJ-002.json) | 20 | 60 | 351 | 647 |
 
 ## Procedimiento para Codex en Cinematic Studio
@@ -56,7 +58,7 @@ Usar [integration/dialogue.mjs](integration/dialogue.mjs) desde el clon o implem
 2. Presentar la intervención y sus tres opciones. Conservar los identificadores al cambiar el orden visual. Resolver primero la regla exacta del perfil, después el comodín. La primera transición del arreglo puede ser el comodín.
 3. Para la apertura C se espera PR-002-NECESIDAD con abierto, PR-002-CAUTO con cauto y PR-002-SOCIAL con social. Mostrar la línea devuelta una sola vez. Conservar el estado anterior para retroceder.
 4. Tomar emoción, intensidad y gesto del nodo o desenlace de destino. En un desenlace, la réplica verbal pertenece a la transición. No cuenta como otra decisión.
-5. Al terminar, mostrar resultado comercial, puntos sobre el doble de decisiones y feedback por opción. Consultar el catálogo por id y versión para la evidencia. La reunión, la emoción y la certeza documental son dimensiones independientes.
+5. Al terminar, para Laura en OBJ-001 aplicar la rúbrica descrita arriba. En los demás ejercicios mostrar resultado comercial, puntos sobre el doble de decisiones y feedback por opción. Consultar el catálogo por id y versión para la evidencia. La reunión, la emoción y la certeza documental son dimensiones independientes.
 
 El [contrato](docs/CONTRATO.md) describe el puente actual. La correspondencia final con Misión 10 se valida en Cinematic Studio.
 
@@ -81,6 +83,7 @@ Editar la conversación independiente y las fichas relacionadas. Conservar ident
     python tools/build.py
     python tests/validate.py
     node tests/integration.mjs
+    node tests/obj-001.mjs
     python tests/browser.py
     python tests/browser.py --preview
 

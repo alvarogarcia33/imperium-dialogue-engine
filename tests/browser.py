@@ -12,17 +12,19 @@ with sync_playwright() as pw:
  if not preview:
   t.locator('#stage .module').click()
   assert t.locator('#stage .tile').count()==2
-  t.locator('#stage button',has_text='5 etapas').click()
+  t.locator('#stage button',has_text='Método SAI').click()
   assert 'Escucha' in t.locator('#stage').inner_text()
   t.locator('#ret').click()
-  for profile,route,result in [('preocupada','BCAB','PAUSA'),('analitica','BBCABCAB','INFORME'),('frontal','BABABCAB','INFORME'),('frontal','BAAC','RESPETO')]:
+  for profile,route,result,score in [('preocupada','ABCABC','REVISION',100),('analitica','AABB','PAUSA',100),('frontal','ACBA','REVISION',100),('vinculos','AAAB','CORDIAL',100),('continuidad','ABBBA','REVISION',100),('vinculos','AACA','RUPTURA',49)]:
    t.select_option('#v4',profile)
    t.locator('#stage .go').first.click()
    for letter in route:
-    t.keyboard.press(letter)
+    shown=t.evaluate("l=>nodeNow().opciones.findIndex(x=>x.id.endsWith('-'+l))",letter)
+    assert shown>=0
+    t.keyboard.press('ABC'[shown])
     t.keyboard.press('ArrowRight')
    assert t.evaluate("phase==='end' && trail.at(-1).t.destino")==('OBJ-001-FIN-'+result)
-   if result!='RESPETO':assert t.evaluate('trail.every(x=>x.a.puntos===2)')
+   assert ('SAI · '+str(score)+' / 100') in t.locator('#stage').inner_text(),t.locator('#stage').inner_text()[:320]
    t.evaluate('lobby()')
   for profile,route,result,score in [('plazo','CBCC','PRIORIDAD',8),('interes','CBAA','ENVIO',8),('numeros','CACBBABC','CITA',16),('numeros','CACAB','RESPETO',8),('plazo','ABAB','ESCRITO',4)]:
    t.select_option('#v5',profile)
