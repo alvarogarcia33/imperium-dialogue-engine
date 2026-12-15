@@ -140,5 +140,45 @@
       "dos directos",
       "recompra"
     ]
+  },
+  "OBJ-011": {
+    "nombre": "Evaluar incentivos",
+    "valor": "Examinar qué compras se exigen, qué se recompensa y qué sucede en la práctica. Ni un producto real ni una etiqueta resuelven la pregunta jurídica.",
+    "fuente": "FTCMLM",
+    "estado": "orientación estadounidense",
+    "version": 1,
+    "terminos": [
+      "pirámide",
+      "incentivos",
+      "venta minorista",
+      "reclutamiento"
+    ]
+  },
+  "OBJ-012": {
+    "nombre": "Origen de los fondos",
+    "valor": "Distinguir un ejemplo de reparto de la evidencia de financiación. La documentación revisada no cuantifica el flujo de ventas externas frente a compras de participantes.",
+    "fuente": "BCU48",
+    "estado": "advertencia general",
+    "version": 1,
+    "terminos": [
+      "captura",
+      "financiación",
+      "origen",
+      "desglose",
+      "retirar"
+    ]
+  },
+  "OBJ-013": {
+    "nombre": "Límites y consentimiento",
+    "valor": "Distinguir una solicitud de información de una autorización para vender, contactar otra vez o usar datos de terceros.",
+    "fuente": "OBMET",
+    "estado": "simulación",
+    "version": 1,
+    "terminos": [
+      "contacto",
+      "pausa",
+      "negativa",
+      "terceros"
+    ]
   }
 }

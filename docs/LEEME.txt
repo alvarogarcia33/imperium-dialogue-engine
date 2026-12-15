@@ -9,3 +9,5 @@ Cada PR es un diálogo exportable del perfil imperium.puente/0.1. Centro-MetaEdu
 Pruebas.json contiene resultados del navegador. Validacion.json incluye por fila identificador, nodos, respuestas, secuencias únicas, ejecuciones por perfiles y distribución de profundidad. Las secuencias idénticas de elecciones compartidas por perfiles se cuentan una sola vez al calcular los recorridos distintos. Las simulaciones son pedagógicas. Verifica condiciones oficiales actuales antes de formular propuestas comerciales reales.
 
 PR-010 · La guía adicional PR-010.md incluye seis rutas de objeciones y cierre. Perfil sorpresa oculta la predisposición hasta el final.
+
+Módulo 02 · Selecciona Manejo de objeciones en la barra superior. La guía de Laura está en docs/OBJ-001.md.

@@ -2,6 +2,12 @@
   "schema": "schemas/conversacion.schema.json",
   "knowledge": "knowledge/catalogo.json",
   "conversations": {
+    "OBJ-001": {
+      "path": "conversations/drafts/OBJ-001.json",
+      "status": "en_revision",
+      "version": "0.1",
+      "sha256": "12b28426962ad75dbf25c06440475dc0d936b728ddcf0f2eb32ec2150ccc16ea"
+    },
     "PR-001": {
       "path": "conversations/drafts/PR-001.json",
       "status": "en_revision",

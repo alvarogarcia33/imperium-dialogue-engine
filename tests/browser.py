@@ -10,6 +10,21 @@ with sync_playwright() as pw:
  if preview:t.get_by_text("Ensayar propuestas en MetaEdu",exact=True).click()
  assert t.locator('#stage .tile').count()==(3 if preview else 4)
  if not preview:
+  t.locator('#stage .module').click()
+  assert t.locator('#stage .tile').count()==1
+  t.locator('#stage button',has_text='5 etapas').click()
+  assert 'Escucha' in t.locator('#stage').inner_text()
+  t.locator('#ret').click()
+  for profile,route,result in [('preocupada','BCAB','PAUSA'),('analitica','BBCABCAB','INFORME'),('frontal','BABABCAB','INFORME'),('frontal','BAAC','RESPETO')]:
+   t.select_option('#v4',profile)
+   t.locator('#stage .go').click()
+   for letter in route:
+    t.keyboard.press(letter)
+    t.keyboard.press('ArrowRight')
+   assert t.evaluate("phase==='end' && trail.at(-1).t.destino")==('OBJ-001-FIN-'+result)
+   if result!='RESPETO':assert t.evaluate('trail.every(x=>x.a.puntos===2)')
+   t.evaluate('lobby()')
+  t.locator('#stage .module').click()
   t.select_option('#v3','sorpresa')
   t.locator('#stage .go').nth(3).click()
   assert t.evaluate("Object.hasOwn(scene.variantes,mode)")
@@ -41,14 +56,14 @@ with sync_playwright() as pw:
  t.evaluate("home();previewChanges()" if preview else "home();lobby()")
  r=t.evaluate('''()=>{let result=[];for(let i=0;i<scripts().length;i++){let uniq=new Set(),depths={},profiles={}
  for(let v of Object.keys(scripts()[i].variantes)){begin(i,v);profiles[v]=0;
- function run(){if(!nodeNow()){if(trail.length<3||trail.length>5)throw Error('turn');profiles[v]++;let key=trail.map(x=>x.a.id).join('/');if(!uniq.has(key))depths[trail.length]=(depths[trail.length]||0)+1;uniq.add(key);if(!room.querySelector('.score'))throw Error('score');return}
+ function run(){if(!nodeNow()){if(trail.length<scene.evaluacion.minimo||trail.length>scene.evaluacion.maximo)throw Error('turn');profiles[v]++;let key=trail.map(x=>x.a.id).join('/');if(!uniq.has(key))depths[trail.length]=(depths[trail.length]||0)+1;uniq.add(key);if(!room.querySelector('.score'))throw Error('score');return}
  if(phase!=='ask'||room.querySelectorAll('.choice').length!==3||room.querySelector('.score'))throw Error('choices')
  for(let j=0;j<3;j++){vote(j);if(phase!=='reaction'||!room.textContent.includes(reaction(trail.at(-1).t))||room.querySelector('.score'))throw Error('reaction');advance();run();undo()}}
  run()}
  result.push({id:scene.conversacion_id,profiles,depths,unique:uniq.size})}return result}''')
  for w,h in [(1280,720),(1366,768),(1920,1080),(1024,660)]:
   t.set_viewport_size(dict(width=w,height=h))
-  view=t.evaluate('''()=>{let worst=0,overflow=[];for(let i=0;i<scripts().length;i++){begin(i,'abierto');for(let k in scene.nodos){trail=k===scene.inicio?[]:[{t:{destino:k}}];ask();let s=room.querySelectorAll('.choice')[2].getBoundingClientRect().bottom;worst=Math.max(s,worst);if(s>innerHeight||room.scrollWidth>innerWidth)overflow.push(k)}}return [worst,overflow]}''')
+  view=t.evaluate('''()=>{let worst=0,overflow=[];for(let i=0;i<scripts().length;i++){begin(i,Object.keys(scripts()[i].variantes)[0]);for(let k in scene.nodos){trail=k===scene.inicio?[]:[{t:{destino:k}}];ask();let s=room.querySelectorAll('.choice')[2].getBoundingClientRect().bottom;worst=Math.max(s,worst);if(s>innerHeight||room.scrollWidth>innerWidth)overflow.push(k)}}return [worst,overflow]}''')
   assert not view[1],(w,view)
  assert not errors,errors
  print(r)

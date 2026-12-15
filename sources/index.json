@@ -66,5 +66,23 @@
     "documento": "Presentación modelo aportada por el responsable · 02:48–03:49 y aclaración del 14/12/2026",
     "estado": "referencia de capacitación",
     "alcance": "520 USD por NFT en el ejercicio. Dos directos compradores, avance del nivel 4 al 1 y alternativas de continuidad o salida. La transcripción no cifra las salidas. Ver P02 para los ejemplos en ESCUDO. Verificar vigencia y unidad contractual antes de una operación."
+  },
+  {
+    "id": "FTCMLM",
+    "documento": "FTC · Business Guidance Concerning Multi-Level Marketing · preguntas 5 a 7 · https://www.ftc.gov/business-guidance/resources/business-guidance-concerning-multi-level-marketing",
+    "estado": "orientación estadounidense",
+    "alcance": "Analizar incentivos y funcionamiento real. La existencia de un producto no resuelve por sí sola la clasificación. Sin pronunciamiento sobre SAI ni aplicación automática en Uruguay."
+  },
+  {
+    "id": "BCU48",
+    "documento": "Banco Central del Uruguay · Comunicación 2022/0048 · https://www.bcu.gub.uy/Comunicados/seggco22048.pdf",
+    "estado": "advertencia general",
+    "alcance": "Riesgo cuando supuestos rendimientos dependen del dinero de quienes se incorporan. No es una resolución sobre este programa."
+  },
+  {
+    "id": "OBMET",
+    "documento": "Imperium · Taller de objeciones · OBJ-001 v0.1",
+    "estado": "simulación",
+    "alcance": "Encuentro, hermano, tienda, capturas, solicitudes, agenda y emociones ficticios. No acreditan operaciones reales ni representan una verificación legal o financiera."
   }
 ]

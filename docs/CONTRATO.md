@@ -39,3 +39,9 @@ knowledge/Centro-MetaEdu.json es la copia inicial. tipo identifica imperium.cent
 Guardar respaldo genera imperium.respaldo/1 con data y sha256 sobre JSON.stringify(data) UTF-8. Detecta cambios accidentales, no autentica al autor. Restaurar / importar verifica el resumen y la lógica del conjunto antes de sustituirlo. Un JSON individual incorpora o reemplaza un diálogo de identificador coincidente con dependencias compatibles. Para reinstalar usá el respaldo completo. Las copias iniciales sin envoltorio siguen disponibles para desarrollo. El estado de las partidas efímeras no forma parte del respaldo.
 
 El archivo conserva fuentes registradas, referencias y extractos incorporados. No descarga adjuntos históricos ni clona GitHub.
+
+## Módulo 02 · Objeciones
+
+IMP-OBJ comparte el contrato imperium.puente/0.1. OBJ-001 reutiliza PER-LAURA y PER-ALVARO y usa ESC-OBJ-001 para un segundo encuentro independiente. El perfil es una clave definida por cada conversación. OBJ-001 admite preocupada, analitica y frontal. La selección sorpresa se resuelve una vez por partida antes de la primera decisión.
+
+Leer evaluacion.minimo y evaluacion.maximo del JSON. El rango de prospección sigue siendo 3–5 y el de objeciones es 4–8. La extensión no exige un nuevo esquema. Las etiquetas de emoción y gesto son indicaciones para el adaptador. La réplica terminal pertenece a la transición. No trasladar automáticamente el permiso de contacto entre encuentros.

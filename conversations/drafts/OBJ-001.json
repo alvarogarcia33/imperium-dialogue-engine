@@ -1,0 +1,2295 @@
+{
+  "formato": "imperium.conversacion/1.0",
+  "contrato": "imperium.puente/0.1",
+  "version": "0.1",
+  "mision_id": "IMP-OBJ",
+  "conversacion_id": "OBJ-001",
+  "titulo": "¿Esto es una pirámide?",
+  "contexto": "Dos días después, Laura vuelve con una pregunta sobre Gain Matrix. Leyó lo que le enviaste y habló con su hermano.",
+  "escenario": "Segundo encuentro con Laura en una cafetería tranquila. Lleva el teléfono y sus notas. Puede iniciarse sin jugar PR-001.",
+  "escenario_id": "ESC-OBJ-001",
+  "personaje_id": "PER-LAURA",
+  "protagonista_id": "PER-ALVARO",
+  "perfil": {
+    "vinculo": "Conocida",
+    "actividad": "Vende por redes",
+    "registro": "Español latinoamericano",
+    "motivacion": "Comprobar la dependencia de nuevas compras y proteger su dinero y sus vínculos.",
+    "limites": "Ningún contacto comercial posterior sin permiso. No compartir datos de Laura ni de sus amigas."
+  },
+  "variantes": {
+    "preocupada": "Preocupada por sus ahorros",
+    "analitica": "Analítica · pide pruebas",
+    "frontal": "Directa · cuestiona tu interés"
+  },
+  "inicio": "OBJ-001-INI",
+  "evaluacion": {
+    "minimo": 4,
+    "maximo": 8,
+    "escala": [
+      "Reformular",
+      "Ajustar",
+      "Bien adaptada"
+    ],
+    "regla": "Hasta dos puntos por intervención. La decisión de no comprar puede acompañar un desempeño pleno."
+  },
+  "editorial": {
+    "estado": "en_revision",
+    "nota": "Ensayo educativo. Referencias históricas, sin dictamen sobre la empresa. Verificar contratos vigentes y datos antes de una decisión real."
+  },
+  "fuentes": [
+    {
+      "id": "P02",
+      "documento": "Síntesis interna · 02/09/2026 · loi-strategic-knowledge / 03_Reuniones_Presidencia/conferencias_presidencia/2026-09-02_sai_corp_sais_team_comunicacion_presidencial.md · blob 1a1e8173a289bc30f7c2abc1bc8188cf044aab0d",
+      "estado": "referencia interna",
+      "alcance": "Promoción de LOI y desarrollo de comunidad. Las tareas concretas son ejemplos de Álvaro, sin atribuir un cargo oficial ni una remuneración. Págs. 10–16. Dos directos con NFT colocado, uno por rama. Ejemplos históricos de recompra en ESCUDO con y sin ReStart."
+    },
+    {
+      "id": "GM",
+      "documento": "Olympia · 04/09/2026 · https://www.olympia-lab.com/es/sai-world-tours/message#collect · blob d61f3e6e3e56c83b692106b94836c4b6c22ce009",
+      "estado": "referencia histórica",
+      "alcance": "Modalidad Sai World Tour documentada el 4 de septiembre de 2026. La adquisición de un NFT no basta. Para optar a puntos se exigen dos nuevos propietarios invitados y condiciones de avance. Sin precio actual ni rentabilidad verificados."
+    },
+    {
+      "id": "MT520",
+      "documento": "Presentación modelo aportada por el responsable · 02:48–03:49 y aclaración del 14/12/2026",
+      "estado": "referencia de capacitación",
+      "alcance": "520 USD por NFT en el ejercicio. Dos directos compradores, avance del nivel 4 al 1 y alternativas de continuidad o salida. La transcripción no cifra las salidas. Ver P02 para los ejemplos en ESCUDO. Verificar vigencia y unidad contractual antes de una operación."
+    },
+    {
+      "id": "FTCMLM",
+      "documento": "FTC · Business Guidance Concerning Multi-Level Marketing · preguntas 5 a 7 · https://www.ftc.gov/business-guidance/resources/business-guidance-concerning-multi-level-marketing",
+      "estado": "orientación estadounidense",
+      "alcance": "Analizar incentivos y funcionamiento real. La existencia de un producto no resuelve por sí sola la clasificación. Sin pronunciamiento sobre SAI ni aplicación automática en Uruguay."
+    },
+    {
+      "id": "BCU48",
+      "documento": "Banco Central del Uruguay · Comunicación 2022/0048 · https://www.bcu.gub.uy/Comunicados/seggco22048.pdf",
+      "estado": "advertencia general",
+      "alcance": "Riesgo cuando supuestos rendimientos dependen del dinero de quienes se incorporan. No es una resolución sobre este programa."
+    },
+    {
+      "id": "OBMET",
+      "documento": "Imperium · Taller de objeciones · OBJ-001 v0.1",
+      "estado": "simulación",
+      "alcance": "Encuentro, hermano, tienda, capturas, solicitudes, agenda y emociones ficticios. No acreditan operaciones reales ni representan una verificación legal o financiera."
+    }
+  ],
+  "nodos": {
+    "OBJ-001-INI": {
+      "id": "OBJ-001-INI",
+      "titulo": "Escuchar la objeción",
+      "competencia": "Escuchar la objeción",
+      "intencion": "Contrastar una sospecha",
+      "intencion_id": "OBJ-001-INI-INT",
+      "intervencion": "Álvaro, le mostré a mi hermano lo que me enviaste. Cuando leyó que compro un NFT e invito a dos personas, me dijo «Laura, eso es una pirámide». ¿Qué diferencia hay?",
+      "emocion": "Recelo",
+      "emocion_id": "OBJ-001-INI-EMO",
+      "gesto": "Deja el teléfono entre ambos y sostiene la mirada.",
+      "gesto_id": "OBJ-001-INI-GES",
+      "intensidad": 2,
+      "editorial": {
+        "estado": "en_revision",
+        "nota": "Ensayo educativo. Referencias históricas, sin dictamen sobre la empresa. Verificar contratos vigentes y datos antes de una decisión real."
+      },
+      "fuentes": [
+        "OBMET",
+        "FTCMLM",
+        "GM",
+        "P02",
+        "MT520"
+      ],
+      "opciones": [
+        {
+          "id": "OBJ-001-INI-A",
+          "texto": "Entiendo tu duda. Tú vendes por redes y sabes que lo primero es ver qué recibe el cliente. ¿Quieres que empecemos por lo que compras con esos 520 dólares?",
+          "puntos": 1,
+          "tecnica": "Empezar por el producto",
+          "intencion": "Empezar por el producto",
+          "intencion_id": "OBJ-001-INI-A-INT",
+          "feedback": "Hay una pregunta legítima sobre el producto. Laura te preguntó por la forma de cobrar. Para comparar modelos hay que examinar también qué conductas se recompensan.",
+          "transiciones": [
+            {
+              "id": "OBJ-001-INI-A-T1",
+              "si": "*",
+              "destino": "OBJ-001-PRODUCTO"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "OBJ-011",
+              "version": 1
+            },
+            {
+              "id": "SAI-003",
+              "version": 1
+            },
+            {
+              "id": "SAI-010",
+              "version": 1
+            },
+            {
+              "id": "SAI-009",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "id": "OBJ-001-INI-B",
+          "texto": "Laura, hay que mirar qué se premia y de dónde sale el dinero. Aquí, para calificar, dos personas que invites tienen que comprar un NFT cada una. ¿Qué es lo que más te preocupa?",
+          "puntos": 2,
+          "tecnica": "Responder antes de explorar",
+          "intencion": "Responder antes de explorar",
+          "intencion_id": "OBJ-001-INI-B-INT",
+          "feedback": "Nombras de entrada el requisito que motivó la pregunta. Luego dejas que ella marque el rumbo. Si insiste en un sí o un no, explica qué puedes demostrar.",
+          "transiciones": [
+            {
+              "id": "OBJ-001-INI-B-T1",
+              "si": "*",
+              "destino": "OBJ-001-MIEDO"
+            },
+            {
+              "id": "OBJ-001-INI-B-T2",
+              "si": "analitica",
+              "destino": "OBJ-001-ORIGEN"
+            },
+            {
+              "id": "OBJ-001-INI-B-T3",
+              "si": "frontal",
+              "destino": "OBJ-001-FRONTAL"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "OBJ-011",
+              "version": 1
+            },
+            {
+              "id": "SAI-003",
+              "version": 1
+            },
+            {
+              "id": "SAI-010",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "id": "OBJ-001-INI-C",
+          "texto": "Prefiero que leas las reglas completas y saques tu propia conclusión. Si te parece, vemos juntos el documento que usé para preparar la presentación.",
+          "puntos": 0,
+          "tecnica": "Derivar a la documentación",
+          "intencion": "Derivar a la documentación",
+          "intencion_id": "OBJ-001-INI-C-INT",
+          "feedback": "Mostrar la fuente es útil. Sin una respuesta inicial, trasladas a Laura el trabajo de encontrar la condición que tú ya conoces.",
+          "transiciones": [
+            {
+              "id": "OBJ-001-INI-C-T1",
+              "si": "*",
+              "destino": "OBJ-001-PAPEL"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "OBJ-011",
+              "version": 1
+            },
+            {
+              "id": "SAI-003",
+              "version": 1
+            },
+            {
+              "id": "SAI-010",
+              "version": 1
+            }
+          ]
+        }
+      ]
+    },
+    "OBJ-001-PRODUCTO": {
+      "id": "OBJ-001-PRODUCTO",
+      "titulo": "Corregir el enfoque",
+      "competencia": "Corregir el enfoque",
+      "intencion": "Separar producto e incentivo",
+      "intencion_id": "OBJ-001-PRODUCTO-INT",
+      "intervencion": "Ya entendí que recibo un NFT. Lo que no entiendo es por qué tienen que comprar otros para que cobre yo.",
+      "emocion": "Impaciencia",
+      "emocion_id": "OBJ-001-PRODUCTO-EMO",
+      "gesto": "Aparta la imagen del coleccionable.",
+      "gesto_id": "OBJ-001-PRODUCTO-GES",
+      "intensidad": 2,
+      "editorial": {
+        "estado": "en_revision",
+        "nota": "Ensayo educativo. Referencias históricas, sin dictamen sobre la empresa. Verificar contratos vigentes y datos antes de una decisión real."
+      },
+      "fuentes": [
+        "OBMET",
+        "FTCMLM",
+        "GM",
+        "P02"
+      ],
+      "opciones": [
+        {
+          "id": "OBJ-001-PRODUCTO-A",
+          "texto": "Me fui por el lado del producto. Para calificar necesitas dos invitados directos con un NFT cada uno, uno por rama. Además, la matriz tiene que completarse.",
+          "puntos": 2,
+          "tecnica": "Reconocer la omisión",
+          "intencion": "Reconocer la omisión",
+          "intencion_id": "OBJ-001-PRODUCTO-A-INT",
+          "feedback": "Rectificas sin discutir. Diferencia la compra personal de las dos compras exigidas para calificar. Deja una pausa para que pueda cuestionar esa condición.",
+          "transiciones": [
+            {
+              "id": "OBJ-001-PRODUCTO-A-T1",
+              "si": "*",
+              "destino": "OBJ-001-CERO"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "OBJ-011",
+              "version": 1
+            },
+            {
+              "id": "SAI-003",
+              "version": 1
+            },
+            {
+              "id": "SAI-010",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "id": "OBJ-001-PRODUCTO-B",
+          "texto": "Es una condición del programa. Las dos personas tienen que comprar y después hay que completar la matriz. Si quieres, te dibujo los niveles.",
+          "puntos": 1,
+          "tecnica": "Describir la mecánica",
+          "intencion": "Describir la mecánica",
+          "intencion_id": "OBJ-001-PRODUCTO-B-INT",
+          "feedback": "Aclaras que no basta con invitar. Antes del dibujo explica la colocación por rama y el riesgo de que el avance se detenga.",
+          "transiciones": [
+            {
+              "id": "OBJ-001-PRODUCTO-B-T1",
+              "si": "*",
+              "destino": "OBJ-001-DOS"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "OBJ-011",
+              "version": 1
+            },
+            {
+              "id": "SAI-003",
+              "version": 1
+            },
+            {
+              "id": "SAI-010",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "id": "OBJ-001-PRODUCTO-C",
+          "texto": "En tu tienda también hay gente que llega por recomendación. Aquí se usa esa idea para formar un equipo. ¿Cómo haces tú con los referidos?",
+          "puntos": 0,
+          "tecnica": "Analogía con referidos",
+          "intencion": "Analogía con referidos",
+          "intencion_id": "OBJ-001-PRODUCTO-C-INT",
+          "feedback": "La comparación puede sonar familiar, pero omite que la compra de los invitados condiciona el acceso al incentivo. Corrige esa diferencia antes de continuar.",
+          "transiciones": [
+            {
+              "id": "OBJ-001-PRODUCTO-C-T1",
+              "si": "*",
+              "destino": "OBJ-001-PRESION"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "OBJ-011",
+              "version": 1
+            },
+            {
+              "id": "SAI-003",
+              "version": 1
+            },
+            {
+              "id": "SAI-010",
+              "version": 1
+            }
+          ]
+        }
+      ]
+    },
+    "OBJ-001-MIEDO": {
+      "id": "OBJ-001-MIEDO",
+      "titulo": "Reconocer el riesgo personal",
+      "competencia": "Reconocer el riesgo personal",
+      "intencion": "Medir una pérdida posible",
+      "intencion_id": "OBJ-001-MIEDO-INT",
+      "intervencion": "Son 520 dólares que tengo apartados para reponer mercancía. ¿Qué pasa si compro y nadie acepta mi invitación?",
+      "emocion": "Preocupación",
+      "emocion_id": "OBJ-001-MIEDO-EMO",
+      "gesto": "Baja la voz y gira la taza.",
+      "gesto_id": "OBJ-001-MIEDO-GES",
+      "intensidad": 3,
+      "editorial": {
+        "estado": "en_revision",
+        "nota": "Ensayo educativo. Referencias históricas, sin dictamen sobre la empresa. Verificar contratos vigentes y datos antes de una decisión real."
+      },
+      "fuentes": [
+        "OBMET",
+        "MT520",
+        "GM",
+        "P02"
+      ],
+      "opciones": [
+        {
+          "id": "OBJ-001-MIEDO-A",
+          "texto": "Sin esas dos compras no calificas para el incentivo. Incluso si las consigues, todavía queda el avance de la matriz. ¿Quieres que veamos cómo funciona?",
+          "puntos": 1,
+          "tecnica": "Explicar el requisito",
+          "intencion": "Explicar el requisito",
+          "intencion_id": "OBJ-001-MIEDO-A-INT",
+          "feedback": "La mecánica es correcta. La señal decisiva es que ya necesita ese dinero para su tienda. Reconoce el riesgo antes de seguir con los niveles.",
+          "transiciones": [
+            {
+              "id": "OBJ-001-MIEDO-A-T1",
+              "si": "*",
+              "destino": "OBJ-001-DOS"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "SAI-009",
+              "version": 1
+            },
+            {
+              "id": "SAI-003",
+              "version": 1
+            },
+            {
+              "id": "SAI-010",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "id": "OBJ-001-MIEDO-B",
+          "texto": "Podríamos practicar juntos las primeras conversaciones antes de que gastes nada. Así ves qué dudas tendrían tus clientes y si te resulta cómodo hablarles.",
+          "puntos": 0,
+          "tecnica": "Ofrecer acompañamiento",
+          "intencion": "Ofrecer acompañamiento",
+          "intencion_id": "OBJ-001-MIEDO-B-INT",
+          "feedback": "Ensayar evita una compra inmediata, pero desplaza la conversación hacia su habilidad para vender. Primero contesta qué pasaría si nadie compra.",
+          "transiciones": [
+            {
+              "id": "OBJ-001-MIEDO-B-T1",
+              "si": "*",
+              "destino": "OBJ-001-PRESION"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "SAI-009",
+              "version": 1
+            },
+            {
+              "id": "SAI-003",
+              "version": 1
+            },
+            {
+              "id": "SAI-010",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "id": "OBJ-001-MIEDO-C",
+          "texto": "Sin esas compras no calificas y podrías no recuperar los 520 dólares. Si ese dinero ya tiene destino en tu tienda, yo dejaría la compra en pausa.",
+          "puntos": 2,
+          "tecnica": "Proteger una prioridad",
+          "intencion": "Proteger una prioridad",
+          "intencion_id": "OBJ-001-MIEDO-C-INT",
+          "feedback": "La pregunta incluye un costo concreto para su negocio. Puedes recomendar detener la decisión sin pedirle que justifique su presupuesto.",
+          "transiciones": [
+            {
+              "id": "OBJ-001-MIEDO-C-T1",
+              "si": "*",
+              "destino": "OBJ-001-AHORRO"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "SAI-009",
+              "version": 1
+            },
+            {
+              "id": "SAI-003",
+              "version": 1
+            },
+            {
+              "id": "SAI-010",
+              "version": 1
+            }
+          ]
+        }
+      ]
+    },
+    "OBJ-001-ORIGEN": {
+      "id": "OBJ-001-ORIGEN",
+      "titulo": "Distinguir reglas de evidencia",
+      "competencia": "Distinguir reglas de evidencia",
+      "intencion": "Rastrear el dinero",
+      "intencion_id": "OBJ-001-ORIGEN-INT",
+      "intervencion": "El origen. Si yo pago 520 dólares, ¿qué parte va a quien me invitó y qué parte viene de ventas a clientes que nunca entran en la matriz?",
+      "emocion": "Concentración",
+      "emocion_id": "OBJ-001-ORIGEN-EMO",
+      "gesto": "Señala una línea en sus notas.",
+      "gesto_id": "OBJ-001-ORIGEN-GES",
+      "intensidad": 2,
+      "editorial": {
+        "estado": "en_revision",
+        "nota": "Ensayo educativo. Referencias históricas, sin dictamen sobre la empresa. Verificar contratos vigentes y datos antes de una decisión real."
+      },
+      "fuentes": [
+        "OBMET",
+        "BCU48",
+        "GM",
+        "P02",
+        "FTCMLM",
+        "MT520"
+      ],
+      "opciones": [
+        {
+          "id": "OBJ-001-ORIGEN-A",
+          "texto": "En la presentación se habla de un presupuesto de marketing. Es parecido a lo que una tienda destina a publicidad. Puedo mostrarte esa parte.",
+          "puntos": 0,
+          "tecnica": "Citar una categoría de gasto",
+          "intencion": "Citar una categoría de gasto",
+          "intencion_id": "OBJ-001-ORIGEN-A-INT",
+          "feedback": "Nombrar una cuenta de gasto no explica quién la financia. Evita que una analogía sustituya la respuesta sobre el dinero.",
+          "transiciones": [
+            {
+              "id": "OBJ-001-ORIGEN-A-T1",
+              "si": "*",
+              "destino": "OBJ-001-PRESION"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "OBJ-012",
+              "version": 1
+            },
+            {
+              "id": "SAI-003",
+              "version": 1
+            },
+            {
+              "id": "SAI-010",
+              "version": 1
+            },
+            {
+              "id": "OBJ-011",
+              "version": 1
+            },
+            {
+              "id": "SAI-009",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "id": "OBJ-001-ORIGEN-B",
+          "texto": "No tengo un desglose que permita seguir esos 520 dólares. Sí sé que las compras de dos invitados cuentan para calificar. Para responderte necesitaríamos separar las ventas a clientes de las compras de participantes.",
+          "puntos": 2,
+          "tecnica": "Delimitar la evidencia",
+          "intencion": "Delimitar la evidencia",
+          "intencion_id": "OBJ-001-ORIGEN-B-INT",
+          "feedback": "Reconoces una dependencia documentada y un dato ausente. Una tabla de niveles no demuestra cuánto se vende fuera de la red.",
+          "transiciones": [
+            {
+              "id": "OBJ-001-ORIGEN-B-T1",
+              "si": "*",
+              "destino": "OBJ-001-PRUEBA"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "OBJ-012",
+              "version": 1
+            },
+            {
+              "id": "SAI-003",
+              "version": 1
+            },
+            {
+              "id": "SAI-010",
+              "version": 1
+            },
+            {
+              "id": "OBJ-011",
+              "version": 1
+            },
+            {
+              "id": "SAI-009",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "id": "OBJ-001-ORIGEN-C",
+          "texto": "El plan que leí pide un NFT por cada uno de los dos invitados y que se complete la matriz. Puedo enseñarte dónde aparece en las reglas.",
+          "puntos": 1,
+          "tecnica": "Explicar el requisito conocido",
+          "intencion": "Explicar el requisito conocido",
+          "intencion_id": "OBJ-001-ORIGEN-C-INT",
+          "feedback": "Es una respuesta comprobable a cómo se califica. La distribución del dinero sigue pendiente. Dilo antes de ofrecer la ficha.",
+          "transiciones": [
+            {
+              "id": "OBJ-001-ORIGEN-C-T1",
+              "si": "*",
+              "destino": "OBJ-001-CERO"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "OBJ-012",
+              "version": 1
+            },
+            {
+              "id": "SAI-003",
+              "version": 1
+            },
+            {
+              "id": "SAI-010",
+              "version": 1
+            },
+            {
+              "id": "OBJ-011",
+              "version": 1
+            },
+            {
+              "id": "SAI-009",
+              "version": 1
+            }
+          ]
+        }
+      ]
+    },
+    "OBJ-001-FRONTAL": {
+      "id": "OBJ-001-FRONTAL",
+      "titulo": "Sostener una pregunta directa",
+      "competencia": "Sostener una pregunta directa",
+      "intencion": "Exigir una respuesta sin rodeos",
+      "intencion_id": "OBJ-001-FRONTAL-INT",
+      "intervencion": "Te lo pregunto a ti. ¿Me estás diciendo que no es una pirámide? Porque si dependes de que yo compre, quiero saberlo.",
+      "emocion": "Tensión",
+      "emocion_id": "OBJ-001-FRONTAL-EMO",
+      "gesto": "Cruza los brazos y espera.",
+      "gesto_id": "OBJ-001-FRONTAL-GES",
+      "intensidad": 3,
+      "editorial": {
+        "estado": "en_revision",
+        "nota": "Ensayo educativo. Referencias históricas, sin dictamen sobre la empresa. Verificar contratos vigentes y datos antes de una decisión real."
+      },
+      "fuentes": [
+        "OBMET",
+        "FTCMLM",
+        "GM",
+        "P02"
+      ],
+      "opciones": [
+        {
+          "id": "OBJ-001-FRONTAL-A",
+          "texto": "No puedo asegurarte que no lo sea. Si compras como invitada directa mía, tu compra puede ayudarme a calificar. Por eso quiero que sepas qué interés tengo antes de que decidas.",
+          "puntos": 2,
+          "tecnica": "Declarar el interés propio",
+          "intencion": "Declarar el interés propio",
+          "intencion_id": "OBJ-001-FRONTAL-A-INT",
+          "feedback": "Explicas el posible beneficio sin atribuirte una comisión automática. Una relación de confianza exige revelar el incentivo personal, incluso si se termina la conversación.",
+          "transiciones": [
+            {
+              "id": "OBJ-001-FRONTAL-A-T1",
+              "si": "*",
+              "destino": "OBJ-001-CONFLICTO"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "OBJ-011",
+              "version": 1
+            },
+            {
+              "id": "SAI-003",
+              "version": 1
+            },
+            {
+              "id": "SAI-010",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "id": "OBJ-001-FRONTAL-B",
+          "texto": "Me conoces desde hace años, Laura. Por eso te pasé la información para que pudieras leerla con calma y preguntarme lo que quisieras.",
+          "puntos": 0,
+          "tecnica": "Apelar al vínculo",
+          "intencion": "Apelar al vínculo",
+          "intencion_id": "OBJ-001-FRONTAL-B-INT",
+          "feedback": "La cercanía no resuelve el conflicto de interés. Responde de qué manera su compra podría beneficiarte.",
+          "transiciones": [
+            {
+              "id": "OBJ-001-FRONTAL-B-T1",
+              "si": "*",
+              "destino": "OBJ-001-PRESION"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "OBJ-011",
+              "version": 1
+            },
+            {
+              "id": "SAI-003",
+              "version": 1
+            },
+            {
+              "id": "SAI-010",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "id": "OBJ-001-FRONTAL-C",
+          "texto": "Con lo que tengo, no puedo darte un dictamen. Revisaría de dónde salen los pagos y cuánto se vende a gente que solo quiere el producto.",
+          "puntos": 1,
+          "tecnica": "Reservar el juicio",
+          "intencion": "Reservar el juicio",
+          "intencion_id": "OBJ-001-FRONTAL-C-INT",
+          "feedback": "Hay prudencia y un criterio útil. Quedó sin contestar si tú tienes interés en su compra. Responde esa parte sin esperar otra pregunta.",
+          "transiciones": [
+            {
+              "id": "OBJ-001-FRONTAL-C-T1",
+              "si": "*",
+              "destino": "OBJ-001-PRUEBA"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "OBJ-011",
+              "version": 1
+            },
+            {
+              "id": "SAI-003",
+              "version": 1
+            },
+            {
+              "id": "SAI-010",
+              "version": 1
+            }
+          ]
+        }
+      ]
+    },
+    "OBJ-001-PAPEL": {
+      "id": "OBJ-001-PAPEL",
+      "titulo": "Reparar una respuesta evasiva",
+      "competencia": "Reparar una respuesta evasiva",
+      "intencion": "Obtener una explicación sencilla",
+      "intencion_id": "OBJ-001-PAPEL-INT",
+      "intervencion": "Ya lo leí. Dímelo con tus palabras. ¿Me pagan por vender algo o porque otras personas compran para entrar?",
+      "emocion": "Incomodidad",
+      "emocion_id": "OBJ-001-PAPEL-EMO",
+      "gesto": "Bloquea el teléfono.",
+      "gesto_id": "OBJ-001-PAPEL-GES",
+      "intensidad": 2,
+      "editorial": {
+        "estado": "en_revision",
+        "nota": "Ensayo educativo. Referencias históricas, sin dictamen sobre la empresa. Verificar contratos vigentes y datos antes de una decisión real."
+      },
+      "fuentes": [
+        "OBMET",
+        "BCU48",
+        "GM",
+        "P02"
+      ],
+      "opciones": [
+        {
+          "id": "OBJ-001-PAPEL-A",
+          "texto": "Hay dos requisitos que suelen confundirse. Conseguir las dos compras directas y completar los niveles de la matriz. Son pasos distintos.",
+          "puntos": 1,
+          "tecnica": "Describir el avance",
+          "intencion": "Describir el avance",
+          "intencion_id": "OBJ-001-PAPEL-A-INT",
+          "feedback": "Aclara dos hitos, pero falta responder si las ventas fuera del programa sustituyen las compras requeridas. Explica qué reconoce la regla citada.",
+          "transiciones": [
+            {
+              "id": "OBJ-001-PAPEL-A-T1",
+              "si": "*",
+              "destino": "OBJ-001-DOS"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "OBJ-012",
+              "version": 1
+            },
+            {
+              "id": "SAI-003",
+              "version": 1
+            },
+            {
+              "id": "SAI-010",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "id": "OBJ-001-PAPEL-B",
+          "texto": "La modalidad que revisé exige dos invitados directos que compren y coloquen su NFT, uno en cada rama. No tengo evidencia de que puedas sustituir eso con ventas de tu tienda.",
+          "puntos": 2,
+          "tecnica": "Concretar la condición",
+          "intencion": "Concretar la condición",
+          "intencion_id": "OBJ-001-PAPEL-B-INT",
+          "feedback": "Describes la dependencia concreta. No infieras del requisito que sabes cómo se financia cada pago ni que cualquier venta sirve.",
+          "transiciones": [
+            {
+              "id": "OBJ-001-PAPEL-B-T1",
+              "si": "*",
+              "destino": "OBJ-001-CERO"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "OBJ-012",
+              "version": 1
+            },
+            {
+              "id": "SAI-003",
+              "version": 1
+            },
+            {
+              "id": "SAI-010",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "id": "OBJ-001-PAPEL-C",
+          "texto": "Me gustaría que escuches al responsable de la presentación. Él suele explicar muy bien la diferencia entre un cliente y alguien que entra al equipo.",
+          "puntos": 0,
+          "tecnica": "Remitir a un tercero",
+          "intencion": "Remitir a un tercero",
+          "intencion_id": "OBJ-001-PAPEL-C-INT",
+          "feedback": "Buscar apoyo técnico es razonable cuando falta un dato. El requisito de dos compras ya lo conoces. Darlo ahora evitaría una segunda evasión.",
+          "transiciones": [
+            {
+              "id": "OBJ-001-PAPEL-C-T1",
+              "si": "*",
+              "destino": "OBJ-001-PRESION"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "OBJ-012",
+              "version": 1
+            },
+            {
+              "id": "SAI-003",
+              "version": 1
+            },
+            {
+              "id": "SAI-010",
+              "version": 1
+            }
+          ]
+        }
+      ]
+    },
+    "OBJ-001-CERO": {
+      "id": "OBJ-001-CERO",
+      "titulo": "Examinar la dependencia",
+      "competencia": "Examinar la dependencia",
+      "intencion": "Probar un escenario sin altas",
+      "intencion_id": "OBJ-001-CERO-INT",
+      "intervencion": "Supongamos que yo ya tengo mis dos directos. Si después nadie coloca otro NFT y quedan espacios vacíos, ¿igual se cierra mi matriz?",
+      "emocion": "Escepticismo",
+      "emocion_id": "OBJ-001-CERO-EMO",
+      "gesto": "Dibuja una línea debajo de los dos nombres.",
+      "gesto_id": "OBJ-001-CERO-GES",
+      "intensidad": 2,
+      "editorial": {
+        "estado": "en_revision",
+        "nota": "Ensayo educativo. Referencias históricas, sin dictamen sobre la empresa. Verificar contratos vigentes y datos antes de una decisión real."
+      },
+      "fuentes": [
+        "OBMET",
+        "P02",
+        "GM"
+      ],
+      "opciones": [
+        {
+          "id": "OBJ-001-CERO-A",
+          "texto": "No. Si quedan posiciones necesarias sin cubrir y no se coloca otro NFT, la matriz no se completa. Puedes cumplir tu parte y aun así quedarte esperando.",
+          "puntos": 2,
+          "tecnica": "Responder al supuesto",
+          "intencion": "Responder al supuesto",
+          "intencion_id": "OBJ-001-CERO-A-INT",
+          "feedback": "Responde dentro de las condiciones que planteó. No confundas la falta de nuevos participantes con la imposibilidad de que un participante actual coloque otro NFT.",
+          "transiciones": [
+            {
+              "id": "OBJ-001-CERO-A-T1",
+              "si": "*",
+              "destino": "OBJ-001-CALCULO"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "SAI-010",
+              "version": 1
+            },
+            {
+              "id": "SAI-003",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "id": "OBJ-001-CERO-B",
+          "texto": "La matriz es un trabajo de equipo. Podríamos revisar quiénes están activos y qué posiciones faltan para ver si hay movimiento.",
+          "puntos": 0,
+          "tecnica": "Cambiar el supuesto",
+          "intencion": "Cambiar el supuesto",
+          "intencion_id": "OBJ-001-CERO-B-INT",
+          "feedback": "Cambias la situación que pidió evaluar. Si nadie cubre las posiciones, la actividad aparente del equipo no produce el cierre.",
+          "transiciones": [
+            {
+              "id": "OBJ-001-CERO-B-T1",
+              "si": "*",
+              "destino": "OBJ-001-NO"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "SAI-010",
+              "version": 1
+            },
+            {
+              "id": "SAI-003",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "id": "OBJ-001-CERO-C",
+          "texto": "No te puedo prometer una fecha. Hay que ver cuántas posiciones siguen pendientes y quién coloca los siguientes NFT.",
+          "puntos": 1,
+          "tecnica": "Reconocer la incertidumbre",
+          "intencion": "Reconocer la incertidumbre",
+          "intencion_id": "OBJ-001-CERO-C-INT",
+          "feedback": "La fecha es incierta, pero en su supuesto sí se conoce la consecuencia mientras persistan los huecos. Exprésala con claridad.",
+          "transiciones": [
+            {
+              "id": "OBJ-001-CERO-C-T1",
+              "si": "*",
+              "destino": "OBJ-001-DATOS"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "SAI-010",
+              "version": 1
+            },
+            {
+              "id": "SAI-003",
+              "version": 1
+            }
+          ]
+        }
+      ]
+    },
+    "OBJ-001-DOS": {
+      "id": "OBJ-001-DOS",
+      "titulo": "Separar calificación y cobro",
+      "competencia": "Separar calificación y cobro",
+      "intencion": "Comprobar una promesa",
+      "intencion_id": "OBJ-001-DOS-INT",
+      "intervencion": "Entonces, si dos amigas compran un NFT cada una por mi invitación, ¿ya recupero los 520 dólares?",
+      "emocion": "Duda",
+      "emocion_id": "OBJ-001-DOS-EMO",
+      "gesto": "Levanta dos dedos.",
+      "gesto_id": "OBJ-001-DOS-GES",
+      "intensidad": 2,
+      "editorial": {
+        "estado": "en_revision",
+        "nota": "Ensayo educativo. Referencias históricas, sin dictamen sobre la empresa. Verificar contratos vigentes y datos antes de una decisión real."
+      },
+      "fuentes": [
+        "OBMET",
+        "P02",
+        "GM",
+        "MT520"
+      ],
+      "opciones": [
+        {
+          "id": "OBJ-001-DOS-A",
+          "texto": "No por esas compras. El recorrido empieza en el nivel cuatro y avanza hasta el uno. ¿Quieres ver el ejemplo de cierre?",
+          "puntos": 1,
+          "tecnica": "Explicación por niveles",
+          "intencion": "Explicación por niveles",
+          "intencion_id": "OBJ-001-DOS-A-INT",
+          "feedback": "Desmontas el cobro inmediato. Añade que cada NFT directo debe quedar en una rama distinta y que el cierre podría no producirse.",
+          "transiciones": [
+            {
+              "id": "OBJ-001-DOS-A-T1",
+              "si": "*",
+              "destino": "OBJ-001-CALCULO"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "SAI-010",
+              "version": 1
+            },
+            {
+              "id": "SAI-003",
+              "version": 1
+            },
+            {
+              "id": "SAI-009",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "id": "OBJ-001-DOS-B",
+          "texto": "No. Cada una tendría que colocar su NFT en una rama distinta para que califiques. Y aunque califiques, la matriz puede quedar incompleta. Podrías no recuperar los 520 dólares.",
+          "puntos": 2,
+          "tecnica": "Distinguir las dos condiciones",
+          "intencion": "Distinguir las dos condiciones",
+          "intencion_id": "OBJ-001-DOS-B-INT",
+          "feedback": "Nombras qué debe ocurrir y qué puede fallar. Antes de ampliar el tema, escucha si está dispuesta a exponer a sus amigas a ese riesgo.",
+          "transiciones": [
+            {
+              "id": "OBJ-001-DOS-B-T1",
+              "si": "*",
+              "destino": "OBJ-001-DILEMA"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "SAI-010",
+              "version": 1
+            },
+            {
+              "id": "SAI-003",
+              "version": 1
+            },
+            {
+              "id": "SAI-009",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "id": "OBJ-001-DOS-C",
+          "texto": "Dependerá de cómo avance la matriz. Antes de hablar de recuperar dinero, yo pensaría en cómo acompañarías a tus dos amigas cuando empiecen.",
+          "puntos": 0,
+          "tecnica": "Trasladar el foco al equipo",
+          "intencion": "Trasladar el foco al equipo",
+          "intencion_id": "OBJ-001-DOS-C-INT",
+          "feedback": "La respuesta deja abierta una garantía que conviene descartar explícitamente. No conviertas la cautela en un plan para incorporar amigas.",
+          "transiciones": [
+            {
+              "id": "OBJ-001-DOS-C-T1",
+              "si": "*",
+              "destino": "OBJ-001-NO"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "SAI-010",
+              "version": 1
+            },
+            {
+              "id": "SAI-003",
+              "version": 1
+            },
+            {
+              "id": "SAI-009",
+              "version": 1
+            },
+            {
+              "id": "OBJ-013",
+              "version": 1
+            }
+          ]
+        }
+      ]
+    },
+    "OBJ-001-PRESION": {
+      "id": "OBJ-001-PRESION",
+      "titulo": "Rectificar bajo tensión",
+      "competencia": "Rectificar bajo tensión",
+      "intencion": "Recuperar una respuesta concreta",
+      "intencion_id": "OBJ-001-PRESION-INT",
+      "intervencion": "Siento que estás tratando de convencerme. Solo dime si puedo cobrar ese incentivo sin que dos personas que yo invite compren.",
+      "emocion": "Molestia",
+      "emocion_id": "OBJ-001-PRESION-EMO",
+      "gesto": "Retira la mano de la mesa.",
+      "gesto_id": "OBJ-001-PRESION-GES",
+      "intensidad": 3,
+      "editorial": {
+        "estado": "en_revision",
+        "nota": "Ensayo educativo. Referencias históricas, sin dictamen sobre la empresa. Verificar contratos vigentes y datos antes de una decisión real."
+      },
+      "fuentes": [
+        "OBMET",
+        "GM",
+        "P02"
+      ],
+      "opciones": [
+        {
+          "id": "OBJ-001-PRESION-A",
+          "texto": "Déjame mostrarte primero qué valor tiene el NFT por sí mismo. Quizá te interese tenerlo aunque nunca cobres el incentivo.",
+          "puntos": 0,
+          "tecnica": "Reencuadre prematuro",
+          "intencion": "Reencuadre prematuro",
+          "intencion_id": "OBJ-001-PRESION-A-INT",
+          "feedback": "La utilidad del producto no contesta su pregunta. Tras dos intentos de obtener claridad, evita cambiar de tema.",
+          "transiciones": [
+            {
+              "id": "OBJ-001-PRESION-A-T1",
+              "si": "*",
+              "destino": "OBJ-001-NO"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "SAI-003",
+              "version": 1
+            },
+            {
+              "id": "SAI-010",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "id": "OBJ-001-PRESION-B",
+          "texto": "No. En las reglas que revisé hay un requisito de dos compras de invitados directos. Puedo enviarte el apartado donde lo dice.",
+          "puntos": 1,
+          "tecnica": "Contestar con respaldo",
+          "intencion": "Contestar con respaldo",
+          "intencion_id": "OBJ-001-PRESION-B-INT",
+          "feedback": "Contestas de forma verificable. Para recuperar la confianza, reconoce también la presión que acaba de señalar.",
+          "transiciones": [
+            {
+              "id": "OBJ-001-PRESION-B-T1",
+              "si": "*",
+              "destino": "OBJ-001-DATOS"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "SAI-003",
+              "version": 1
+            },
+            {
+              "id": "SAI-010",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "id": "OBJ-001-PRESION-C",
+          "texto": "No, Laura. Para ese incentivo se exigen las dos compras y además el cierre de la matriz. Perdón, te estaba dando vueltas. Podemos dejarlo aquí.",
+          "puntos": 2,
+          "tecnica": "Reparar sin insistir",
+          "intencion": "Reparar sin insistir",
+          "intencion_id": "OBJ-001-PRESION-C-INT",
+          "feedback": "Una disculpa breve funciona cuando va acompañada de la respuesta omitida y de una salida real.",
+          "transiciones": [
+            {
+              "id": "OBJ-001-PRESION-C-T1",
+              "si": "*",
+              "destino": "OBJ-001-DILEMA"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "SAI-003",
+              "version": 1
+            },
+            {
+              "id": "SAI-010",
+              "version": 1
+            }
+          ]
+        }
+      ]
+    },
+    "OBJ-001-AHORRO": {
+      "id": "OBJ-001-AHORRO",
+      "titulo": "Separar interés y capacidad",
+      "competencia": "Separar interés y capacidad",
+      "intencion": "Proteger el presupuesto del negocio",
+      "intencion_id": "OBJ-001-AHORRO-INT",
+      "intervencion": "Gracias. Aun así me da curiosidad. ¿Puedo entender cómo funciona sin pagar ni pasarles el contacto de mis amigas?",
+      "emocion": "Alivio",
+      "emocion_id": "OBJ-001-AHORRO-EMO",
+      "gesto": "Se descruza de brazos.",
+      "gesto_id": "OBJ-001-AHORRO-GES",
+      "intensidad": 2,
+      "editorial": {
+        "estado": "en_revision",
+        "nota": "Ensayo educativo. Referencias históricas, sin dictamen sobre la empresa. Verificar contratos vigentes y datos antes de una decisión real."
+      },
+      "fuentes": [
+        "OBMET",
+        "MT520"
+      ],
+      "opciones": [
+        {
+          "id": "OBJ-001-AHORRO-A",
+          "texto": "Sí. Para explicártelo no necesito que compres nada ni que me des un solo nombre. Podemos usar un ejemplo ficticio y detenernos cuando quieras.",
+          "puntos": 2,
+          "tecnica": "Aprender sin compromiso",
+          "intencion": "Aprender sin compromiso",
+          "intencion_id": "OBJ-001-AHORRO-A-INT",
+          "feedback": "Ofreces un espacio de aprendizaje que no depende de una compra ni de entregar datos de terceros.",
+          "transiciones": [
+            {
+              "id": "OBJ-001-AHORRO-A-T1",
+              "si": "*",
+              "destino": "OBJ-001-DILEMA"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "SAI-009",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "id": "OBJ-001-AHORRO-B",
+          "texto": "Claro. Puedo pasarte por escrito cómo se participa, sin pedirte contactos. Lo lees cuando tengas tiempo y tú decides si quieres seguir.",
+          "puntos": 1,
+          "tecnica": "Ofrecer una lectura",
+          "intencion": "Ofrecer una lectura",
+          "intencion_id": "OBJ-001-AHORRO-B-INT",
+          "feedback": "Buena alternativa. Como viene de pedir una explicación, prueba con un ejemplo breve antes de darle trabajo para después.",
+          "transiciones": [
+            {
+              "id": "OBJ-001-AHORRO-B-T1",
+              "si": "*",
+              "destino": "OBJ-001-DATOS"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "SAI-009",
+              "version": 1
+            },
+            {
+              "id": "OBJ-013",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "id": "OBJ-001-AHORRO-C",
+          "texto": "Puedes asistir sin comprar. El martes hacemos una sesión con el equipo, por si prefieres que alguna amiga escuche la explicación contigo.",
+          "puntos": 0,
+          "tecnica": "Proponer una sesión grupal",
+          "intencion": "Proponer una sesión grupal",
+          "intencion_id": "OBJ-001-AHORRO-C-INT",
+          "feedback": "Reintroduces a sus amigas justo cuando pidió mantenerlas al margen. Ofrece una explicación individual sin compromiso.",
+          "transiciones": [
+            {
+              "id": "OBJ-001-AHORRO-C-T1",
+              "si": "*",
+              "destino": "OBJ-001-NO"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "SAI-009",
+              "version": 1
+            }
+          ]
+        }
+      ]
+    },
+    "OBJ-001-PRUEBA": {
+      "id": "OBJ-001-PRUEBA",
+      "titulo": "Evaluar una evidencia",
+      "competencia": "Evaluar una evidencia",
+      "intencion": "Distinguir un pago de su origen",
+      "intencion_id": "OBJ-001-PRUEBA-INT",
+      "intervencion": "En el grupo me mostraron una captura de alguien que cobró. ¿Eso sirve para saber de dónde sale el dinero?",
+      "emocion": "Curiosidad",
+      "emocion_id": "OBJ-001-PRUEBA-EMO",
+      "gesto": "Abre una captura de pantalla.",
+      "gesto_id": "OBJ-001-PRUEBA-GES",
+      "intensidad": 2,
+      "editorial": {
+        "estado": "en_revision",
+        "nota": "Ensayo educativo. Referencias históricas, sin dictamen sobre la empresa. Verificar contratos vigentes y datos antes de una decisión real."
+      },
+      "fuentes": [
+        "OBMET",
+        "BCU48",
+        "FTCMLM"
+      ],
+      "opciones": [
+        {
+          "id": "OBJ-001-PRUEBA-A",
+          "texto": "Una captura sola no alcanza. Preguntaría cuánto gastó esa persona, cuánto tiempo le llevó y cuántas compras necesitó para llegar al cierre.",
+          "puntos": 1,
+          "tecnica": "Pedir contexto",
+          "intencion": "Pedir contexto",
+          "intencion_id": "OBJ-001-PRUEBA-A-INT",
+          "feedback": "Esas preguntas ayudan a evaluar su experiencia. La fuente de los fondos exige otros documentos.",
+          "transiciones": [
+            {
+              "id": "OBJ-001-PRUEBA-A-T1",
+              "si": "*",
+              "destino": "OBJ-001-DILEMA"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "OBJ-012",
+              "version": 1
+            },
+            {
+              "id": "OBJ-011",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "id": "OBJ-001-PRUEBA-B",
+          "texto": "Yo buscaría varios casos con fecha y monto, incluso de personas que todavía esperan cobrar. Así tendrías una visión más amplia.",
+          "puntos": 0,
+          "tecnica": "Acumular testimonios",
+          "intencion": "Acumular testimonios",
+          "intencion_id": "OBJ-001-PRUEBA-B-INT",
+          "feedback": "Incluir experiencias desfavorables reduce el sesgo de selección, pero más capturas tampoco rastrean el origen de los fondos.",
+          "transiciones": [
+            {
+              "id": "OBJ-001-PRUEBA-B-T1",
+              "si": "*",
+              "destino": "OBJ-001-NO"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "OBJ-012",
+              "version": 1
+            },
+            {
+              "id": "OBJ-011",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "id": "OBJ-001-PRUEBA-C",
+          "texto": "No. Aunque fuera auténtica, mostraría un pago. Para saber quién lo financió habría que contrastar entradas y salidas, separando compras de participantes y ventas a otros clientes.",
+          "puntos": 2,
+          "tecnica": "Ajustar la prueba a la pregunta",
+          "intencion": "Ajustar la prueba a la pregunta",
+          "intencion_id": "OBJ-001-PRUEBA-C-INT",
+          "feedback": "Distingues el hecho observado de la conclusión que se intenta probar. Pide datos agregados verificables sin exponer cuentas personales.",
+          "transiciones": [
+            {
+              "id": "OBJ-001-PRUEBA-C-T1",
+              "si": "*",
+              "destino": "OBJ-001-DATOS"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "OBJ-012",
+              "version": 1
+            },
+            {
+              "id": "OBJ-011",
+              "version": 1
+            }
+          ]
+        }
+      ]
+    },
+    "OBJ-001-CONFLICTO": {
+      "id": "OBJ-001-CONFLICTO",
+      "titulo": "Transparentar incentivos",
+      "competencia": "Transparentar incentivos",
+      "intencion": "Entender el interés del socio",
+      "intencion_id": "OBJ-001-CONFLICTO-INT",
+      "intervencion": "O sea que si pago hoy, ¿a ti te depositan una parte de mis 520 dólares?",
+      "emocion": "Desconfianza",
+      "emocion_id": "OBJ-001-CONFLICTO-EMO",
+      "gesto": "Se queda en silencio un instante.",
+      "gesto_id": "OBJ-001-CONFLICTO-GES",
+      "intensidad": 3,
+      "editorial": {
+        "estado": "en_revision",
+        "nota": "Ensayo educativo. Referencias históricas, sin dictamen sobre la empresa. Verificar contratos vigentes y datos antes de una decisión real."
+      },
+      "fuentes": [
+        "OBMET",
+        "BCU48",
+        "GM",
+        "P02",
+        "MT520"
+      ],
+      "opciones": [
+        {
+          "id": "OBJ-001-CONFLICTO-A",
+          "texto": "Lo que más me interesa es que entiendas cómo trabajamos y decidas por ti misma. Tu confianza me importa más que una venta.",
+          "puntos": 0,
+          "tecnica": "Apelar a la buena intención",
+          "intencion": "Apelar a la buena intención",
+          "intencion_id": "OBJ-001-CONFLICTO-A-INT",
+          "feedback": "Las buenas intenciones pueden coexistir con un beneficio económico. No sustituyen la explicación del interés personal.",
+          "transiciones": [
+            {
+              "id": "OBJ-001-CONFLICTO-A-T1",
+              "si": "*",
+              "destino": "OBJ-001-NO"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "OBJ-012",
+              "version": 1
+            },
+            {
+              "id": "SAI-003",
+              "version": 1
+            },
+            {
+              "id": "SAI-010",
+              "version": 1
+            },
+            {
+              "id": "SAI-009",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "id": "OBJ-001-CONFLICTO-B",
+          "texto": "Tu compra podría contar para mi calificación. No tengo un comprobante que demuestre un depósito directo a mi cuenta por esa compra. Puedo enseñarte la regla que sí conozco.",
+          "puntos": 2,
+          "tecnica": "Distinguir beneficio y depósito",
+          "intencion": "Distinguir beneficio y depósito",
+          "intencion_id": "OBJ-001-CONFLICTO-B-INT",
+          "feedback": "Reconoce el incentivo propio sin inventar una transferencia ni descartarla sin pruebas. Ofrece revisar documentos independientes.",
+          "transiciones": [
+            {
+              "id": "OBJ-001-CONFLICTO-B-T1",
+              "si": "*",
+              "destino": "OBJ-001-DATOS"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "OBJ-012",
+              "version": 1
+            },
+            {
+              "id": "SAI-003",
+              "version": 1
+            },
+            {
+              "id": "SAI-010",
+              "version": 1
+            },
+            {
+              "id": "SAI-009",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "id": "OBJ-001-CONFLICTO-C",
+          "texto": "Yo también tendría que cumplir los requisitos y completar mi matriz. No puedo contar con recuperar el dinero solo porque tú compres.",
+          "puntos": 1,
+          "tecnica": "Exponer las condiciones",
+          "intencion": "Exponer las condiciones",
+          "intencion_id": "OBJ-001-CONFLICTO-C-INT",
+          "feedback": "Aclara tu riesgo pero deja abierta la pregunta sobre el depósito inmediato. Di expresamente qué sabes y qué falta.",
+          "transiciones": [
+            {
+              "id": "OBJ-001-CONFLICTO-C-T1",
+              "si": "*",
+              "destino": "OBJ-001-DILEMA"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "OBJ-012",
+              "version": 1
+            },
+            {
+              "id": "SAI-003",
+              "version": 1
+            },
+            {
+              "id": "SAI-010",
+              "version": 1
+            },
+            {
+              "id": "SAI-009",
+              "version": 1
+            }
+          ]
+        }
+      ]
+    },
+    "OBJ-001-NO": {
+      "id": "OBJ-001-NO",
+      "titulo": "Respetar el final",
+      "competencia": "Respetar el final",
+      "intencion": "Detener el contacto comercial",
+      "intencion_id": "OBJ-001-NO-INT",
+      "intervencion": "Lo voy a dejar aquí. No quiero comprar ni que me envíes más información. ¿De acuerdo?",
+      "emocion": "Firmeza",
+      "emocion_id": "OBJ-001-NO-EMO",
+      "gesto": "Guarda el teléfono y se pone de pie.",
+      "gesto_id": "OBJ-001-NO-GES",
+      "intensidad": 3,
+      "editorial": {
+        "estado": "en_revision",
+        "nota": "Ensayo educativo. Referencias históricas, sin dictamen sobre la empresa. Verificar contratos vigentes y datos antes de una decisión real."
+      },
+      "fuentes": [
+        "OBMET"
+      ],
+      "opciones": [
+        {
+          "id": "OBJ-001-NO-A",
+          "texto": "De acuerdo, Laura. No te escribiré sobre esto. Si alguna vez quieres volver a hablarlo, sabes dónde encontrarme.",
+          "puntos": 1,
+          "tecnica": "Cerrar con disponibilidad",
+          "intencion": "Cerrar con disponibilidad",
+          "intencion_id": "OBJ-001-NO-A-INT",
+          "feedback": "Respetas su decisión. La última frase es prescindible cuando ya pidió terminar.",
+          "transiciones": [
+            {
+              "id": "OBJ-001-NO-A-T1",
+              "si": "*",
+              "destino": "OBJ-001-FIN-CORDIAL",
+              "replica_final": "Gracias. Si algún día quiero retomarlo, te buscaré yo."
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "OBJ-013",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "id": "OBJ-001-NO-B",
+          "texto": "No te enviaré nada. Antes de irnos, ¿me dirías qué fue lo que más te incomodó de la propuesta?",
+          "puntos": 0,
+          "tecnica": "Pedir una última explicación",
+          "intencion": "Pedir una última explicación",
+          "intencion_id": "OBJ-001-NO-B-INT",
+          "feedback": "Pedir comentarios podría ayudar a mejorar en otro momento. Aquí obliga a defender una decisión que ya comunicó con claridad.",
+          "transiciones": [
+            {
+              "id": "OBJ-001-NO-B-T1",
+              "si": "*",
+              "destino": "OBJ-001-FIN-DISTANCIA",
+              "replica_final": "Ya te dije hasta dónde quería llegar. Mejor dejémoslo aquí."
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "OBJ-013",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "id": "OBJ-001-NO-C",
+          "texto": "De acuerdo. Gracias por decírmelo con claridad, Laura. Lo dejamos aquí y no te envío nada.",
+          "puntos": 2,
+          "tecnica": "Cierre sin seguimiento",
+          "intencion": "Cierre sin seguimiento",
+          "intencion_id": "OBJ-001-NO-C-INT",
+          "feedback": "No queda ningún seguimiento comercial autorizado. Terminar bien es un resultado profesional completo.",
+          "transiciones": [
+            {
+              "id": "OBJ-001-NO-C-T1",
+              "si": "*",
+              "destino": "OBJ-001-FIN-RESPETO",
+              "replica_final": "Gracias por respetarlo, Álvaro. Me alegra que hayamos podido hablarlo."
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "OBJ-013",
+              "version": 1
+            }
+          ]
+        }
+      ]
+    },
+    "OBJ-001-DILEMA": {
+      "id": "OBJ-001-DILEMA",
+      "titulo": "Reconocer un límite ético",
+      "competencia": "Reconocer un límite ético",
+      "intencion": "Proteger las relaciones personales",
+      "intencion_id": "OBJ-001-DILEMA-INT",
+      "intervencion": "Me imagino explicándoles esto a mis amigas. Si ellas compran y no recuperan el dinero, ¿cómo las miro después?",
+      "emocion": "Inquietud",
+      "emocion_id": "OBJ-001-DILEMA-EMO",
+      "gesto": "Mira la foto de dos amigas en la pantalla.",
+      "gesto_id": "OBJ-001-DILEMA-GES",
+      "intensidad": 2,
+      "editorial": {
+        "estado": "en_revision",
+        "nota": "Ensayo educativo. Referencias históricas, sin dictamen sobre la empresa. Verificar contratos vigentes y datos antes de una decisión real."
+      },
+      "fuentes": [
+        "OBMET"
+      ],
+      "opciones": [
+        {
+          "id": "OBJ-001-DILEMA-A",
+          "texto": "Podrías compartir las condiciones y pedirles que te confirmen que las entendieron. Así cada una decide por su cuenta.",
+          "puntos": 0,
+          "tecnica": "Reducir el riesgo a una firma",
+          "intencion": "Reducir el riesgo a una firma",
+          "intencion_id": "OBJ-001-DILEMA-A-INT",
+          "feedback": "La responsabilidad individual no resuelve su preocupación por el vínculo ni la posible pérdida. Pregunta primero si desea involucrarlas.",
+          "transiciones": [
+            {
+              "id": "OBJ-001-DILEMA-A-T1",
+              "si": "*",
+              "destino": "OBJ-001-NO"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "OBJ-013",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "id": "OBJ-001-DILEMA-B",
+          "texto": "Entiendo que te pese. Si no te sientes cómoda explicando que ellas también podrían perder dinero, dejemos a tus amigas fuera y la compra en pausa. ¿Te parece?",
+          "puntos": 2,
+          "tecnica": "Validar una decisión prudente",
+          "intencion": "Validar una decisión prudente",
+          "intencion_id": "OBJ-001-DILEMA-B-INT",
+          "feedback": "Reconoces el costo personal. Una pausa no es permiso para retomar la venta más tarde.",
+          "transiciones": [
+            {
+              "id": "OBJ-001-DILEMA-B-T1",
+              "si": "*",
+              "destino": "OBJ-001-FIN-PAUSA",
+              "replica_final": "Sí, prefiero dejarlo en pausa. Gracias por escucharme."
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "OBJ-013",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "id": "OBJ-001-DILEMA-C",
+          "texto": "Antes de hablar con ellas, ¿te serviría que revisáramos un caso en que la matriz queda abierta y nadie recupera la compra?",
+          "puntos": 1,
+          "tecnica": "Proponer una segunda mirada",
+          "intencion": "Proponer una segunda mirada",
+          "intencion_id": "OBJ-001-DILEMA-C-INT",
+          "feedback": "Una prueba adversa puede ayudar a entender el riesgo. Dale también la posibilidad explícita de no involucrar a nadie.",
+          "transiciones": [
+            {
+              "id": "OBJ-001-DILEMA-C-T1",
+              "si": "*",
+              "destino": "OBJ-001-CONSULTA"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "OBJ-013",
+              "version": 1
+            }
+          ]
+        }
+      ]
+    },
+    "OBJ-001-DATOS": {
+      "id": "OBJ-001-DATOS",
+      "titulo": "Acordar una verificación",
+      "competencia": "Acordar una verificación",
+      "intencion": "Pedir evidencia independiente",
+      "intencion_id": "OBJ-001-DATOS-INT",
+      "intervencion": "¿Tienes algún informe que separe lo que pagan los participantes de lo que compran los demás clientes?",
+      "emocion": "Atención",
+      "emocion_id": "OBJ-001-DATOS-EMO",
+      "gesto": "Abre una nota en el teléfono.",
+      "gesto_id": "OBJ-001-DATOS-GES",
+      "intensidad": 2,
+      "editorial": {
+        "estado": "en_revision",
+        "nota": "Ensayo educativo. Referencias históricas, sin dictamen sobre la empresa. Verificar contratos vigentes y datos antes de una decisión real."
+      },
+      "fuentes": [
+        "OBMET",
+        "BCU48",
+        "FTCMLM"
+      ],
+      "opciones": [
+        {
+          "id": "OBJ-001-DATOS-A",
+          "texto": "No tengo ese desglose. Puedo pedirlo y dejar claro qué datos faltan si no me lo entregan. ¿Te sirve que haga esa consulta sin usar tu nombre?",
+          "puntos": 2,
+          "tecnica": "Reconocer lo que falta",
+          "intencion": "Reconocer lo que falta",
+          "intencion_id": "OBJ-001-DATOS-A-INT",
+          "feedback": "Asumes una tarea concreta y proteges su identidad. No prometas que la empresa entregará información ni presentes el plan como auditoría.",
+          "transiciones": [
+            {
+              "id": "OBJ-001-DATOS-A-T1",
+              "si": "*",
+              "destino": "OBJ-001-CONSULTA"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "OBJ-012",
+              "version": 1
+            },
+            {
+              "id": "OBJ-011",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "id": "OBJ-001-DATOS-B",
+          "texto": "No lo tengo. Lo que sí puedo compartirte son las reglas de calificación, aclarando que ahí no aparece ese desglose. ¿Quieres verlas?",
+          "puntos": 1,
+          "tecnica": "Distinguir los documentos",
+          "intencion": "Distinguir los documentos",
+          "intencion_id": "OBJ-001-DATOS-B-INT",
+          "feedback": "Diferencias evidencia y reglamento. Ofreces algo útil, aunque el documento no responde a su pregunta central.",
+          "transiciones": [
+            {
+              "id": "OBJ-001-DATOS-B-T1",
+              "si": "*",
+              "destino": "OBJ-001-FIN-LECTURA",
+              "replica_final": "Sí, mándame solo eso por WhatsApp. Yo te aviso si tengo otra pregunta."
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "OBJ-012",
+              "version": 1
+            },
+            {
+              "id": "OBJ-011",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "id": "OBJ-001-DATOS-C",
+          "texto": "Tengo un esquema de cómo se distribuyen los incentivos cuando se cierra la matriz. ¿Lo vemos ahora para seguir el recorrido de un pago?",
+          "puntos": 0,
+          "tecnica": "Sustituir la evidencia",
+          "intencion": "Sustituir la evidencia",
+          "intencion_id": "OBJ-001-DATOS-C-INT",
+          "feedback": "Un ejemplo de cálculo no permite comprobar las entradas reales de fondos. Empieza reconociendo que no tienes el informe.",
+          "transiciones": [
+            {
+              "id": "OBJ-001-DATOS-C-T1",
+              "si": "*",
+              "destino": "OBJ-001-NO"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "OBJ-012",
+              "version": 1
+            },
+            {
+              "id": "OBJ-011",
+              "version": 1
+            }
+          ]
+        }
+      ]
+    },
+    "OBJ-001-CALCULO": {
+      "id": "OBJ-001-CALCULO",
+      "titulo": "Interpretar cifras condicionadas",
+      "competencia": "Interpretar cifras condicionadas",
+      "intencion": "Contrastar una cifra promocional",
+      "intencion_id": "OBJ-001-CALCULO-INT",
+      "intervencion": "En una diapositiva leí 2.880. ¿Eso es lo que me queda en dólares si salgo?",
+      "emocion": "Duda",
+      "emocion_id": "OBJ-001-CALCULO-EMO",
+      "gesto": "Busca una cifra en el documento.",
+      "gesto_id": "OBJ-001-CALCULO-GES",
+      "intensidad": 2,
+      "editorial": {
+        "estado": "en_revision",
+        "nota": "Ensayo educativo. Referencias históricas, sin dictamen sobre la empresa. Verificar contratos vigentes y datos antes de una decisión real."
+      },
+      "fuentes": [
+        "OBMET",
+        "P02"
+      ],
+      "opciones": [
+        {
+          "id": "OBJ-001-CALCULO-A",
+          "texto": "El ejemplo habla de 2.880 ESCUDO después de una recompra sin reinicio. No puedo decirte que te queden 2.880 dólares. Faltan la conversión efectiva y tus gastos. ¿Te interesa verificar esos datos?",
+          "puntos": 2,
+          "tecnica": "Precisar unidad y alcance",
+          "intencion": "Precisar unidad y alcance",
+          "intencion_id": "OBJ-001-CALCULO-A-INT",
+          "feedback": "Distingue un ejemplo de recompra de la ganancia neta. No extrapoles una equivalencia de moneda ni omitas que el cierre puede no ocurrir.",
+          "transiciones": [
+            {
+              "id": "OBJ-001-CALCULO-A-T1",
+              "si": "*",
+              "destino": "OBJ-001-CONSULTA"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "SAI-010",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "id": "OBJ-001-CALCULO-B",
+          "texto": "La cifra figura en ESCUDO para un cierre sin reinicio. Puedo pasarte el ejemplo donde se descuenta la comisión de recompra. ¿Lo quieres?",
+          "puntos": 1,
+          "tecnica": "Referir al cálculo",
+          "intencion": "Referir al cálculo",
+          "intencion_id": "OBJ-001-CALCULO-B-INT",
+          "feedback": "Das unidad y contexto, pero falta responder expresamente si representa dólares disponibles y descontar el costo de adquisición.",
+          "transiciones": [
+            {
+              "id": "OBJ-001-CALCULO-B-T1",
+              "si": "*",
+              "destino": "OBJ-001-FIN-LECTURA",
+              "replica_final": "Sí, mándame solo eso por WhatsApp. Yo te aviso si tengo otra pregunta."
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "SAI-010",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "id": "OBJ-001-CALCULO-C",
+          "texto": "Hay dos ejemplos en ESCUDO. Uno con un nuevo NFT y otro para salir. ¿Quieres que te muestre primero cuál suele interesar más al equipo?",
+          "puntos": 0,
+          "tecnica": "Comparar antes de aclarar",
+          "intencion": "Comparar antes de aclarar",
+          "intencion_id": "OBJ-001-CALCULO-C-INT",
+          "feedback": "La preferencia de otros desvía la atención de la pregunta sobre su dinero. Aclara la unidad y distingue importe de beneficio.",
+          "transiciones": [
+            {
+              "id": "OBJ-001-CALCULO-C-T1",
+              "si": "*",
+              "destino": "OBJ-001-NO"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "SAI-010",
+              "version": 1
+            }
+          ]
+        }
+      ]
+    },
+    "OBJ-001-CONSULTA": {
+      "id": "OBJ-001-CONSULTA",
+      "titulo": "Definir el alcance de una consulta",
+      "competencia": "Definir el alcance de una consulta",
+      "intencion": "Probar un escenario adverso",
+      "intencion_id": "OBJ-001-CONSULTA-INT",
+      "intervencion": "Sí, pero quiero que también averigües cuántas personas siguen esperando después de comprar. Me interesa lo que pasa cuando las cosas salen mal.",
+      "emocion": "Reflexión",
+      "emocion_id": "OBJ-001-CONSULTA-EMO",
+      "gesto": "Apoya el teléfono sobre la mesa.",
+      "gesto_id": "OBJ-001-CONSULTA-GES",
+      "intensidad": 2,
+      "editorial": {
+        "estado": "en_revision",
+        "nota": "Ensayo educativo. Referencias históricas, sin dictamen sobre la empresa. Verificar contratos vigentes y datos antes de una decisión real."
+      },
+      "fuentes": [
+        "OBMET",
+        "BCU48",
+        "FTCMLM"
+      ],
+      "opciones": [
+        {
+          "id": "OBJ-001-CONSULTA-A",
+          "texto": "Puedo preguntar cuántas matrices quedan abiertas y desde cuándo. Mañana a las cinco te escribo por WhatsApp con lo que consiga. ¿Te parece?",
+          "puntos": 1,
+          "tecnica": "Acordar un informe parcial",
+          "intencion": "Acordar un informe parcial",
+          "intencion_id": "OBJ-001-CONSULTA-A-INT",
+          "feedback": "Acordaste una entrega. Una persona puede tener varios NFT. Para responder cuántas personas siguen esperando pide un recuento por participante.",
+          "transiciones": [
+            {
+              "id": "OBJ-001-CONSULTA-A-T1",
+              "si": "*",
+              "destino": "OBJ-001-FIN-INFORME",
+              "replica_final": "Perfecto. Mañana a las cinco por WhatsApp. Si falta algo, dímelo también."
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "OBJ-012",
+              "version": 1
+            },
+            {
+              "id": "OBJ-011",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "id": "OBJ-001-CONSULTA-B",
+          "texto": "Pediré que cuenten a todos los que empezaron en el mismo período, incluidos los que salieron sin cobrar y los que siguen esperando. ¿Qué plazo te interesa comparar?",
+          "puntos": 2,
+          "tecnica": "Incluir a quienes no cobraron",
+          "intencion": "Incluir a quienes no cobraron",
+          "intencion_id": "OBJ-001-CONSULTA-B-INT",
+          "feedback": "Definir grupo y fecha permite interpretar porcentajes. No prometas un resultado ni disponibilidad de los datos.",
+          "transiciones": [
+            {
+              "id": "OBJ-001-CONSULTA-B-T1",
+              "si": "*",
+              "destino": "OBJ-001-MUESTRA"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "OBJ-012",
+              "version": 1
+            },
+            {
+              "id": "OBJ-011",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "id": "OBJ-001-CONSULTA-C",
+          "texto": "Podría preguntar en mi equipo cuánto tardaron en cerrar y si alguno lleva mucho tiempo esperando. ¿Te gustaría que te comparta esas experiencias?",
+          "puntos": 0,
+          "tecnica": "Consultar casos cercanos",
+          "intencion": "Consultar casos cercanos",
+          "intencion_id": "OBJ-001-CONSULTA-C-INT",
+          "feedback": "La experiencia de tu círculo puede omitir a quienes se retiraron. No responde a la frecuencia real de pérdidas en todo el grupo.",
+          "transiciones": [
+            {
+              "id": "OBJ-001-CONSULTA-C-T1",
+              "si": "*",
+              "destino": "OBJ-001-NO"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "OBJ-012",
+              "version": 1
+            },
+            {
+              "id": "OBJ-011",
+              "version": 1
+            }
+          ]
+        }
+      ]
+    },
+    "OBJ-001-MUESTRA": {
+      "id": "OBJ-001-MUESTRA",
+      "titulo": "Evaluar resultados típicos",
+      "competencia": "Evaluar resultados típicos",
+      "intencion": "Distinguir cobro y recuperación",
+      "intencion_id": "OBJ-001-MUESTRA-INT",
+      "intervencion": "Un año. Y si me dicen que la mayoría cobró algo, ¿cómo sé cuántos recuperaron lo que gastaron?",
+      "emocion": "Interés",
+      "emocion_id": "OBJ-001-MUESTRA-EMO",
+      "gesto": "Anota dos fechas separadas por un año.",
+      "gesto_id": "OBJ-001-MUESTRA-GES",
+      "intensidad": 2,
+      "editorial": {
+        "estado": "en_revision",
+        "nota": "Ensayo educativo. Referencias históricas, sin dictamen sobre la empresa. Verificar contratos vigentes y datos antes de una decisión real."
+      },
+      "fuentes": [
+        "OBMET",
+        "BCU48",
+        "FTCMLM"
+      ],
+      "opciones": [
+        {
+          "id": "OBJ-001-MUESTRA-A",
+          "texto": "Podemos comparar lo que se pagó en promedio con el precio de un NFT. Así tendrías un punto de partida para ese año.",
+          "puntos": 0,
+          "tecnica": "Usar una media insuficiente",
+          "intencion": "Usar una media insuficiente",
+          "intencion_id": "OBJ-001-MUESTRA-A-INT",
+          "feedback": "Una media puede ocultar pérdidas frecuentes. Además, una persona puede haber adquirido más de un producto y asumir otros gastos.",
+          "transiciones": [
+            {
+              "id": "OBJ-001-MUESTRA-A-T1",
+              "si": "*",
+              "destino": "OBJ-001-NO"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "OBJ-012",
+              "version": 1
+            },
+            {
+              "id": "OBJ-011",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "id": "OBJ-001-MUESTRA-B",
+          "texto": "Preguntaré cuántas personas recibieron al menos el valor de su compra durante el primer año. ¿Te escribo mañana a las cinco por WhatsApp con la respuesta o lo que falte?",
+          "puntos": 1,
+          "tecnica": "Pedir una distribución",
+          "intencion": "Pedir una distribución",
+          "intencion_id": "OBJ-001-MUESTRA-B-INT",
+          "feedback": "Es más informativo que una media, aunque aún faltan gastos, comisiones y posibles diferencias al convertir lo recibido.",
+          "transiciones": [
+            {
+              "id": "OBJ-001-MUESTRA-B-T1",
+              "si": "*",
+              "destino": "OBJ-001-FIN-INFORME",
+              "replica_final": "Perfecto. Mañana a las cinco por WhatsApp. Si falta algo, dímelo también."
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "OBJ-012",
+              "version": 1
+            },
+            {
+              "id": "OBJ-011",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "id": "OBJ-001-MUESTRA-C",
+          "texto": "Hay que comparar lo que cada persona pudo retirar con todo lo que pagó, incluidos gastos y comisiones. Pediré el porcentaje que cubrió esos costos en doce meses, contando también a quienes no cobraron.",
+          "puntos": 2,
+          "tecnica": "Comparar importes netos",
+          "intencion": "Comparar importes netos",
+          "intencion_id": "OBJ-001-MUESTRA-C-INT",
+          "feedback": "Una cifra útil exige el mismo plazo, todas las personas y cantidades comparables. Solicita totales agregados para preservar la privacidad.",
+          "transiciones": [
+            {
+              "id": "OBJ-001-MUESTRA-C-T1",
+              "si": "*",
+              "destino": "OBJ-001-AUSENCIA"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "OBJ-012",
+              "version": 1
+            },
+            {
+              "id": "OBJ-011",
+              "version": 1
+            }
+          ]
+        }
+      ]
+    },
+    "OBJ-001-AUSENCIA": {
+      "id": "OBJ-001-AUSENCIA",
+      "titulo": "Decidir ante datos ausentes",
+      "competencia": "Decidir ante datos ausentes",
+      "intencion": "Preservar la autonomía",
+      "intencion_id": "OBJ-001-AUSENCIA-INT",
+      "intervencion": "¿Y si no te dan esos datos? ¿Igual me recomendarías comprar?",
+      "emocion": "Seriedad",
+      "emocion_id": "OBJ-001-AUSENCIA-EMO",
+      "gesto": "Cierra su libreta y te mira.",
+      "gesto_id": "OBJ-001-AUSENCIA-GES",
+      "intensidad": 2,
+      "editorial": {
+        "estado": "en_revision",
+        "nota": "Ensayo educativo. Referencias históricas, sin dictamen sobre la empresa. Verificar contratos vigentes y datos antes de una decisión real."
+      },
+      "fuentes": [
+        "OBMET",
+        "BCU48",
+        "FTCMLM"
+      ],
+      "opciones": [
+        {
+          "id": "OBJ-001-AUSENCIA-A",
+          "texto": "No. Si esos datos son importantes para decidir, yo esperaría. Y si no los consigo, te lo diré sin intentar convencerte con otro ejemplo.",
+          "puntos": 2,
+          "tecnica": "Aceptar una pausa real",
+          "intencion": "Aceptar una pausa real",
+          "intencion_id": "OBJ-001-AUSENCIA-A-INT",
+          "feedback": "Respondes sin presionar. La falta de evidencia no prueba una clasificación legal y tampoco justifica recomendar la compra.",
+          "transiciones": [
+            {
+              "id": "OBJ-001-AUSENCIA-A-T1",
+              "si": "*",
+              "destino": "OBJ-001-ACUERDO"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "OBJ-012",
+              "version": 1
+            },
+            {
+              "id": "OBJ-011",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "id": "OBJ-001-AUSENCIA-B",
+          "texto": "Antes de darte una opinión, te presentaría a personas que ya pasaron por eso. Tal vez te ayude escuchar experiencias distintas.",
+          "puntos": 0,
+          "tecnica": "Ofrecer prueba social",
+          "intencion": "Ofrecer prueba social",
+          "intencion_id": "OBJ-001-AUSENCIA-B-INT",
+          "feedback": "Laura estableció qué necesita para decidir. Una conversación con participantes no resuelve la falta del informe.",
+          "transiciones": [
+            {
+              "id": "OBJ-001-AUSENCIA-B-T1",
+              "si": "*",
+              "destino": "OBJ-001-NO"
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "OBJ-012",
+              "version": 1
+            },
+            {
+              "id": "OBJ-011",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "id": "OBJ-001-AUSENCIA-C",
+          "texto": "Preferiría que lo pensaras con calma y que no gastaras nada mientras tengas dudas. Podemos dejar la decisión pendiente.",
+          "puntos": 1,
+          "tecnica": "Devolver la decisión",
+          "intencion": "Devolver la decisión",
+          "intencion_id": "OBJ-001-AUSENCIA-C-INT",
+          "feedback": "Es prudente. Ella pidió tu recomendación en un supuesto concreto. Di si esperarías y por qué.",
+          "transiciones": [
+            {
+              "id": "OBJ-001-AUSENCIA-C-T1",
+              "si": "*",
+              "destino": "OBJ-001-FIN-PAUSA",
+              "replica_final": "Sí, prefiero dejarlo en pausa. Gracias por escucharme."
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "OBJ-012",
+              "version": 1
+            },
+            {
+              "id": "OBJ-011",
+              "version": 1
+            }
+          ]
+        }
+      ]
+    },
+    "OBJ-001-ACUERDO": {
+      "id": "OBJ-001-ACUERDO",
+      "titulo": "Confirmar un contacto limitado",
+      "competencia": "Confirmar un contacto limitado",
+      "intencion": "Fijar un límite al seguimiento",
+      "intencion_id": "OBJ-001-ACUERDO-INT",
+      "intervencion": "Está bien. Mañana a las cinco escríbeme por WhatsApp, aunque no te respondan. Solo ese mensaje, sin llamadas.",
+      "emocion": "Calma",
+      "emocion_id": "OBJ-001-ACUERDO-EMO",
+      "gesto": "Abre WhatsApp y comprueba la hora.",
+      "gesto_id": "OBJ-001-ACUERDO-GES",
+      "intensidad": 1,
+      "editorial": {
+        "estado": "en_revision",
+        "nota": "Ensayo educativo. Referencias históricas, sin dictamen sobre la empresa. Verificar contratos vigentes y datos antes de una decisión real."
+      },
+      "fuentes": [
+        "OBMET"
+      ],
+      "opciones": [
+        {
+          "id": "OBJ-001-ACUERDO-A",
+          "texto": "De acuerdo, mañana te envío por WhatsApp lo que tenga y dejo que tú decidas si seguimos hablando.",
+          "puntos": 1,
+          "tecnica": "Aceptar el canal",
+          "intencion": "Aceptar el canal",
+          "intencion_id": "OBJ-001-ACUERDO-A-INT",
+          "feedback": "Aceptas el canal y cedes la iniciativa. Repite las cinco y aclara que informarás si no hubo respuesta.",
+          "transiciones": [
+            {
+              "id": "OBJ-001-ACUERDO-A-T1",
+              "si": "*",
+              "destino": "OBJ-001-FIN-MENSAJE",
+              "replica_final": "Bien. Recuerda, a las cinco y solo un mensaje."
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "OBJ-013",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "id": "OBJ-001-ACUERDO-B",
+          "texto": "Mañana a las cinco, un solo WhatsApp. Te diré qué pude comprobar y qué quedó pendiente, incluso si no me responden. Sin llamadas.",
+          "puntos": 2,
+          "tecnica": "Confirmar el límite completo",
+          "intencion": "Confirmar el límite completo",
+          "intencion_id": "OBJ-001-ACUERDO-B-INT",
+          "feedback": "El alcance del permiso queda claro. El compromiso consiste en informar, sin prometer la entrega del informe ni programar una venta.",
+          "transiciones": [
+            {
+              "id": "OBJ-001-ACUERDO-B-T1",
+              "si": "*",
+              "destino": "OBJ-001-FIN-INFORME",
+              "replica_final": "Perfecto. Mañana a las cinco por WhatsApp. Si falta algo, dímelo también."
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "OBJ-013",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "id": "OBJ-001-ACUERDO-C",
+          "texto": "De acuerdo. Si mañana no me contestan, te escribo a las cinco y te mando el informe en otro mensaje apenas llegue.",
+          "puntos": 0,
+          "tecnica": "Extender el permiso",
+          "intencion": "Extender el permiso",
+          "intencion_id": "OBJ-001-ACUERDO-C-INT",
+          "feedback": "La intención de completar la información es comprensible, pero autorizó un solo contacto. Espera un nuevo permiso para enviar algo más.",
+          "transiciones": [
+            {
+              "id": "OBJ-001-ACUERDO-C-T1",
+              "si": "*",
+              "destino": "OBJ-001-FIN-DISTANCIA",
+              "replica_final": "Ya te dije hasta dónde quería llegar. Mejor dejémoslo aquí."
+            }
+          ],
+          "conocimientos": [
+            {
+              "id": "OBJ-013",
+              "version": 1
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "desenlaces": {
+    "OBJ-001-FIN-CORDIAL": {
+      "id": "OBJ-001-FIN-CORDIAL",
+      "resultado": "Negativa aceptada · sin seguimiento",
+      "emocion": "Calma",
+      "emocion_id": "OBJ-001-FIN-CORDIAL-EMO",
+      "gesto": "Asiente y recoge su bolso.",
+      "gesto_id": "OBJ-001-FIN-CORDIAL-GES",
+      "intensidad": 1
+    },
+    "OBJ-001-FIN-DISTANCIA": {
+      "id": "OBJ-001-FIN-DISTANCIA",
+      "resultado": "Distancia · no insistir",
+      "emocion": "Molestia",
+      "emocion_id": "OBJ-001-FIN-DISTANCIA-EMO",
+      "gesto": "Se aparta de la mesa.",
+      "gesto_id": "OBJ-001-FIN-DISTANCIA-GES",
+      "intensidad": 3
+    },
+    "OBJ-001-FIN-RESPETO": {
+      "id": "OBJ-001-FIN-RESPETO",
+      "resultado": "Cierre respetuoso · sin contacto",
+      "emocion": "Alivio",
+      "emocion_id": "OBJ-001-FIN-RESPETO-EMO",
+      "gesto": "Relaja los hombros y se despide.",
+      "gesto_id": "OBJ-001-FIN-RESPETO-GES",
+      "intensidad": 2
+    },
+    "OBJ-001-FIN-PAUSA": {
+      "id": "OBJ-001-FIN-PAUSA",
+      "resultado": "Compra en pausa · sin seguimiento",
+      "emocion": "Alivio",
+      "emocion_id": "OBJ-001-FIN-PAUSA-EMO",
+      "gesto": "Guarda la libreta con una sonrisa leve.",
+      "gesto_id": "OBJ-001-FIN-PAUSA-GES",
+      "intensidad": 2
+    },
+    "OBJ-001-FIN-LECTURA": {
+      "id": "OBJ-001-FIN-LECTURA",
+      "resultado": "Solo envío de la documentación ofrecida · sin cita",
+      "emocion": "Cautela",
+      "emocion_id": "OBJ-001-FIN-LECTURA-EMO",
+      "gesto": "Señala el chat de WhatsApp.",
+      "gesto_id": "OBJ-001-FIN-LECTURA-GES",
+      "intensidad": 2
+    },
+    "OBJ-001-FIN-INFORME": {
+      "id": "OBJ-001-FIN-INFORME",
+      "resultado": "Un WhatsApp mañana a las 17:00 · sin llamada",
+      "emocion": "Confianza",
+      "emocion_id": "OBJ-001-FIN-INFORME-EMO",
+      "gesto": "Anota la hora y cierra el teléfono.",
+      "gesto_id": "OBJ-001-FIN-INFORME-GES",
+      "intensidad": 2
+    },
+    "OBJ-001-FIN-MENSAJE": {
+      "id": "OBJ-001-FIN-MENSAJE",
+      "resultado": "Envío autorizado · hora indicada por Laura",
+      "emocion": "Reserva",
+      "emocion_id": "OBJ-001-FIN-MENSAJE-EMO",
+      "gesto": "Confirma la hora con un gesto.",
+      "gesto_id": "OBJ-001-FIN-MENSAJE-GES",
+      "intensidad": 1
+    }
+  }
+}

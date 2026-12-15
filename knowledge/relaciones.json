@@ -23,5 +23,20 @@
     "origen": "SAI-010",
     "tipo": "revisar_al_actualizar",
     "destino": "SAI-003"
+  },
+  {
+    "origen": "OBJ-011",
+    "tipo": "revisar_con",
+    "destino": "SAI-010"
+  },
+  {
+    "origen": "OBJ-012",
+    "tipo": "revisar_con",
+    "destino": "OBJ-011"
+  },
+  {
+    "origen": "OBJ-013",
+    "tipo": "revisar_con",
+    "destino": "OBJ-012"
   }
 ]

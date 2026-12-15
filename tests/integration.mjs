@@ -10,7 +10,7 @@ for (const [id,item] of Object.entries(index.conversations)) {
  function walk(s){
   assert.ok(s.line)
   if(s.ended){
-   assert.ok(s.steps.length>=3 && s.steps.length<=5)
+   assert.ok(s.steps.length>=d.evaluacion.minimo && s.steps.length<=d.evaluacion.maximo)
    assert.ok(d.desenlaces[s.id].resultado)
    count++
    return

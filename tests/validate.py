@@ -20,6 +20,7 @@ def test(b,baseline):
  for rel in b['relaciones']:assert {rel['origen'],rel['destino']}<=set(b['catalogo'])
  for m in [b['mision'],*b['otras']]:
   cid=m['conversacion_id']
+  assert (m["evaluacion"]["minimo"],m["evaluacion"]["maximo"])==((4,8) if cid.startswith("OBJ-") else (3,5))
   unique(cid)
   if baseline:
    path=idx[cid]['path']
@@ -55,10 +56,10 @@ def test(b,baseline):
   def walk(key,profile,path):
    seen.add(key)
    if key in ends:
-    assert 3<=len(path)<=5
+    assert m["evaluacion"]["minimo"]<=len(path)<=m["evaluacion"]["maximo"]
     routes.add(path)
     return 1
-   assert len(path)<5
+   assert len(path)<m["evaluacion"]["maximo"]
    total=0
    for a in ns[key]['opciones']:
     targets={t['si']:t['destino'] for t in a['transiciones']}
