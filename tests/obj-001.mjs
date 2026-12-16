@@ -16,6 +16,7 @@ function walk(s,b){
  assert.deepEqual(s,b)
  if(s.ended){
   const result=evaluateSAI(d,r,s)
+  if(s.steps.length&&result.records.at(-1).puntos===0)assert.ok(result.retry&&!['Dominio','Competente'].includes(result.label))
   assert.deepEqual(result,evaluateSAI(reversed,r,b))
   const ids=s.steps.map(o=>o.optionId.slice(prefix.length))
   assert.ok(s.steps.length>=4&&s.steps.length<=8)
@@ -30,7 +31,7 @@ function walk(s,b){
   if(ids.includes('CITA-B')||ids.includes('FILTRO-B'))assert.ok(s.id.endsWith('-LIMITE'))
   if(ids.includes('ARRIBA-C'))assert.match(ids[2],/^IGUAL-/)
   if(ids.includes('EMPRESA-A'))assert.ok(ids.some(x=>x.startsWith('BOLSA-')))
-  if(ids.includes('INI-C'))assert.ok(ids[1].startsWith('DEFENSA-'))
+  if(ids.includes('INI-C'))assert.ok(ids[1].includes('-TRASC-')||ids[1].startsWith('DEFENSA-'))
   runs++;ends.add(s.id);routes.add(ids.join('/'));return
  }
  const n=nodes[s.id], lines=new Set
@@ -65,7 +66,7 @@ assert.equal((3200-520)*0.9,2412);assert.equal(3200*0.9,2880)
 // QA10–15
 check('CARRERA',/6.1.3.*no recibo unidades ni remuneración/);check('PARIDAD',/cuenta la unidad.*no recibo remuneración/)
 check('DIFERENCIAL',/No tengo esa cifra.*6.1.1/);check('REGISTRO',/Retiro/)
-check('ORIGEN',/No tengo ese desglose/)
+check('ORIGEN',/No tengo el desglose/)
 const fixed=run('frontal','ACAB'),missed=run('frontal','ACAC')
 assert.ok(fixed.score>missed.score&&fixed.score<100&&fixed.records.at(-1).reparadas.length===1&&missed.score<=49)
 // QA16–20. Reordering checked for every step above.
@@ -82,3 +83,23 @@ for(const [pr,route,end] of [
  const report=run(pr,route)
  assert.equal(report.outcome,d.desenlaces[prefix+'FIN-'+end].resultado)
 }
+for(const a of nodes[prefix+'INI'].opciones){
+ const lines=new Set()
+ for(const pr of Object.keys(d.variantes)){
+  const next=choose(d,start(d,pr,{preview:true}),a.id)
+  lines.add(next.line)
+  assert.notEqual(next.id,prefix+'INI')
+ }
+ assert.equal(lines.size,8)
+}
+for(const path of ['ABCABA','ABCABB']){
+ const report=run('preocupada',path)
+ assert.ok(report.retry && report.label.startsWith('Reensayar'))
+ assert.equal(report.practice.id,report.records.at(-1).id)
+}
+assert.equal(run('preocupada','ABCABC').retry,null)
+for(const pr of Object.keys(d.variantes)){
+ const reactions=nodes[prefix+'INI'].opciones.map(o=>choose(d,start(d,pr,{preview:true}),o.id).line)
+ assert.equal(new Set(reactions).size,3)
+}
+assert.ok(!nodes[prefix+'ACCESO'].opciones.some(o=>o.transiciones.some(t=>t.destino===prefix+'REQUISITOS')))

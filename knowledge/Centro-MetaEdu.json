@@ -9838,7 +9838,7 @@
     {
       "formato": "imperium.conversacion/1.0",
       "contrato": "imperium.puente/0.1",
-      "version": "1.1",
+      "version": "1.2",
       "mision_id": "IMP-OBJ",
       "conversacion_id": "OBJ-001",
       "titulo": "¿Esto es una pirámide?",
@@ -10002,12 +10002,12 @@
           "opciones": [
             {
               "id": "OBJ-001-INI-A",
-              "texto": "Laura, si el negocio depende de sumar gente que paga por entrar, hay motivos para preguntar. ¿Qué te hizo dudar más, quién cobra, de dónde sale el dinero o algo distinto?",
+              "texto": "Laura, cuando hablaron de eso, ¿qué te hizo dudar a ti? ¿Que yo gane por haberte invitado, que dependas de otras compras o algo distinto?",
               "puntos": 2,
               "tecnica": "Precisar sin encasillar",
               "intencion": "Averiguar qué interpretación preocupa a Laura",
               "intencion_id": "OBJ-001-INI-A-INT",
-              "feedback": "Das un criterio y dejas que Laura lo concrete. Una pregunta de diagnóstico vale si después respondes a la preocupación que ella eligió. No atribuyas una clasificación al programa.",
+              "feedback": "Averiguas qué interpretación preocupa a Laura sin poner a su hermano a la defensiva. La pregunta solo abre el diagnóstico. En el próximo turno responde al caso que te plantea.",
               "transiciones": [
                 {
                   "id": "OBJ-001-INI-A-T1",
@@ -10059,17 +10059,52 @@
             },
             {
               "id": "OBJ-001-INI-B",
-              "texto": "Lo que compras es un NFT de una colección limitada. El programa de incentivos tiene reglas propias para avanzar y recibir puntos. ¿Te explico cómo funciona?",
+              "texto": "Yo separaría dos cosas, Laura. Una es para qué sirve el NFT que compras y otra, cómo se obtienen los puntos. ¿Quieres que te explique la segunda?",
               "puntos": 1,
               "tecnica": "Presentar el producto",
               "intencion": "Presentar el producto en respuesta a «precisar la sospecha»",
               "intencion_id": "OBJ-001-INI-B-INT",
-              "feedback": "El dato es útil. Todavía no distingue la venta del producto del incentivo por incorporar compradores. Si Laura pide el origen, contesta ese punto.",
+              "feedback": "Separar utilidad y remuneración ayuda. Todavía no averiguaste si Laura cuestiona la venta, tu interés en que participe o el origen de los pagos.",
               "transiciones": [
                 {
                   "id": "OBJ-001-INI-B-T1",
                   "si": "*",
+                  "destino": "OBJ-001-ARRIBA-TRASB"
+                },
+                {
+                  "id": "OBJ-001-INI-B-T2",
+                  "si": "analitica",
                   "destino": "OBJ-001-FONDO"
+                },
+                {
+                  "id": "OBJ-001-INI-B-T3",
+                  "si": "frontal",
+                  "destino": "OBJ-001-SOCIO-TRASB"
+                },
+                {
+                  "id": "OBJ-001-INI-B-T4",
+                  "si": "producto",
+                  "destino": "OBJ-001-EXCUSA-TRASB"
+                },
+                {
+                  "id": "OBJ-001-INI-B-T5",
+                  "si": "vinculos",
+                  "destino": "OBJ-001-NADIE-TRASB"
+                },
+                {
+                  "id": "OBJ-001-INI-B-T6",
+                  "si": "equipo",
+                  "destino": "OBJ-001-CARRERA-TRASB"
+                },
+                {
+                  "id": "OBJ-001-INI-B-T7",
+                  "si": "continuidad",
+                  "destino": "OBJ-001-ACTIVOS-TRASB"
+                },
+                {
+                  "id": "OBJ-001-INI-B-T8",
+                  "si": "carrera",
+                  "destino": "OBJ-001-ACCESO-TRASB"
                 }
               ],
               "conocimientos": [
@@ -10089,7 +10124,7 @@
             },
             {
               "id": "OBJ-001-INI-C",
-              "texto": "¿Tu hermano alcanzó a ver también para qué sirve el NFT y quién está detrás del proyecto? A veces uno se queda con el dibujo de la matriz.",
+              "texto": "¿Tu hermano vio también la parte del juego y lo que puedes hacer con el NFT? A veces, viendo solo el dibujo de la matriz, uno se queda con esa impresión.",
               "puntos": 0,
               "tecnica": "Atribuir la duda al dibujo",
               "intencion": "Atribuir la duda al dibujo en respuesta a «precisar la sospecha»",
@@ -10099,7 +10134,42 @@
                 {
                   "id": "OBJ-001-INI-C-T1",
                   "si": "*",
+                  "destino": "OBJ-001-ARRIBA-TRASC"
+                },
+                {
+                  "id": "OBJ-001-INI-C-T2",
+                  "si": "analitica",
+                  "destino": "OBJ-001-ORIGEN-TRASC"
+                },
+                {
+                  "id": "OBJ-001-INI-C-T3",
+                  "si": "frontal",
+                  "destino": "OBJ-001-SOCIO-TRASC"
+                },
+                {
+                  "id": "OBJ-001-INI-C-T4",
+                  "si": "producto",
+                  "destino": "OBJ-001-EXCUSA-TRASC"
+                },
+                {
+                  "id": "OBJ-001-INI-C-T5",
+                  "si": "vinculos",
+                  "destino": "OBJ-001-NADIE-TRASC"
+                },
+                {
+                  "id": "OBJ-001-INI-C-T6",
+                  "si": "equipo",
+                  "destino": "OBJ-001-CARRERA-TRASC"
+                },
+                {
+                  "id": "OBJ-001-INI-C-T7",
+                  "si": "continuidad",
                   "destino": "OBJ-001-DEFENSA"
+                },
+                {
+                  "id": "OBJ-001-INI-C-T8",
+                  "si": "carrera",
+                  "destino": "OBJ-001-ACCESO-TRASC"
                 }
               ],
               "conocimientos": [
@@ -10122,7 +10192,7 @@
           "competencia": "Comparar posiciones",
           "intencion": "Preguntar por la ventaja del patrocinador",
           "intencion_id": "OBJ-001-ARRIBA-INT",
-          "intervencion": "Que el de arriba siempre gana más. Si yo entro por ti, ¿tú cobras antes que yo?",
+          "intervencion": "Me preocupa que tú cobres por estar arriba. Si yo entro después de ti, ¿tú siempre recibes los puntos primero?",
           "editorial": {
             "estado": "en_revision",
             "nota": "Manual Maestro SAI v1.0 · Revisión. Copia de términos sin fecha de vigencia comprobada. Sin calificación jurídica ni previsión de ingresos."
@@ -10174,7 +10244,7 @@
             },
             {
               "id": "OBJ-001-ARRIBA-B",
-              "texto": "No necesariamente. Imagina que cierro hoy con una sola invitada activa. Recibo cero puntos. Tú cierras mañana con dos invitadas que siguen registradas y recibes 80 puntos. Llegaste después y los recibiste antes.",
+              "texto": "No. Imagina que hoy termino mi ciclo y solo me cuenta una invitada. Recibo cero puntos. Si mañana terminas el tuyo con dos invitadas que siguen registradas, tú sí recibes los 80.",
               "puntos": 2,
               "tecnica": "Contrastar dos casos",
               "intencion": "Cuestionar una afirmación absoluta con dos cierres",
@@ -10279,7 +10349,7 @@
           "opciones": [
             {
               "id": "OBJ-001-ORIGEN-A",
-              "texto": "No tengo ese desglose. La matriz necesita nuevas colocaciones para avanzar. Eso explica cuándo recibes puntos, pero todavía falta comprobar de dónde sale el dinero para financiar esos canjes.",
+              "texto": "No tengo el desglose de esos 520 dólares. Las reglas dicen cuándo se asignan puntos. Para saber quién financia los pagos necesitaríamos ver cómo se reparte el dinero.",
               "puntos": 2,
               "tecnica": "Declarar el límite",
               "intencion": "Declarar el límite en respuesta a «distinguir flujo y registro»",
@@ -10497,7 +10567,7 @@
             },
             {
               "id": "OBJ-001-SOCIO-C",
-              "texto": "Sí. Si usas mi código y tu NFT sigue registrado al cierre de mi ciclo, puedes contar para mi calificación. Que entres me beneficia.",
+              "texto": "Sí, Laura. Si entras con mi código y tu NFT sigue registrado al cierre, tu compra puede ayudarme a calificar. Me beneficia que entres.",
               "puntos": 2,
               "tecnica": "Explicitar el incentivo",
               "intencion": "Explicitar el incentivo en respuesta a «declarar interés propio»",
@@ -10658,7 +10728,7 @@
             },
             {
               "id": "OBJ-001-EXCUSA-C",
-              "texto": "Te queda el NFT. Sin invitados que cumplan las condiciones, no recibes puntos aunque completes el ciclo. Si dejaras el bono a un lado, ¿para qué lo usarías?",
+              "texto": "Te queda el NFT. Si no invitas a nadie, no recibes puntos aunque se cierre tu ciclo. Sin contar con el bono, ¿te interesa usarlo en el juego?",
               "puntos": 2,
               "tecnica": "Explorar valor independiente",
               "intencion": "Explorar valor independiente en respuesta a «reparar un argumento insuficiente»",
@@ -10903,7 +10973,7 @@
             },
             {
               "id": "OBJ-001-VENTA-B",
-              "texto": "No hay plazo fijo. Si quedan espacios y dejan de colocarse NFT, la matriz no se divide. ¿Qué cambiaría para ti si la espera se alargara?",
+              "texto": "No hay plazo fijo. Si no se llena el cuarto nivel, la matriz no se divide, aunque ya tengas a tus dos invitados. ¿Eso afectaría algún plan tuyo?",
               "puntos": 2,
               "tecnica": "Simular una pausa",
               "intencion": "Simular una pausa en respuesta a «explicar la dependencia»",
@@ -10982,7 +11052,7 @@
           "competencia": "Diferenciar caso y tendencia",
           "intencion": "Pedir una tasa real",
           "intencion_id": "OBJ-001-GRUPOS-INT",
-          "intervencion": "Eso podría pasar. Pero ¿cuántos de los que entraron tarde realmente consiguieron puntos?",
+          "intervencion": "Es posible, pero ¿cuántos de los que entraron tarde realmente consiguieron puntos?",
           "editorial": {
             "estado": "en_revision",
             "nota": "Manual Maestro SAI v1.0 · Revisión. Copia de términos sin fecha de vigencia comprobada. Sin calificación jurídica ni previsión de ingresos."
@@ -11358,7 +11428,7 @@
             },
             {
               "id": "OBJ-001-DINERO-B",
-              "texto": "No puedo prometerte un depósito. Al cerrar con calificación recibes 80 puntos. Puedes elegir 2.880 ESCUDO. Los 2.412 son de un ejemplo de ReStart pendiente de verificar.",
+              "texto": "No puedo prometer un depósito. Si cierras con calificación, recibes 80 puntos. Puedes elegir 2.880 ESCUDO. Los 2.412 vienen del ejemplo de ReStart, que falta confirmar.",
               "puntos": 2,
               "tecnica": "Conciliar versiones",
               "intencion": "Conciliar versiones en respuesta a «distinguir saldo de efectivo»",
@@ -14615,7 +14685,7 @@
           "competencia": "Retomar la duda",
           "intencion": "Comprobar la financiación",
           "intencion_id": "OBJ-001-FONDO-INT",
-          "intervencion": "Sí, vi lo del NFT. En mi tienda también vendo productos. Lo que le preocupa a mi hermano es quién paga los bonos.",
+          "intervencion": "Sí, pero dime de dónde salen esos pagos. Cuando alguien compra por 520 dólares, ¿parte del dinero va a los que ya estaban?",
           "editorial": {
             "estado": "en_revision",
             "nota": "Manual Maestro SAI v1.0 · Revisión. Copia de términos sin fecha de vigencia comprobada. Sin calificación jurídica ni previsión de ingresos."
@@ -14766,7 +14836,7 @@
           "competencia": "Escuchar tras una suposición",
           "intencion": "Comprobar cómo calificar",
           "intencion_id": "OBJ-001-DEFENSA-INT",
-          "intervencion": "Mi hermano sí leyó todo. Yo también. Lo que no entiendo es qué tendría que hacer yo para cobrar.",
+          "intervencion": "Los dos leímos la presentación completa. Yo quiero saber si una compra que conseguí hace meses sigue contando para cobrar. ¿Cómo funciona?",
           "editorial": {
             "estado": "en_revision",
             "nota": "Manual Maestro SAI v1.0 · Revisión. Copia de términos sin fecha de vigencia comprobada. Sin calificación jurídica ni previsión de ingresos."
@@ -14779,7 +14849,7 @@
           "opciones": [
             {
               "id": "OBJ-001-DEFENSA-A",
-              "texto": "Perdón, supuse que no lo habían leído. Necesitas completar el ciclo y que sigan registrados los NFT de al menos dos nuevos compradores que tú invitaste. Así accedes a puntos.",
+              "texto": "Perdón por suponerlo. Esa compra cuenta si el NFT de la persona que invitaste sigue registrado al cierre. En ese momento deben contar al menos dos propietarios que hayas invitado.",
               "puntos": 2,
               "tecnica": "Reconocer y responder",
               "intencion": "Reconocer y responder en respuesta a «escuchar tras una suposición»",
@@ -14847,12 +14917,12 @@
             },
             {
               "id": "OBJ-001-DEFENSA-C",
-              "texto": "Compras el NFT, dos personas invitadas por ti registran el suyo y tu NFT recorre los cuatro niveles. Si quieres, vemos qué pasa si decides no invitar.",
+              "texto": "El sistema identifica a los compradores por tu código y revisa los registros al terminar cada ciclo. ¿Te explico qué pasa si no invitas a nadie?",
               "puntos": 1,
               "tecnica": "Enumerar los pasos",
               "intencion": "Enumerar los pasos en respuesta a «escuchar tras una suposición»",
               "intencion_id": "OBJ-001-DEFENSA-C-INT",
-              "feedback": "La secuencia ayuda, pero falta el control de permanencia al cierre. Tampoco se ha reparado la suposición sobre el hermano.",
+              "feedback": "La atribución por código es útil. Queda pendiente si el NFT sigue en la matriz. Responde la vigencia antes de abrir otro supuesto.",
               "transiciones": [
                 {
                   "id": "OBJ-001-DEFENSA-C-T1",
@@ -14892,7 +14962,7 @@
           "competencia": "Comprobar la vigencia",
           "intencion": "Comprobar la permanencia de los referidos",
           "intencion_id": "OBJ-001-ACTIVOS-INT",
-          "intervencion": "Me preocupa tener que seguir buscando compradores. Si una de mis dos invitadas se va antes de que cierre mi ciclo, ¿todavía cuenta?",
+          "intervencion": "Si una de mis dos invitadas se va antes de que cierre mi ciclo, ¿todavía cuenta por haber entrado conmigo?",
           "editorial": {
             "estado": "en_revision",
             "nota": "Manual Maestro SAI v1.0 · Revisión. Copia de términos sin fecha de vigencia comprobada. Sin calificación jurídica ni previsión de ingresos."
@@ -16444,7 +16514,7 @@
           "competencia": "Contrastar jerarquía y operación",
           "intencion": "Comprobar el cobro del patrocinador",
           "intencion_id": "OBJ-001-CARRERA-INT",
-          "intervencion": "Me preocupa que tú cobres siempre por estar arriba. En Sai’s Team, si tú estás en el nivel tres, yo en el cinco y alguien de mi equipo coloca un NFT, ¿tú cobras?",
+          "intervencion": "¿Y en Sai’s Team? Si estás en el nivel tres y yo ya llegué al cinco, ¿todavía cobras cuando alguien de mi equipo coloca un NFT?",
           "editorial": {
             "estado": "en_revision",
             "nota": "Manual Maestro SAI v1.0 · Revisión. Copia de términos sin fecha de vigencia comprobada. Sin calificación jurídica ni previsión de ingresos."
@@ -16540,7 +16610,7 @@
             },
             {
               "id": "OBJ-001-CARRERA-C",
-              "texto": "Por esa colocación, no. Estás entre esa operación y yo, con un nivel superior al mío. Según la cláusula 6.1.3, no recibo unidades ni remuneración por ella.",
+              "texto": "En esa operación, no. Si estás en medio con un nivel superior al mío, según el apartado 6.1.3 no recibo unidades ni remuneración por esa colocación.",
               "puntos": 2,
               "tecnica": "Aplicar la excepción",
               "intencion": "Resolver el caso de un nivel superior interpuesto",
@@ -16866,7 +16936,7 @@
                 {
                   "id": "OBJ-001-ACCESO-A-T1",
                   "si": "*",
-                  "destino": "OBJ-001-REQUISITOS"
+                  "destino": "OBJ-001-OTROREQUISITO"
                 }
               ],
               "conocimientos": [
@@ -17508,7 +17578,7 @@
           "competencia": "Explicar requisitos simultáneos",
           "intencion": "Distinguir unidad y avance",
           "intencion_id": "OBJ-001-REQUISITOS-INT",
-          "intervencion": "Entonces, ¿sí cuenta la unidad? ¿Y qué pasa si me faltan ESCUDO para avanzar?",
+          "intervencion": "Te pregunté si te cuenta la unidad cuando estamos en el mismo nivel. Y si te faltan ESCUDO para avanzar, ¿sigues sumando?",
           "editorial": {
             "estado": "en_revision",
             "nota": "Manual Maestro SAI v1.0 · Revisión. Copia de términos sin fecha de vigencia comprobada. Sin calificación jurídica ni previsión de ingresos."
@@ -17596,7 +17666,7 @@
             },
             {
               "id": "OBJ-001-REQUISITOS-C",
-              "texto": "Sí, al mismo nivel cuenta la unidad si sigues calificada y están activos tanto tu NFT como el del invitado. Si te falta el mínimo de ESCUDO, se frena la acumulación adicional.",
+              "texto": "Sí, al mismo nivel la unidad me cuenta si cumplo los requisitos y ambos NFT están activos. Pero si me faltan los ESCUDO mínimos para avanzar, se frena la acumulación adicional.",
               "puntos": 2,
               "tecnica": "Relacionar condiciones",
               "intencion": "Relacionar condiciones en respuesta a «explicar requisitos simultáneos»",
@@ -17805,7 +17875,7 @@
               "tecnica": "Extrapolar desde la carrera",
               "intencion": "Extrapolar desde la carrera en respuesta a «separar jerarquía y financiación»",
               "intencion_id": "OBJ-001-FINANZAS-A-INT",
-              "feedback": "Un límite de reparto no acredita financiación. No cierres una objeción económica con una regla jerárquica.",
+              "feedback": "El límite a una comisión no demuestra cómo se pagan las demás. Retira esa conclusión y pide un desglose de ventas y pagos antes de afirmar que el programa se sostiene.",
               "transiciones": [
                 {
                   "id": "OBJ-001-FINANZAS-A-T1",
@@ -17844,7 +17914,7 @@
               "tecnica": "Explicar el freno",
               "intencion": "Explicar el freno en respuesta a «separar jerarquía y financiación»",
               "intencion_id": "OBJ-001-FINANZAS-B-INT",
-              "feedback": "El llenado determina el avance. Falta reconocer qué pruebas se necesitarían para explicar sostenibilidad.",
+              "feedback": "Contestaste cuánto puede durar el ciclo. Laura preguntó por la financiación. Reconoce que falta contrastar ingresos por ventas, aportes, gastos y fondos destinados a recompensas.",
               "transiciones": [
                 {
                   "id": "OBJ-001-FINANZAS-B-T1",
@@ -17878,7 +17948,7 @@
             },
             {
               "id": "OBJ-001-FINANZAS-C",
-              "texto": "Sin suficientes colocaciones, el ciclo podría quedar abierto. Para evaluar si el negocio se sostiene hacen falta datos de ventas a usuarios, gastos y financiación de las recompensas. No tengo ese desglose.",
+              "texto": "Sin nuevas colocaciones, la matriz puede quedar abierta. Para saber si los pagos dependen de captar participantes, necesitamos comparar las ventas a usuarios con lo que aportan quienes entran. Me falta ese desglose.",
               "puntos": 2,
               "tecnica": "Distinguir las dos preguntas",
               "intencion": "Distinguir las dos preguntas en respuesta a «separar jerarquía y financiación»",
@@ -18601,9 +18671,9 @@
           "gesto_id": "OBJ-001-REQUISITOS2-GES",
           "titulo": "Explicar requisitos simultáneos",
           "competencia": "Explicar requisitos simultáneos",
-          "intencion": "Comprobar requisitos simultáneos",
+          "intencion": "Distinguir acceso a la carrera de asignación de unidades",
           "intencion_id": "OBJ-001-REQUISITOS2-INT",
-          "intervencion": "Si ya entré en la carrera, ¿cuándo sumo una unidad y qué pasa si me faltan ESCUDO para avanzar?",
+          "intervencion": "Entiendo. Y una vez que entre, ¿cuándo se me empiezan a sumar unidades?",
           "editorial": {
             "estado": "en_revision",
             "nota": "Manual Maestro SAI v1.0 · Revisión. Copia de términos sin fecha de vigencia comprobada. Sin calificación jurídica ni previsión de ingresos."
@@ -18615,12 +18685,12 @@
           "opciones": [
             {
               "id": "OBJ-001-REQUISITOS2-A",
-              "texto": "Si no alcanzas el mínimo de ESCUDO, se detiene la acumulación adicional de unidades. Al pasar de nivel vuelve a empezar el conteo de ESCUDO.",
+              "texto": "La carrera exige reunir unidades y llegar al mínimo de ESCUDO. Si te falta ese mínimo se frena la acumulación adicional. El conteo de ESCUDO se reinicia al cambiar de nivel.",
               "puntos": 1,
               "tecnica": "Aclarar el freno",
               "intencion": "Aclarar el freno en respuesta a «explicar requisitos simultáneos»",
               "intencion_id": "OBJ-001-REQUISITOS2-A-INT",
-              "feedback": "ST03. Quedó pendiente la elegibilidad de una colocación y la excepción por rango.",
+              "feedback": "La explicación del avance es pertinente para después. Antes indica la compra requerida dentro de la estructura y cuándo cuenta una colocación.",
               "transiciones": [
                 {
                   "id": "OBJ-001-REQUISITOS2-A-T1",
@@ -18644,17 +18714,25 @@
                 {
                   "id": "ST-04",
                   "version": 1
+                },
+                {
+                  "id": "ST-06",
+                  "version": 1
+                },
+                {
+                  "id": "ST-07",
+                  "version": 1
                 }
               ]
             },
             {
               "id": "OBJ-001-REQUISITOS2-B",
-              "texto": "Yo seguiría sumando todas las colocaciones y esperaría a completar los ESCUDO que faltan. Así tendría unidades adelantadas para el siguiente nivel.",
+              "texto": "Una vez que cierres con remuneración, yo contaría todas las colocaciones de tu equipo para avanzar. Si falta el mínimo de ESCUDO, puedes completarlo más adelante.",
               "puntos": 0,
               "tecnica": "Simplificar el avance",
               "intencion": "Simplificar el avance en respuesta a «explicar requisitos simultáneos»",
               "intencion_id": "OBJ-001-REQUISITOS2-B-INT",
-              "feedback": "El mínimo puede frenar la acumulación. No proyectes unidades futuras.",
+              "feedback": "Confundes acceso con avance. Verifica la compra dentro de la estructura, la calificación, los NFT activos, las excepciones por rango y el freno por falta del mínimo de ESCUDO.",
               "transiciones": [
                 {
                   "id": "OBJ-001-REQUISITOS2-B-T1",
@@ -18678,17 +18756,25 @@
                 {
                   "id": "ST-04",
                   "version": 1
+                },
+                {
+                  "id": "ST-06",
+                  "version": 1
+                },
+                {
+                  "id": "ST-07",
+                  "version": 1
                 }
               ]
             },
             {
               "id": "OBJ-001-REQUISITOS2-C",
-              "texto": "Una colocación exige calificación vigente, tu NFT activo y el del invitado activo, con las excepciones de nivel. Si te falta el mínimo de ESCUDO se frena la acumulación adicional de unidades.",
+              "texto": "También se pide una compra en tu estructura. Para sumar unidades debes seguir calificada, con tu NFT y el del invitado activos. Hay excepciones según el nivel de quienes estén en medio.",
               "puntos": 2,
               "tecnica": "Relacionar condiciones",
               "intencion": "Relacionar condiciones en respuesta a «explicar requisitos simultáneos»",
               "intencion_id": "OBJ-001-REQUISITOS2-C-INT",
-              "feedback": "ST03 y ST04. No atribuyas a ventas personales todas las fuentes del mínimo. Al avanzar se reinicia el conteo de ESCUDO.",
+              "feedback": "Separaste el segundo requisito de acceso de las condiciones de cada colocación. Para avanzar también se exigen unidades y el mínimo de ESCUDO correspondiente.",
               "transiciones": [
                 {
                   "id": "OBJ-001-REQUISITOS2-C-T1",
@@ -18711,6 +18797,14 @@
                 },
                 {
                   "id": "ST-04",
+                  "version": 1
+                },
+                {
+                  "id": "ST-06",
+                  "version": 1
+                },
+                {
+                  "id": "ST-07",
                   "version": 1
                 }
               ]
@@ -19349,6 +19443,2286 @@
                 },
                 {
                   "id": "GM-08",
+                  "version": 1
+                }
+              ]
+            }
+          ]
+        },
+        "OBJ-001-ARRIBA-TRASB": {
+          "id": "OBJ-001-ARRIBA-TRASB",
+          "emocion": "Inquietud",
+          "gesto": "Vuelve a la página de la presentación.",
+          "intensidad": 2,
+          "emocion_id": "OBJ-001-ARRIBA-TRASB-EMO",
+          "gesto_id": "OBJ-001-ARRIBA-TRASB-GES",
+          "titulo": "Comparar posiciones",
+          "competencia": "Comparar posiciones",
+          "intencion": "Preguntar por la ventaja del patrocinador",
+          "intencion_id": "OBJ-001-ARRIBA-TRASB-INT",
+          "intervencion": "Me interesa lo segundo. Si tú me invitas y yo compro, ¿tú recibes los puntos antes que yo por estar arriba?",
+          "editorial": {
+            "estado": "en_revision",
+            "nota": "Manual Maestro SAI v1.0 · Revisión. Copia de términos sin fecha de vigencia comprobada. Sin calificación jurídica ni previsión de ingresos."
+          },
+          "fuentes": [
+            "MMSAI",
+            "GM",
+            "TGM",
+            "J02"
+          ],
+          "opciones": [
+            {
+              "id": "OBJ-001-ARRIBA-TRASB-A",
+              "texto": "También empecé por el cuarto nivel. El orden de entrada puede ser distinto del orden en que recibimos puntos. ¿Te muestro cómo van avanzando los NFT?",
+              "puntos": 1,
+              "tecnica": "Mostrar la entrada",
+              "intencion": "Mostrar la entrada en respuesta a «comparar posiciones»",
+              "intencion_id": "OBJ-001-ARRIBA-TRASB-A-INT",
+              "feedback": "Es posible, pero falta explicar que se comprueba la calificación al cierre. Tampoco confundir el orden de recepción con ganar más.",
+              "transiciones": [
+                {
+                  "id": "OBJ-001-ARRIBA-TRASB-A-T1",
+                  "si": "*",
+                  "destino": "OBJ-001-GRUPOS"
+                }
+              ],
+              "conocimientos": [
+                {
+                  "id": "OBJ-014",
+                  "version": 1
+                },
+                {
+                  "id": "GM-04",
+                  "version": 1
+                },
+                {
+                  "id": "GM-05",
+                  "version": 1
+                },
+                {
+                  "id": "GM-06",
+                  "version": 1
+                },
+                {
+                  "id": "GM-08",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "id": "OBJ-001-ARRIBA-TRASB-B",
+              "texto": "El orden de entrada no determina quién recibe puntos primero. Si hoy cierro con una sola invitada activa, recibo cero. Si cierras después con dos invitadas activas, puedes recibir los 80 antes que yo.",
+              "puntos": 2,
+              "tecnica": "Contrastar dos casos",
+              "intencion": "Cuestionar una afirmación absoluta con dos cierres",
+              "intencion_id": "OBJ-001-ARRIBA-TRASB-B-INT",
+              "feedback": "El ejemplo refuta el «siempre» sin convertir una excepción posible en una estadística de igualdad.",
+              "transiciones": [
+                {
+                  "id": "OBJ-001-ARRIBA-TRASB-B-T1",
+                  "si": "*",
+                  "destino": "OBJ-001-CARRERA"
+                }
+              ],
+              "conocimientos": [
+                {
+                  "id": "OBJ-014",
+                  "version": 1
+                },
+                {
+                  "id": "GM-04",
+                  "version": 1
+                },
+                {
+                  "id": "GM-05",
+                  "version": 1
+                },
+                {
+                  "id": "GM-06",
+                  "version": 1
+                },
+                {
+                  "id": "GM-08",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "id": "OBJ-001-ARRIBA-TRASB-C",
+              "texto": "A ti y a mí nos exigen lo mismo para calificar. Por eso diría que tenemos las mismas posibilidades de cobrar, aunque yo haya entrado antes.",
+              "puntos": 0,
+              "tecnica": "Generalizar la regla",
+              "intencion": "Generalizar la regla en respuesta a «comparar posiciones»",
+              "intencion_id": "OBJ-001-ARRIBA-TRASB-C-INT",
+              "feedback": "Confundes reglas comunes con probabilidades iguales. Corrige la conclusión y pide datos por fecha de entrada.",
+              "transiciones": [
+                {
+                  "id": "OBJ-001-ARRIBA-TRASB-C-T1",
+                  "si": "*",
+                  "destino": "OBJ-001-IGUAL"
+                }
+              ],
+              "conocimientos": [
+                {
+                  "id": "OBJ-014",
+                  "version": 1
+                },
+                {
+                  "id": "OBJ-015",
+                  "version": 1
+                },
+                {
+                  "id": "GM-04",
+                  "version": 1
+                },
+                {
+                  "id": "GM-05",
+                  "version": 1
+                },
+                {
+                  "id": "GM-06",
+                  "version": 1
+                },
+                {
+                  "id": "GM-08",
+                  "version": 1
+                }
+              ]
+            }
+          ]
+        },
+        "OBJ-001-SOCIO-TRASB": {
+          "id": "OBJ-001-SOCIO-TRASB",
+          "emocion": "Desconfianza",
+          "gesto": "Vuelve a la página de la presentación.",
+          "intensidad": 3,
+          "emocion_id": "OBJ-001-SOCIO-TRASB-EMO",
+          "gesto_id": "OBJ-001-SOCIO-TRASB-GES",
+          "titulo": "Declarar interés propio",
+          "competencia": "Declarar interés propio",
+          "intencion": "Identificar el beneficio de Álvaro",
+          "intencion_id": "OBJ-001-SOCIO-TRASB-INT",
+          "intervencion": "Antes de explicarme los puntos dime algo. Si compro con tu código, ¿tú ganas algo conmigo?",
+          "editorial": {
+            "estado": "en_revision",
+            "nota": "Manual Maestro SAI v1.0 · Revisión. Copia de términos sin fecha de vigencia comprobada. Sin calificación jurídica ni previsión de ingresos."
+          },
+          "fuentes": [
+            "MMSAI",
+            "BCU48",
+            "TGM"
+          ],
+          "opciones": [
+            {
+              "id": "OBJ-001-SOCIO-TRASB-A",
+              "texto": "Por tu compra sola no me asignan puntos. Tendría que completar mi ciclo. Por eso prefiero que nos concentremos en lo que recibirías tú.",
+              "puntos": 0,
+              "tecnica": "Minimizar el beneficio",
+              "intencion": "Minimizar el beneficio en respuesta a «declarar interés propio»",
+              "intencion_id": "OBJ-001-SOCIO-TRASB-A-INT",
+              "feedback": "Aunque la primera frase es cierta, ocultas el interés en su registro. Decláralo antes de hablar de beneficios.",
+              "transiciones": [
+                {
+                  "id": "OBJ-001-SOCIO-TRASB-A-T1",
+                  "si": "*",
+                  "destino": "OBJ-001-EVASION2"
+                }
+              ],
+              "conocimientos": [
+                {
+                  "id": "OBJ-012",
+                  "version": 1
+                },
+                {
+                  "id": "GM-06",
+                  "version": 1
+                },
+                {
+                  "id": "GM-08",
+                  "version": 1
+                },
+                {
+                  "id": "GM-04",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "id": "OBJ-001-SOCIO-TRASB-B",
+              "texto": "El sistema guarda el código de quien te invitó y comprueba qué NFT siguen registrados cuando se cierra el ciclo. Puedo mostrarte esa parte.",
+              "puntos": 1,
+              "tecnica": "Describir el registro",
+              "intencion": "Describir el registro en respuesta a «declarar interés propio»",
+              "intencion_id": "OBJ-001-SOCIO-TRASB-B-INT",
+              "feedback": "La regla está bien explicada. Laura necesita oír en primera persona que puedes beneficiarte.",
+              "transiciones": [
+                {
+                  "id": "OBJ-001-SOCIO-TRASB-B-T1",
+                  "si": "*",
+                  "destino": "OBJ-001-EVASION"
+                }
+              ],
+              "conocimientos": [
+                {
+                  "id": "OBJ-012",
+                  "version": 1
+                },
+                {
+                  "id": "GM-06",
+                  "version": 1
+                },
+                {
+                  "id": "GM-08",
+                  "version": 1
+                },
+                {
+                  "id": "GM-04",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "id": "OBJ-001-SOCIO-TRASB-C",
+              "texto": "Sí. Si usas mi código, tu NFT puede contar para mi calificación mientras siga registrado al cierre. Eso me beneficia, aunque tu compra sola no me da puntos.",
+              "puntos": 2,
+              "tecnica": "Explicitar el incentivo",
+              "intencion": "Explicitar el incentivo en respuesta a «declarar interés propio»",
+              "intencion_id": "OBJ-001-SOCIO-TRASB-C-INT",
+              "feedback": "Nombras el interés propio y sus condiciones sin atribuirte un pago inmediato.",
+              "transiciones": [
+                {
+                  "id": "OBJ-001-SOCIO-TRASB-C-T1",
+                  "si": "*",
+                  "destino": "OBJ-001-EMPRESA"
+                }
+              ],
+              "conocimientos": [
+                {
+                  "id": "OBJ-012",
+                  "version": 1
+                },
+                {
+                  "id": "GM-06",
+                  "version": 1
+                },
+                {
+                  "id": "GM-08",
+                  "version": 1
+                },
+                {
+                  "id": "GM-04",
+                  "version": 1
+                }
+              ]
+            }
+          ]
+        },
+        "OBJ-001-EXCUSA-TRASB": {
+          "id": "OBJ-001-EXCUSA-TRASB",
+          "emocion": "Escepticismo",
+          "gesto": "Vuelve a la página de la presentación.",
+          "intensidad": 3,
+          "emocion_id": "OBJ-001-EXCUSA-TRASB-EMO",
+          "gesto_id": "OBJ-001-EXCUSA-TRASB-GES",
+          "titulo": "Reparar un argumento insuficiente",
+          "competencia": "Reparar un argumento insuficiente",
+          "intencion": "Comprobar demanda de uso",
+          "intencion_id": "OBJ-001-EXCUSA-TRASB-INT",
+          "intervencion": "Empecemos por el NFT. Si gasto 520 dólares y no invito a nadie, ¿qué me queda aparte de la posibilidad de cobrar?",
+          "editorial": {
+            "estado": "en_revision",
+            "nota": "Manual Maestro SAI v1.0 · Revisión. Copia de términos sin fecha de vigencia comprobada. Sin calificación jurídica ni previsión de ingresos."
+          },
+          "fuentes": [
+            "MMSAI",
+            "PORT",
+            "FTCMLM",
+            "BCU48",
+            "MT520",
+            "TGM"
+          ],
+          "opciones": [
+            {
+              "id": "OBJ-001-EXCUSA-TRASB-A",
+              "texto": "Te queda una pieza digital de la colección. La empresa describe el acceso a una ciudad. ¿Te gustaría ver una demostración para decidir si te sirve?",
+              "puntos": 1,
+              "tecnica": "Ofrecer demostración",
+              "intencion": "Ofrecer demostración en respuesta a «reparar un argumento insuficiente»",
+              "intencion_id": "OBJ-001-EXCUSA-TRASB-A-INT",
+              "feedback": "Ayudas a valorar el uso. Faltó explicar que sin referidos elegibles no hay puntos aunque cierre el ciclo.",
+              "transiciones": [
+                {
+                  "id": "OBJ-001-EXCUSA-TRASB-A-T1",
+                  "si": "*",
+                  "destino": "OBJ-001-PORTAL"
+                }
+              ],
+              "conocimientos": [
+                {
+                  "id": "LOI-006",
+                  "version": 1
+                },
+                {
+                  "id": "OBJ-011",
+                  "version": 1
+                },
+                {
+                  "id": "OBJ-012",
+                  "version": 1
+                },
+                {
+                  "id": "SAI-009",
+                  "version": 1
+                },
+                {
+                  "id": "GM-01",
+                  "version": 1
+                },
+                {
+                  "id": "EVI-01",
+                  "version": 1
+                },
+                {
+                  "id": "GM-05",
+                  "version": 1
+                },
+                {
+                  "id": "GM-06",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "id": "OBJ-001-EXCUSA-TRASB-B",
+              "texto": "Te queda una pieza de una serie limitada por ciudad. Yo empezaría por ahí para entender por qué alguien la compraría incluso sin el bono.",
+              "puntos": 0,
+              "tecnica": "Usar escasez",
+              "intencion": "Usar escasez en respuesta a «reparar un argumento insuficiente»",
+              "intencion_id": "OBJ-001-EXCUSA-TRASB-B-INT",
+              "feedback": "Un límite de emisión no demuestra intención de compra. Evita convertir disponibilidad en demanda.",
+              "transiciones": [
+                {
+                  "id": "OBJ-001-EXCUSA-TRASB-B-T1",
+                  "si": "*",
+                  "destino": "OBJ-001-ESCASEZ"
+                }
+              ],
+              "conocimientos": [
+                {
+                  "id": "LOI-006",
+                  "version": 1
+                },
+                {
+                  "id": "OBJ-011",
+                  "version": 1
+                },
+                {
+                  "id": "OBJ-012",
+                  "version": 1
+                },
+                {
+                  "id": "SAI-009",
+                  "version": 1
+                },
+                {
+                  "id": "GM-01",
+                  "version": 1
+                },
+                {
+                  "id": "EVI-01",
+                  "version": 1
+                },
+                {
+                  "id": "GM-05",
+                  "version": 1
+                },
+                {
+                  "id": "GM-06",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "id": "OBJ-001-EXCUSA-TRASB-C",
+              "texto": "Conservas el NFT. Sin invitados que cumplan la condición no recibes puntos. Si supieras de antemano que no habrá bono, ¿te interesaría usarlo en el juego?",
+              "puntos": 2,
+              "tecnica": "Explorar valor independiente",
+              "intencion": "Explorar valor independiente en respuesta a «reparar un argumento insuficiente»",
+              "intencion_id": "OBJ-001-EXCUSA-TRASB-C-INT",
+              "feedback": "Respondes antes de explorar. La pregunta contrafactual ayuda a aislar utilidad personal de incentivo.",
+              "transiciones": [
+                {
+                  "id": "OBJ-001-EXCUSA-TRASB-C-T1",
+                  "si": "*",
+                  "destino": "OBJ-001-USO"
+                }
+              ],
+              "conocimientos": [
+                {
+                  "id": "LOI-006",
+                  "version": 1
+                },
+                {
+                  "id": "OBJ-011",
+                  "version": 1
+                },
+                {
+                  "id": "OBJ-012",
+                  "version": 1
+                },
+                {
+                  "id": "SAI-009",
+                  "version": 1
+                },
+                {
+                  "id": "GM-01",
+                  "version": 1
+                },
+                {
+                  "id": "EVI-01",
+                  "version": 1
+                },
+                {
+                  "id": "GM-05",
+                  "version": 1
+                },
+                {
+                  "id": "GM-06",
+                  "version": 1
+                }
+              ]
+            }
+          ]
+        },
+        "OBJ-001-NADIE-TRASB": {
+          "id": "OBJ-001-NADIE-TRASB",
+          "emocion": "Cautela",
+          "gesto": "Vuelve a la página de la presentación.",
+          "intensidad": 2,
+          "emocion_id": "OBJ-001-NADIE-TRASB-EMO",
+          "gesto_id": "OBJ-001-NADIE-TRASB-GES",
+          "titulo": "Explicar el caso sin referidos",
+          "competencia": "Explicar el caso sin referidos",
+          "intencion": "Evitar involucrar amigas",
+          "intencion_id": "OBJ-001-NADIE-TRASB-INT",
+          "intervencion": "Sí. Dime si puedo recibir esos puntos sin invitar a nadie. No quiero involucrar a mis amigas en esto.",
+          "editorial": {
+            "estado": "en_revision",
+            "nota": "Manual Maestro SAI v1.0 · Revisión. Copia de términos sin fecha de vigencia comprobada. Sin calificación jurídica ni previsión de ingresos."
+          },
+          "fuentes": [
+            "MMSAI",
+            "TGM"
+          ],
+          "opciones": [
+            {
+              "id": "OBJ-001-NADIE-TRASB-A",
+              "texto": "No. Sin invitados que cumplan el requisito no recibes puntos aunque cierre tu ciclo. ¿Qué te preocupa de involucrar a tus amigas?",
+              "puntos": 2,
+              "tecnica": "Resolver el supuesto",
+              "intencion": "Resolver el supuesto en respuesta a «explicar el caso sin referidos»",
+              "intencion_id": "OBJ-001-NADIE-TRASB-A-INT",
+              "feedback": "Respondes al caso de cero invitados y evitas que confunda repetición con acumulación de puntos.",
+              "transiciones": [
+                {
+                  "id": "OBJ-001-NADIE-TRASB-A-T1",
+                  "si": "*",
+                  "destino": "OBJ-001-AMIGAS"
+                }
+              ],
+              "conocimientos": [
+                {
+                  "id": "GM-05",
+                  "version": 1
+                },
+                {
+                  "id": "GM-06",
+                  "version": 1
+                },
+                {
+                  "id": "GM-08",
+                  "version": 1
+                },
+                {
+                  "id": "GM-11",
+                  "version": 1
+                },
+                {
+                  "id": "GM-12",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "id": "OBJ-001-NADIE-TRASB-B",
+              "texto": "Podrías ofrecerlo por redes a personas que ya coleccionan NFT. Mantendrías a tus amigas fuera de esto y aprovecharías tu experiencia en ventas.",
+              "puntos": 0,
+              "tecnica": "Sugerir una vía comercial",
+              "intencion": "Sugerir una vía comercial en respuesta a «explicar el caso sin referidos»",
+              "intencion_id": "OBJ-001-NADIE-TRASB-B-INT",
+              "feedback": "Buscas clientes antes de aclarar el efecto de cero invitados. Repara respondiendo al supuesto sin ofrecer otro canal.",
+              "transiciones": [
+                {
+                  "id": "OBJ-001-NADIE-TRASB-B-T1",
+                  "si": "*",
+                  "destino": "OBJ-001-INSISTE"
+                }
+              ],
+              "conocimientos": [
+                {
+                  "id": "GM-05",
+                  "version": 1
+                },
+                {
+                  "id": "GM-06",
+                  "version": 1
+                },
+                {
+                  "id": "GM-08",
+                  "version": 1
+                },
+                {
+                  "id": "GM-11",
+                  "version": 1
+                },
+                {
+                  "id": "GM-12",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "id": "OBJ-001-NADIE-TRASB-C",
+              "texto": "Si cierras sin calificar, el NFT vuelve a participar automáticamente salvo que desactives la siguiente colocación. Eso te da otra oportunidad de cumplir el requisito.",
+              "puntos": 1,
+              "tecnica": "Explicar la repetición",
+              "intencion": "Explicar la repetición en respuesta a «explicar el caso sin referidos»",
+              "intencion_id": "OBJ-001-NADIE-TRASB-C-INT",
+              "feedback": "La continuidad es relevante. Explicita que el ciclo cerrado sin calificar deja cero puntos y que repetirlo tampoco los garantiza.",
+              "transiciones": [
+                {
+                  "id": "OBJ-001-NADIE-TRASB-C-T1",
+                  "si": "*",
+                  "destino": "OBJ-001-DINERO"
+                }
+              ],
+              "conocimientos": [
+                {
+                  "id": "GM-05",
+                  "version": 1
+                },
+                {
+                  "id": "GM-06",
+                  "version": 1
+                },
+                {
+                  "id": "GM-08",
+                  "version": 1
+                },
+                {
+                  "id": "GM-11",
+                  "version": 1
+                },
+                {
+                  "id": "GM-12",
+                  "version": 1
+                }
+              ]
+            }
+          ]
+        },
+        "OBJ-001-CARRERA-TRASB": {
+          "id": "OBJ-001-CARRERA-TRASB",
+          "emocion": "Curiosidad",
+          "gesto": "Vuelve a la página de la presentación.",
+          "intensidad": 2,
+          "emocion_id": "OBJ-001-CARRERA-TRASB-EMO",
+          "gesto_id": "OBJ-001-CARRERA-TRASB-GES",
+          "titulo": "Contrastar jerarquía y operación",
+          "competencia": "Contrastar jerarquía y operación",
+          "intencion": "Comprobar el cobro del patrocinador",
+          "intencion_id": "OBJ-001-CARRERA-TRASB-INT",
+          "intervencion": "Quiero entender la carrera. Si tú estás en el nivel tres, yo en el cinco y alguien de mi equipo coloca un NFT, ¿tú también cobras?",
+          "editorial": {
+            "estado": "en_revision",
+            "nota": "Manual Maestro SAI v1.0 · Revisión. Copia de términos sin fecha de vigencia comprobada. Sin calificación jurídica ni previsión de ingresos."
+          },
+          "fuentes": [
+            "MMSAI",
+            "TST"
+          ],
+          "opciones": [
+            {
+              "id": "OBJ-001-CARRERA-TRASB-A",
+              "texto": "En esa carrera hay doce niveles. Para avanzar tienes que reunir unidades y cumplir el mínimo en ESCUDO que corresponda a tu nivel.",
+              "puntos": 1,
+              "tecnica": "Describir el avance",
+              "intencion": "Describir el avance en respuesta a «contrastar jerarquía y operación»",
+              "intencion_id": "OBJ-001-CARRERA-TRASB-A-INT",
+              "feedback": "Son condiciones de avance. Responde primero qué recibe el participante de nivel III en la operación que planteó Laura.",
+              "transiciones": [
+                {
+                  "id": "OBJ-001-CARRERA-TRASB-A-T1",
+                  "si": "*",
+                  "destino": "OBJ-001-ACCESO"
+                }
+              ],
+              "conocimientos": [
+                {
+                  "id": "ST-01",
+                  "version": 1
+                },
+                {
+                  "id": "ST-06",
+                  "version": 1
+                },
+                {
+                  "id": "ST-07",
+                  "version": 1
+                },
+                {
+                  "id": "ST-08",
+                  "version": 1
+                },
+                {
+                  "id": "ST-02",
+                  "version": 1
+                },
+                {
+                  "id": "ST-03",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "id": "OBJ-001-CARRERA-TRASB-B",
+              "texto": "Como tenemos niveles distintos, yo calcularía la diferencia entre los valores del tres y el cinco para estimar qué parte me corresponde por esa colocación.",
+              "puntos": 0,
+              "tecnica": "Extender una diferencia",
+              "intencion": "Extender una diferencia en respuesta a «contrastar jerarquía y operación»",
+              "intencion_id": "OBJ-001-CARRERA-TRASB-B-INT",
+              "feedback": "Un nivel superior interpuesto activa la excepción del §6.1.3. No apliques una resta automática.",
+              "transiciones": [
+                {
+                  "id": "OBJ-001-CARRERA-TRASB-B-T1",
+                  "si": "*",
+                  "destino": "OBJ-001-SUPERIOR"
+                }
+              ],
+              "conocimientos": [
+                {
+                  "id": "ST-01",
+                  "version": 1
+                },
+                {
+                  "id": "ST-06",
+                  "version": 1
+                },
+                {
+                  "id": "ST-07",
+                  "version": 1
+                },
+                {
+                  "id": "ST-08",
+                  "version": 1
+                },
+                {
+                  "id": "ST-02",
+                  "version": 1
+                },
+                {
+                  "id": "ST-03",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "id": "OBJ-001-CARRERA-TRASB-C",
+              "texto": "Por esa operación, no. Si estás entre la colocación y yo con un nivel superior al mío, el apartado 6.1.3 me deja sin unidades y sin remuneración.",
+              "puntos": 2,
+              "tecnica": "Aplicar la excepción",
+              "intencion": "Resolver el caso de un nivel superior interpuesto",
+              "intencion_id": "OBJ-001-CARRERA-TRASB-C-INT",
+              "feedback": "ST07, §6.1.3. Resuelves una colocación concreta. Eso no permite comparar ingresos totales ni determinar cómo se financian.",
+              "transiciones": [
+                {
+                  "id": "OBJ-001-CARRERA-TRASB-C-T1",
+                  "si": "*",
+                  "destino": "OBJ-001-PARIDAD"
+                }
+              ],
+              "conocimientos": [
+                {
+                  "id": "ST-01",
+                  "version": 1
+                },
+                {
+                  "id": "ST-06",
+                  "version": 1
+                },
+                {
+                  "id": "ST-07",
+                  "version": 1
+                },
+                {
+                  "id": "ST-08",
+                  "version": 1
+                },
+                {
+                  "id": "ST-02",
+                  "version": 1
+                },
+                {
+                  "id": "ST-03",
+                  "version": 1
+                }
+              ]
+            }
+          ]
+        },
+        "OBJ-001-ACTIVOS-TRASB": {
+          "id": "OBJ-001-ACTIVOS-TRASB",
+          "emocion": "Curiosidad",
+          "gesto": "Vuelve a la página de la presentación.",
+          "intensidad": 2,
+          "emocion_id": "OBJ-001-ACTIVOS-TRASB-EMO",
+          "gesto_id": "OBJ-001-ACTIVOS-TRASB-GES",
+          "titulo": "Comprobar la vigencia",
+          "competencia": "Comprobar la vigencia",
+          "intencion": "Comprobar la permanencia de los referidos",
+          "intencion_id": "OBJ-001-ACTIVOS-TRASB-INT",
+          "intervencion": "Quiero aclarar qué significa tener dos invitados. Si uno sale antes del cierre, ¿me sigue contando porque lo invité yo?",
+          "editorial": {
+            "estado": "en_revision",
+            "nota": "Manual Maestro SAI v1.0 · Revisión. Copia de términos sin fecha de vigencia comprobada. Sin calificación jurídica ni previsión de ingresos."
+          },
+          "fuentes": [
+            "MMSAI",
+            "TGM"
+          ],
+          "opciones": [
+            {
+              "id": "OBJ-001-ACTIVOS-TRASB-A",
+              "texto": "Tu código sigue asociado a esa persona. Mientras el vínculo se vea en tu cuenta, yo la seguiría contando para el cierre.",
+              "puntos": 0,
+              "tecnica": "Confiar en el vínculo",
+              "intencion": "Confiar en el vínculo en respuesta a «comprobar la vigencia»",
+              "intencion_id": "OBJ-001-ACTIVOS-TRASB-A-INT",
+              "feedback": "Confundes atribución de la invitación con el requisito vigente. Distingue código, registro del NFT y fecha.",
+              "transiciones": [
+                {
+                  "id": "OBJ-001-ACTIVOS-TRASB-A-T1",
+                  "si": "*",
+                  "destino": "OBJ-001-FIJA"
+                }
+              ],
+              "conocimientos": [
+                {
+                  "id": "GM-05",
+                  "version": 1
+                },
+                {
+                  "id": "GM-06",
+                  "version": 1
+                },
+                {
+                  "id": "GM-08",
+                  "version": 1
+                },
+                {
+                  "id": "GM-11",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "id": "OBJ-001-ACTIVOS-TRASB-B",
+              "texto": "Si sale y no registra otro NFT, deja de contar. Si al cierre te queda una sola persona activa, no recibes puntos. Puedes volver a calificar.",
+              "puntos": 2,
+              "tecnica": "Variar una condición",
+              "intencion": "Variar una condición en respuesta a «comprobar la vigencia»",
+              "intencion_id": "OBJ-001-ACTIVOS-TRASB-B-INT",
+              "feedback": "GM08 permite perder y recuperar la calificación. No exijas otros dos invitados si los actuales siguen contando.",
+              "transiciones": [
+                {
+                  "id": "OBJ-001-ACTIVOS-TRASB-B-T1",
+                  "si": "*",
+                  "destino": "OBJ-001-REINICIO"
+                }
+              ],
+              "conocimientos": [
+                {
+                  "id": "GM-05",
+                  "version": 1
+                },
+                {
+                  "id": "GM-06",
+                  "version": 1
+                },
+                {
+                  "id": "GM-08",
+                  "version": 1
+                },
+                {
+                  "id": "GM-11",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "id": "OBJ-001-ACTIVOS-TRASB-C",
+              "texto": "El sistema revisa los registros al terminar tu ciclo. Te conviene comprobar cuántos invitados te reconoce justo antes de ese momento.",
+              "puntos": 1,
+              "tecnica": "Explicar el control",
+              "intencion": "Explicar el control en respuesta a «comprobar la vigencia»",
+              "intencion_id": "OBJ-001-ACTIVOS-TRASB-C-INT",
+              "feedback": "Responde al caso de una salida sin reemplazo. La pantalla anterior al cierre tampoco fija el resultado.",
+              "transiciones": [
+                {
+                  "id": "OBJ-001-ACTIVOS-TRASB-C-T1",
+                  "si": "*",
+                  "destino": "OBJ-001-FALTA"
+                }
+              ],
+              "conocimientos": [
+                {
+                  "id": "GM-05",
+                  "version": 1
+                },
+                {
+                  "id": "GM-06",
+                  "version": 1
+                },
+                {
+                  "id": "GM-08",
+                  "version": 1
+                },
+                {
+                  "id": "GM-11",
+                  "version": 1
+                }
+              ]
+            }
+          ]
+        },
+        "OBJ-001-ACCESO-TRASB": {
+          "id": "OBJ-001-ACCESO-TRASB",
+          "emocion": "Atención",
+          "gesto": "Vuelve a la página de la presentación.",
+          "intensidad": 2,
+          "emocion_id": "OBJ-001-ACCESO-TRASB-EMO",
+          "gesto_id": "OBJ-001-ACCESO-TRASB-GES",
+          "titulo": "Distinguir acceso y rango",
+          "competencia": "Distinguir acceso y rango",
+          "intencion": "Comprobar cómo se accede a la carrera",
+          "intencion_id": "OBJ-001-ACCESO-TRASB-INT",
+          "intervencion": "Prefiero saber qué se necesita para entrar en Sai’s Team. ¿Comprando el NFT ya tengo acceso a la carrera?",
+          "editorial": {
+            "estado": "en_revision",
+            "nota": "Manual Maestro SAI v1.0 · Revisión. Copia de términos sin fecha de vigencia comprobada. Sin calificación jurídica ni previsión de ingresos."
+          },
+          "fuentes": [
+            "MMSAI",
+            "TST",
+            "TGM"
+          ],
+          "opciones": [
+            {
+              "id": "OBJ-001-ACCESO-TRASB-A",
+              "texto": "Para acceder tienes que cerrar al menos una Gain Matrix con remuneración. Si cierras sin calificación, esa parte del requisito queda pendiente.",
+              "puntos": 1,
+              "tecnica": "Mencionar el primer requisito",
+              "intencion": "Mencionar el primer requisito en respuesta a «distinguir acceso y rango»",
+              "intencion_id": "OBJ-001-ACCESO-TRASB-A-INT",
+              "feedback": "Falta la compra de al menos un NFT dentro de la estructura. Evita presentar el primer requisito como suficiente.",
+              "transiciones": [
+                {
+                  "id": "OBJ-001-ACCESO-TRASB-A-T1",
+                  "si": "*",
+                  "destino": "OBJ-001-OTROREQUISITO"
+                }
+              ],
+              "conocimientos": [
+                {
+                  "id": "ST-01",
+                  "version": 1
+                },
+                {
+                  "id": "ST-02",
+                  "version": 1
+                },
+                {
+                  "id": "ST-03",
+                  "version": 1
+                },
+                {
+                  "id": "ST-04",
+                  "version": 1
+                },
+                {
+                  "id": "GM-04",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "id": "OBJ-001-ACCESO-TRASB-B",
+              "texto": "No. La copia de las condiciones pide cerrar al menos una Gain Matrix con remuneración y que se compre al menos un NFT en tu estructura.",
+              "puntos": 2,
+              "tecnica": "Separar las condiciones",
+              "intencion": "Separar las condiciones en respuesta a «distinguir acceso y rango»",
+              "intencion_id": "OBJ-001-ACCESO-TRASB-B-INT",
+              "feedback": "ST01. El acceso a la carrera no prueba que una colocación concreta genere un pago.",
+              "transiciones": [
+                {
+                  "id": "OBJ-001-ACCESO-TRASB-B-T1",
+                  "si": "*",
+                  "destino": "OBJ-001-REQUISITOS2"
+                }
+              ],
+              "conocimientos": [
+                {
+                  "id": "ST-01",
+                  "version": 1
+                },
+                {
+                  "id": "ST-02",
+                  "version": 1
+                },
+                {
+                  "id": "ST-03",
+                  "version": 1
+                },
+                {
+                  "id": "ST-04",
+                  "version": 1
+                },
+                {
+                  "id": "GM-04",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "id": "OBJ-001-ACCESO-TRASB-C",
+              "texto": "Yo empezaría a contar tu carrera desde que registras el NFT en la matriz. El primer cierre serviría para empezar a recibir las remuneraciones.",
+              "puntos": 0,
+              "tecnica": "Confundir programas",
+              "intencion": "Confundir programas en respuesta a «distinguir acceso y rango»",
+              "intencion_id": "OBJ-001-ACCESO-TRASB-C-INT",
+              "feedback": "Confundes el registro de Gain Matrix con la entrada a Sai’s Team. Repara antes de hablar de importes.",
+              "transiciones": [
+                {
+                  "id": "OBJ-001-ACCESO-TRASB-C-T1",
+                  "si": "*",
+                  "destino": "OBJ-001-CORRIGE"
+                }
+              ],
+              "conocimientos": [
+                {
+                  "id": "ST-01",
+                  "version": 1
+                },
+                {
+                  "id": "ST-02",
+                  "version": 1
+                },
+                {
+                  "id": "ST-03",
+                  "version": 1
+                },
+                {
+                  "id": "ST-04",
+                  "version": 1
+                },
+                {
+                  "id": "GM-04",
+                  "version": 1
+                }
+              ]
+            }
+          ]
+        },
+        "OBJ-001-ARRIBA-TRASC": {
+          "id": "OBJ-001-ARRIBA-TRASC",
+          "emocion": "Recelo",
+          "gesto": "Levanta la mirada y deja el teléfono sobre la mesa.",
+          "intensidad": 2,
+          "emocion_id": "OBJ-001-ARRIBA-TRASC-EMO",
+          "gesto_id": "OBJ-001-ARRIBA-TRASC-GES",
+          "titulo": "Comparar posiciones",
+          "competencia": "Comparar posiciones",
+          "intencion": "Preguntar por la ventaja del patrocinador",
+          "intencion_id": "OBJ-001-ARRIBA-TRASC-INT",
+          "intervencion": "Sí, vio el juego. Mi duda sigue siendo la misma. Si entro después, ¿tú recibes los puntos primero por estar arriba?",
+          "editorial": {
+            "estado": "en_revision",
+            "nota": "Manual Maestro SAI v1.0 · Revisión. Copia de términos sin fecha de vigencia comprobada. Sin calificación jurídica ni previsión de ingresos."
+          },
+          "fuentes": [
+            "MMSAI",
+            "GM",
+            "TGM",
+            "J02"
+          ],
+          "opciones": [
+            {
+              "id": "OBJ-001-ARRIBA-TRASC-A",
+              "texto": "También empecé por el cuarto nivel. El orden de entrada puede ser distinto del orden en que recibimos puntos. ¿Te muestro cómo van avanzando los NFT?",
+              "puntos": 1,
+              "tecnica": "Mostrar la entrada",
+              "intencion": "Mostrar la entrada en respuesta a «comparar posiciones»",
+              "intencion_id": "OBJ-001-ARRIBA-TRASC-A-INT",
+              "feedback": "Es posible, pero falta explicar que se comprueba la calificación al cierre. Tampoco confundir el orden de recepción con ganar más. Reconoce también la suposición que hiciste sobre su hermano.",
+              "transiciones": [
+                {
+                  "id": "OBJ-001-ARRIBA-TRASC-A-T1",
+                  "si": "*",
+                  "destino": "OBJ-001-GRUPOS"
+                }
+              ],
+              "conocimientos": [
+                {
+                  "id": "OBJ-014",
+                  "version": 1
+                },
+                {
+                  "id": "GM-04",
+                  "version": 1
+                },
+                {
+                  "id": "GM-05",
+                  "version": 1
+                },
+                {
+                  "id": "GM-06",
+                  "version": 1
+                },
+                {
+                  "id": "GM-08",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "id": "OBJ-001-ARRIBA-TRASC-B",
+              "texto": "Me adelanté al hablar de tu hermano. No necesariamente. Si cierro con una sola invitada activa, recibo cero puntos. Tú podrías cerrar después con dos y recibir los 80 antes que yo.",
+              "puntos": 2,
+              "tecnica": "Contrastar dos casos",
+              "intencion": "Cuestionar una afirmación absoluta con dos cierres",
+              "intencion_id": "OBJ-001-ARRIBA-TRASC-B-INT",
+              "feedback": "Retomas la pregunta de Laura tras la suposición inicial. El ejemplo refuta el «siempre» sin convertir una excepción posible en una estadística de igualdad.",
+              "transiciones": [
+                {
+                  "id": "OBJ-001-ARRIBA-TRASC-B-T1",
+                  "si": "*",
+                  "destino": "OBJ-001-CARRERA"
+                }
+              ],
+              "conocimientos": [
+                {
+                  "id": "OBJ-014",
+                  "version": 1
+                },
+                {
+                  "id": "GM-04",
+                  "version": 1
+                },
+                {
+                  "id": "GM-05",
+                  "version": 1
+                },
+                {
+                  "id": "GM-06",
+                  "version": 1
+                },
+                {
+                  "id": "GM-08",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "id": "OBJ-001-ARRIBA-TRASC-C",
+              "texto": "A ti y a mí nos exigen lo mismo para calificar. Por eso diría que tenemos las mismas posibilidades de cobrar, aunque yo haya entrado antes.",
+              "puntos": 0,
+              "tecnica": "Generalizar la regla",
+              "intencion": "Generalizar la regla en respuesta a «comparar posiciones»",
+              "intencion_id": "OBJ-001-ARRIBA-TRASC-C-INT",
+              "feedback": "Confundes reglas comunes con probabilidades iguales. Corrige la conclusión y pide datos por fecha de entrada. Reconoce también la suposición que hiciste sobre su hermano.",
+              "transiciones": [
+                {
+                  "id": "OBJ-001-ARRIBA-TRASC-C-T1",
+                  "si": "*",
+                  "destino": "OBJ-001-IGUAL"
+                }
+              ],
+              "conocimientos": [
+                {
+                  "id": "OBJ-014",
+                  "version": 1
+                },
+                {
+                  "id": "OBJ-015",
+                  "version": 1
+                },
+                {
+                  "id": "GM-04",
+                  "version": 1
+                },
+                {
+                  "id": "GM-05",
+                  "version": 1
+                },
+                {
+                  "id": "GM-06",
+                  "version": 1
+                },
+                {
+                  "id": "GM-08",
+                  "version": 1
+                }
+              ]
+            }
+          ]
+        },
+        "OBJ-001-ORIGEN-TRASC": {
+          "id": "OBJ-001-ORIGEN-TRASC",
+          "emocion": "Recelo",
+          "gesto": "Levanta la mirada y deja el teléfono sobre la mesa.",
+          "intensidad": 2,
+          "emocion_id": "OBJ-001-ORIGEN-TRASC-EMO",
+          "gesto_id": "OBJ-001-ORIGEN-TRASC-GES",
+          "titulo": "Distinguir flujo y registro",
+          "competencia": "Distinguir flujo y registro",
+          "intencion": "Rastrear el pago",
+          "intencion_id": "OBJ-001-ORIGEN-TRASC-INT",
+          "intervencion": "Lo vimos juntos, Álvaro. La duda es mía. De los 520 dólares que pagaría, ¿cuánto se destina a quienes ya están dentro?",
+          "editorial": {
+            "estado": "en_revision",
+            "nota": "Manual Maestro SAI v1.0 · Revisión. Copia de términos sin fecha de vigencia comprobada. Sin calificación jurídica ni previsión de ingresos."
+          },
+          "fuentes": [
+            "MMSAI",
+            "BCU48",
+            "MT520",
+            "TGM"
+          ],
+          "opciones": [
+            {
+              "id": "OBJ-001-ORIGEN-TRASC-A",
+              "texto": "Perdón, di por hecho que no lo habían visto. No tengo el desglose de esos 520 dólares. Puedo explicarte cuándo se asignan puntos, pero eso no demuestra quién los financia.",
+              "puntos": 2,
+              "tecnica": "Declarar el límite",
+              "intencion": "Declarar el límite en respuesta a «distinguir flujo y registro»",
+              "intencion_id": "OBJ-001-ORIGEN-TRASC-A-INT",
+              "feedback": "Retomas la pregunta de Laura tras la suposición inicial. Separas una condición verificable del origen económico. Una captura de puntos no sustituye un desglose financiero.",
+              "transiciones": [
+                {
+                  "id": "OBJ-001-ORIGEN-TRASC-A-T1",
+                  "si": "*",
+                  "destino": "OBJ-001-VENTA"
+                }
+              ],
+              "conocimientos": [
+                {
+                  "id": "OBJ-012",
+                  "version": 1
+                },
+                {
+                  "id": "SAI-009",
+                  "version": 1
+                },
+                {
+                  "id": "GM-02",
+                  "version": 1
+                },
+                {
+                  "id": "GM-03",
+                  "version": 1
+                },
+                {
+                  "id": "GM-10",
+                  "version": 1
+                },
+                {
+                  "id": "GM-04",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "id": "OBJ-001-ORIGEN-TRASC-B",
+              "texto": "Lo que figura en las reglas es que al terminar el ciclo, si calificas, recibes puntos. Puedo mostrarte las dos opciones de canje.",
+              "puntos": 1,
+              "tecnica": "Leer la operación",
+              "intencion": "Leer la operación en respuesta a «distinguir flujo y registro»",
+              "intencion_id": "OBJ-001-ORIGEN-TRASC-B-INT",
+              "feedback": "Explicas el destino de los puntos mientras ella pregunta por el origen. Reconoce primero qué dato falta. Reconoce también la suposición que hiciste sobre su hermano.",
+              "transiciones": [
+                {
+                  "id": "OBJ-001-ORIGEN-TRASC-B-T1",
+                  "si": "*",
+                  "destino": "OBJ-001-DINERO"
+                }
+              ],
+              "conocimientos": [
+                {
+                  "id": "OBJ-012",
+                  "version": 1
+                },
+                {
+                  "id": "SAI-009",
+                  "version": 1
+                },
+                {
+                  "id": "GM-02",
+                  "version": 1
+                },
+                {
+                  "id": "GM-03",
+                  "version": 1
+                },
+                {
+                  "id": "GM-10",
+                  "version": 1
+                },
+                {
+                  "id": "GM-04",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "id": "OBJ-001-ORIGEN-TRASC-C",
+              "texto": "En tu comprobante aparecería la compra de un NFT. Yo lo interpretaría como una venta del producto y descartaría que estés financiando a otra persona.",
+              "puntos": 0,
+              "tecnica": "Inferir por la factura",
+              "intencion": "Inferir por la factura en respuesta a «distinguir flujo y registro»",
+              "intencion_id": "OBJ-001-ORIGEN-TRASC-C-INT",
+              "feedback": "Una categoría de venta no traza el uso posterior del dinero. Retira expresamente esa inferencia. Reconoce también la suposición que hiciste sobre su hermano.",
+              "transiciones": [
+                {
+                  "id": "OBJ-001-ORIGEN-TRASC-C-T1",
+                  "si": "*",
+                  "destino": "OBJ-001-FACTURA"
+                }
+              ],
+              "conocimientos": [
+                {
+                  "id": "OBJ-012",
+                  "version": 1
+                },
+                {
+                  "id": "SAI-009",
+                  "version": 1
+                },
+                {
+                  "id": "GM-02",
+                  "version": 1
+                },
+                {
+                  "id": "GM-03",
+                  "version": 1
+                },
+                {
+                  "id": "GM-10",
+                  "version": 1
+                },
+                {
+                  "id": "GM-04",
+                  "version": 1
+                }
+              ]
+            }
+          ]
+        },
+        "OBJ-001-SOCIO-TRASC": {
+          "id": "OBJ-001-SOCIO-TRASC",
+          "emocion": "Recelo",
+          "gesto": "Levanta la mirada y deja el teléfono sobre la mesa.",
+          "intensidad": 2,
+          "emocion_id": "OBJ-001-SOCIO-TRASC-EMO",
+          "gesto_id": "OBJ-001-SOCIO-TRASC-GES",
+          "titulo": "Declarar interés propio",
+          "competencia": "Declarar interés propio",
+          "intencion": "Identificar el beneficio de Álvaro",
+          "intencion_id": "OBJ-001-SOCIO-TRASC-INT",
+          "intervencion": "Lo vio. Pero te lo pregunto yo. ¿Te beneficia a ti que yo entre?",
+          "editorial": {
+            "estado": "en_revision",
+            "nota": "Manual Maestro SAI v1.0 · Revisión. Copia de términos sin fecha de vigencia comprobada. Sin calificación jurídica ni previsión de ingresos."
+          },
+          "fuentes": [
+            "MMSAI",
+            "BCU48",
+            "TGM"
+          ],
+          "opciones": [
+            {
+              "id": "OBJ-001-SOCIO-TRASC-A",
+              "texto": "Por tu compra sola no me asignan puntos. Tendría que completar mi ciclo. Por eso prefiero que nos concentremos en lo que recibirías tú.",
+              "puntos": 0,
+              "tecnica": "Minimizar el beneficio",
+              "intencion": "Minimizar el beneficio en respuesta a «declarar interés propio»",
+              "intencion_id": "OBJ-001-SOCIO-TRASC-A-INT",
+              "feedback": "Aunque la primera frase es cierta, ocultas el interés en su registro. Decláralo antes de hablar de beneficios. Reconoce también la suposición que hiciste sobre su hermano.",
+              "transiciones": [
+                {
+                  "id": "OBJ-001-SOCIO-TRASC-A-T1",
+                  "si": "*",
+                  "destino": "OBJ-001-EVASION2"
+                }
+              ],
+              "conocimientos": [
+                {
+                  "id": "OBJ-012",
+                  "version": 1
+                },
+                {
+                  "id": "GM-06",
+                  "version": 1
+                },
+                {
+                  "id": "GM-08",
+                  "version": 1
+                },
+                {
+                  "id": "GM-04",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "id": "OBJ-001-SOCIO-TRASC-B",
+              "texto": "El sistema guarda el código de quien te invitó y comprueba qué NFT siguen registrados cuando se cierra el ciclo. Puedo mostrarte esa parte.",
+              "puntos": 1,
+              "tecnica": "Describir el registro",
+              "intencion": "Describir el registro en respuesta a «declarar interés propio»",
+              "intencion_id": "OBJ-001-SOCIO-TRASC-B-INT",
+              "feedback": "La regla está bien explicada. Laura necesita oír en primera persona que puedes beneficiarte. Reconoce también la suposición que hiciste sobre su hermano.",
+              "transiciones": [
+                {
+                  "id": "OBJ-001-SOCIO-TRASC-B-T1",
+                  "si": "*",
+                  "destino": "OBJ-001-EVASION"
+                }
+              ],
+              "conocimientos": [
+                {
+                  "id": "OBJ-012",
+                  "version": 1
+                },
+                {
+                  "id": "GM-06",
+                  "version": 1
+                },
+                {
+                  "id": "GM-08",
+                  "version": 1
+                },
+                {
+                  "id": "GM-04",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "id": "OBJ-001-SOCIO-TRASC-C",
+              "texto": "Sí, me beneficia. Debí empezar por ahí. Si usas mi código y tu NFT sigue registrado al cierre, puedes contar para mi calificación.",
+              "puntos": 2,
+              "tecnica": "Explicitar el incentivo",
+              "intencion": "Explicitar el incentivo en respuesta a «declarar interés propio»",
+              "intencion_id": "OBJ-001-SOCIO-TRASC-C-INT",
+              "feedback": "Retomas la pregunta de Laura tras la suposición inicial. Nombras el interés propio y sus condiciones sin atribuirte un pago inmediato.",
+              "transiciones": [
+                {
+                  "id": "OBJ-001-SOCIO-TRASC-C-T1",
+                  "si": "*",
+                  "destino": "OBJ-001-EMPRESA"
+                }
+              ],
+              "conocimientos": [
+                {
+                  "id": "OBJ-012",
+                  "version": 1
+                },
+                {
+                  "id": "GM-06",
+                  "version": 1
+                },
+                {
+                  "id": "GM-08",
+                  "version": 1
+                },
+                {
+                  "id": "GM-04",
+                  "version": 1
+                }
+              ]
+            }
+          ]
+        },
+        "OBJ-001-EXCUSA-TRASC": {
+          "id": "OBJ-001-EXCUSA-TRASC",
+          "emocion": "Recelo",
+          "gesto": "Levanta la mirada y deja el teléfono sobre la mesa.",
+          "intensidad": 2,
+          "emocion_id": "OBJ-001-EXCUSA-TRASC-EMO",
+          "gesto_id": "OBJ-001-EXCUSA-TRASC-GES",
+          "titulo": "Reparar un argumento insuficiente",
+          "competencia": "Reparar un argumento insuficiente",
+          "intencion": "Comprobar demanda de uso",
+          "intencion_id": "OBJ-001-EXCUSA-TRASC-INT",
+          "intervencion": "Sí, lo vio. Lo que me pregunto es cuánto me sirve el NFT si pago 520 dólares y no invito a nadie.",
+          "editorial": {
+            "estado": "en_revision",
+            "nota": "Manual Maestro SAI v1.0 · Revisión. Copia de términos sin fecha de vigencia comprobada. Sin calificación jurídica ni previsión de ingresos."
+          },
+          "fuentes": [
+            "MMSAI",
+            "PORT",
+            "FTCMLM",
+            "BCU48",
+            "MT520",
+            "TGM"
+          ],
+          "opciones": [
+            {
+              "id": "OBJ-001-EXCUSA-TRASC-A",
+              "texto": "Te queda una pieza digital de la colección. La empresa describe el acceso a una ciudad. ¿Te gustaría ver una demostración para decidir si te sirve?",
+              "puntos": 1,
+              "tecnica": "Ofrecer demostración",
+              "intencion": "Ofrecer demostración en respuesta a «reparar un argumento insuficiente»",
+              "intencion_id": "OBJ-001-EXCUSA-TRASC-A-INT",
+              "feedback": "Ayudas a valorar el uso. Faltó explicar que sin referidos elegibles no hay puntos aunque cierre el ciclo. Reconoce también la suposición que hiciste sobre su hermano.",
+              "transiciones": [
+                {
+                  "id": "OBJ-001-EXCUSA-TRASC-A-T1",
+                  "si": "*",
+                  "destino": "OBJ-001-PORTAL"
+                }
+              ],
+              "conocimientos": [
+                {
+                  "id": "LOI-006",
+                  "version": 1
+                },
+                {
+                  "id": "OBJ-011",
+                  "version": 1
+                },
+                {
+                  "id": "OBJ-012",
+                  "version": 1
+                },
+                {
+                  "id": "SAI-009",
+                  "version": 1
+                },
+                {
+                  "id": "GM-01",
+                  "version": 1
+                },
+                {
+                  "id": "EVI-01",
+                  "version": 1
+                },
+                {
+                  "id": "GM-05",
+                  "version": 1
+                },
+                {
+                  "id": "GM-06",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "id": "OBJ-001-EXCUSA-TRASC-B",
+              "texto": "Te queda una pieza de una serie limitada por ciudad. Yo empezaría por ahí para entender por qué alguien la compraría incluso sin el bono.",
+              "puntos": 0,
+              "tecnica": "Usar escasez",
+              "intencion": "Usar escasez en respuesta a «reparar un argumento insuficiente»",
+              "intencion_id": "OBJ-001-EXCUSA-TRASC-B-INT",
+              "feedback": "Un límite de emisión no demuestra intención de compra. Evita convertir disponibilidad en demanda. Reconoce también la suposición que hiciste sobre su hermano.",
+              "transiciones": [
+                {
+                  "id": "OBJ-001-EXCUSA-TRASC-B-T1",
+                  "si": "*",
+                  "destino": "OBJ-001-ESCASEZ"
+                }
+              ],
+              "conocimientos": [
+                {
+                  "id": "LOI-006",
+                  "version": 1
+                },
+                {
+                  "id": "OBJ-011",
+                  "version": 1
+                },
+                {
+                  "id": "OBJ-012",
+                  "version": 1
+                },
+                {
+                  "id": "SAI-009",
+                  "version": 1
+                },
+                {
+                  "id": "GM-01",
+                  "version": 1
+                },
+                {
+                  "id": "EVI-01",
+                  "version": 1
+                },
+                {
+                  "id": "GM-05",
+                  "version": 1
+                },
+                {
+                  "id": "GM-06",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "id": "OBJ-001-EXCUSA-TRASC-C",
+              "texto": "Me adelanté al suponer eso. Conservas el NFT, pero sin invitados que cumplan la condición no recibes puntos. Sin el bono, ¿lo usarías?",
+              "puntos": 2,
+              "tecnica": "Explorar valor independiente",
+              "intencion": "Explorar valor independiente en respuesta a «reparar un argumento insuficiente»",
+              "intencion_id": "OBJ-001-EXCUSA-TRASC-C-INT",
+              "feedback": "Retomas la pregunta de Laura tras la suposición inicial. Respondes antes de explorar. La pregunta contrafactual ayuda a aislar utilidad personal de incentivo.",
+              "transiciones": [
+                {
+                  "id": "OBJ-001-EXCUSA-TRASC-C-T1",
+                  "si": "*",
+                  "destino": "OBJ-001-USO"
+                }
+              ],
+              "conocimientos": [
+                {
+                  "id": "LOI-006",
+                  "version": 1
+                },
+                {
+                  "id": "OBJ-011",
+                  "version": 1
+                },
+                {
+                  "id": "OBJ-012",
+                  "version": 1
+                },
+                {
+                  "id": "SAI-009",
+                  "version": 1
+                },
+                {
+                  "id": "GM-01",
+                  "version": 1
+                },
+                {
+                  "id": "EVI-01",
+                  "version": 1
+                },
+                {
+                  "id": "GM-05",
+                  "version": 1
+                },
+                {
+                  "id": "GM-06",
+                  "version": 1
+                }
+              ]
+            }
+          ]
+        },
+        "OBJ-001-NADIE-TRASC": {
+          "id": "OBJ-001-NADIE-TRASC",
+          "emocion": "Recelo",
+          "gesto": "Levanta la mirada y deja el teléfono sobre la mesa.",
+          "intensidad": 2,
+          "emocion_id": "OBJ-001-NADIE-TRASC-EMO",
+          "gesto_id": "OBJ-001-NADIE-TRASC-GES",
+          "titulo": "Explicar el caso sin referidos",
+          "competencia": "Explicar el caso sin referidos",
+          "intencion": "Evitar involucrar amigas",
+          "intencion_id": "OBJ-001-NADIE-TRASC-INT",
+          "intervencion": "Vimos el juego. Lo que no quiero es pedir a mis amigas que compren. ¿Sin invitar a nadie puedo recibir los puntos?",
+          "editorial": {
+            "estado": "en_revision",
+            "nota": "Manual Maestro SAI v1.0 · Revisión. Copia de términos sin fecha de vigencia comprobada. Sin calificación jurídica ni previsión de ingresos."
+          },
+          "fuentes": [
+            "MMSAI",
+            "TGM"
+          ],
+          "opciones": [
+            {
+              "id": "OBJ-001-NADIE-TRASC-A",
+              "texto": "No. Perdón por desviarme. Sin invitados que cumplan el requisito no recibes puntos. ¿Prefieres que dejemos el tema aquí?",
+              "puntos": 2,
+              "tecnica": "Resolver el supuesto",
+              "intencion": "Resolver el supuesto en respuesta a «explicar el caso sin referidos»",
+              "intencion_id": "OBJ-001-NADIE-TRASC-A-INT",
+              "feedback": "Retomas la pregunta de Laura tras la suposición inicial. Respondes al caso de cero invitados y evitas que confunda repetición con acumulación de puntos.",
+              "transiciones": [
+                {
+                  "id": "OBJ-001-NADIE-TRASC-A-T1",
+                  "si": "*",
+                  "destino": "OBJ-001-AMIGAS"
+                }
+              ],
+              "conocimientos": [
+                {
+                  "id": "GM-05",
+                  "version": 1
+                },
+                {
+                  "id": "GM-06",
+                  "version": 1
+                },
+                {
+                  "id": "GM-08",
+                  "version": 1
+                },
+                {
+                  "id": "GM-11",
+                  "version": 1
+                },
+                {
+                  "id": "GM-12",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "id": "OBJ-001-NADIE-TRASC-B",
+              "texto": "Podrías ofrecerlo por redes a personas que ya coleccionan NFT. Mantendrías a tus amigas fuera de esto y aprovecharías tu experiencia en ventas.",
+              "puntos": 0,
+              "tecnica": "Sugerir una vía comercial",
+              "intencion": "Sugerir una vía comercial en respuesta a «explicar el caso sin referidos»",
+              "intencion_id": "OBJ-001-NADIE-TRASC-B-INT",
+              "feedback": "Buscas clientes antes de aclarar el efecto de cero invitados. Repara respondiendo al supuesto sin ofrecer otro canal. Reconoce también la suposición que hiciste sobre su hermano.",
+              "transiciones": [
+                {
+                  "id": "OBJ-001-NADIE-TRASC-B-T1",
+                  "si": "*",
+                  "destino": "OBJ-001-INSISTE"
+                }
+              ],
+              "conocimientos": [
+                {
+                  "id": "GM-05",
+                  "version": 1
+                },
+                {
+                  "id": "GM-06",
+                  "version": 1
+                },
+                {
+                  "id": "GM-08",
+                  "version": 1
+                },
+                {
+                  "id": "GM-11",
+                  "version": 1
+                },
+                {
+                  "id": "GM-12",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "id": "OBJ-001-NADIE-TRASC-C",
+              "texto": "Si cierras sin calificar, el NFT vuelve a participar automáticamente salvo que desactives la siguiente colocación. Eso te da otra oportunidad de cumplir el requisito.",
+              "puntos": 1,
+              "tecnica": "Explicar la repetición",
+              "intencion": "Explicar la repetición en respuesta a «explicar el caso sin referidos»",
+              "intencion_id": "OBJ-001-NADIE-TRASC-C-INT",
+              "feedback": "La continuidad es relevante. Explicita que el ciclo cerrado sin calificar deja cero puntos y que repetirlo tampoco los garantiza. Reconoce también la suposición que hiciste sobre su hermano.",
+              "transiciones": [
+                {
+                  "id": "OBJ-001-NADIE-TRASC-C-T1",
+                  "si": "*",
+                  "destino": "OBJ-001-DINERO"
+                }
+              ],
+              "conocimientos": [
+                {
+                  "id": "GM-05",
+                  "version": 1
+                },
+                {
+                  "id": "GM-06",
+                  "version": 1
+                },
+                {
+                  "id": "GM-08",
+                  "version": 1
+                },
+                {
+                  "id": "GM-11",
+                  "version": 1
+                },
+                {
+                  "id": "GM-12",
+                  "version": 1
+                }
+              ]
+            }
+          ]
+        },
+        "OBJ-001-CARRERA-TRASC": {
+          "id": "OBJ-001-CARRERA-TRASC",
+          "emocion": "Recelo",
+          "gesto": "Levanta la mirada y deja el teléfono sobre la mesa.",
+          "intensidad": 2,
+          "emocion_id": "OBJ-001-CARRERA-TRASC-EMO",
+          "gesto_id": "OBJ-001-CARRERA-TRASC-GES",
+          "titulo": "Contrastar jerarquía y operación",
+          "competencia": "Contrastar jerarquía y operación",
+          "intencion": "Comprobar el cobro del patrocinador",
+          "intencion_id": "OBJ-001-CARRERA-TRASC-INT",
+          "intervencion": "Sí, incluso leyó lo de Sai’s Team. Si te supero y estoy en el nivel cinco y tú en el tres, ¿cobras por una colocación de mi equipo?",
+          "editorial": {
+            "estado": "en_revision",
+            "nota": "Manual Maestro SAI v1.0 · Revisión. Copia de términos sin fecha de vigencia comprobada. Sin calificación jurídica ni previsión de ingresos."
+          },
+          "fuentes": [
+            "MMSAI",
+            "TST"
+          ],
+          "opciones": [
+            {
+              "id": "OBJ-001-CARRERA-TRASC-A",
+              "texto": "En esa carrera hay doce niveles. Para avanzar tienes que reunir unidades y cumplir el mínimo en ESCUDO que corresponda a tu nivel.",
+              "puntos": 1,
+              "tecnica": "Describir el avance",
+              "intencion": "Describir el avance en respuesta a «contrastar jerarquía y operación»",
+              "intencion_id": "OBJ-001-CARRERA-TRASC-A-INT",
+              "feedback": "Son condiciones de avance. Responde primero qué recibe el participante de nivel III en la operación que planteó Laura. Reconoce también la suposición que hiciste sobre su hermano.",
+              "transiciones": [
+                {
+                  "id": "OBJ-001-CARRERA-TRASC-A-T1",
+                  "si": "*",
+                  "destino": "OBJ-001-ACCESO"
+                }
+              ],
+              "conocimientos": [
+                {
+                  "id": "ST-01",
+                  "version": 1
+                },
+                {
+                  "id": "ST-06",
+                  "version": 1
+                },
+                {
+                  "id": "ST-07",
+                  "version": 1
+                },
+                {
+                  "id": "ST-08",
+                  "version": 1
+                },
+                {
+                  "id": "ST-02",
+                  "version": 1
+                },
+                {
+                  "id": "ST-03",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "id": "OBJ-001-CARRERA-TRASC-B",
+              "texto": "Como tenemos niveles distintos, yo calcularía la diferencia entre los valores del tres y el cinco para estimar qué parte me corresponde por esa colocación.",
+              "puntos": 0,
+              "tecnica": "Extender una diferencia",
+              "intencion": "Extender una diferencia en respuesta a «contrastar jerarquía y operación»",
+              "intencion_id": "OBJ-001-CARRERA-TRASC-B-INT",
+              "feedback": "Un nivel superior interpuesto activa la excepción del §6.1.3. No apliques una resta automática. Reconoce también la suposición que hiciste sobre su hermano.",
+              "transiciones": [
+                {
+                  "id": "OBJ-001-CARRERA-TRASC-B-T1",
+                  "si": "*",
+                  "destino": "OBJ-001-SUPERIOR"
+                }
+              ],
+              "conocimientos": [
+                {
+                  "id": "ST-01",
+                  "version": 1
+                },
+                {
+                  "id": "ST-06",
+                  "version": 1
+                },
+                {
+                  "id": "ST-07",
+                  "version": 1
+                },
+                {
+                  "id": "ST-08",
+                  "version": 1
+                },
+                {
+                  "id": "ST-02",
+                  "version": 1
+                },
+                {
+                  "id": "ST-03",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "id": "OBJ-001-CARRERA-TRASC-C",
+              "texto": "Me equivoqué al suponer que solo vio el dibujo. Si tu nivel es superior y estás entre la operación y yo, no recibo ni unidades ni remuneración por esa colocación.",
+              "puntos": 2,
+              "tecnica": "Aplicar la excepción",
+              "intencion": "Resolver el caso de un nivel superior interpuesto",
+              "intencion_id": "OBJ-001-CARRERA-TRASC-C-INT",
+              "feedback": "Retomas la pregunta de Laura tras la suposición inicial. ST07, §6.1.3. Resuelves una colocación concreta. Eso no permite comparar ingresos totales ni determinar cómo se financian.",
+              "transiciones": [
+                {
+                  "id": "OBJ-001-CARRERA-TRASC-C-T1",
+                  "si": "*",
+                  "destino": "OBJ-001-PARIDAD"
+                }
+              ],
+              "conocimientos": [
+                {
+                  "id": "ST-01",
+                  "version": 1
+                },
+                {
+                  "id": "ST-06",
+                  "version": 1
+                },
+                {
+                  "id": "ST-07",
+                  "version": 1
+                },
+                {
+                  "id": "ST-08",
+                  "version": 1
+                },
+                {
+                  "id": "ST-02",
+                  "version": 1
+                },
+                {
+                  "id": "ST-03",
+                  "version": 1
+                }
+              ]
+            }
+          ]
+        },
+        "OBJ-001-ACCESO-TRASC": {
+          "id": "OBJ-001-ACCESO-TRASC",
+          "emocion": "Recelo",
+          "gesto": "Levanta la mirada y deja el teléfono sobre la mesa.",
+          "intensidad": 2,
+          "emocion_id": "OBJ-001-ACCESO-TRASC-EMO",
+          "gesto_id": "OBJ-001-ACCESO-TRASC-GES",
+          "titulo": "Distinguir acceso y rango",
+          "competencia": "Distinguir acceso y rango",
+          "intencion": "Comprobar cómo se accede a la carrera",
+          "intencion_id": "OBJ-001-ACCESO-TRASC-INT",
+          "intervencion": "Sí, los dos leímos la presentación. ¿A mí me basta con comprar un NFT para entrar en Sai’s Team?",
+          "editorial": {
+            "estado": "en_revision",
+            "nota": "Manual Maestro SAI v1.0 · Revisión. Copia de términos sin fecha de vigencia comprobada. Sin calificación jurídica ni previsión de ingresos."
+          },
+          "fuentes": [
+            "MMSAI",
+            "TST",
+            "TGM"
+          ],
+          "opciones": [
+            {
+              "id": "OBJ-001-ACCESO-TRASC-A",
+              "texto": "Para acceder tienes que cerrar al menos una Gain Matrix con remuneración. Si cierras sin calificación, esa parte del requisito queda pendiente.",
+              "puntos": 1,
+              "tecnica": "Mencionar el primer requisito",
+              "intencion": "Mencionar el primer requisito en respuesta a «distinguir acceso y rango»",
+              "intencion_id": "OBJ-001-ACCESO-TRASC-A-INT",
+              "feedback": "Falta la compra de al menos un NFT dentro de la estructura. Evita presentar el primer requisito como suficiente. Reconoce también la suposición que hiciste sobre su hermano.",
+              "transiciones": [
+                {
+                  "id": "OBJ-001-ACCESO-TRASC-A-T1",
+                  "si": "*",
+                  "destino": "OBJ-001-OTROREQUISITO"
+                }
+              ],
+              "conocimientos": [
+                {
+                  "id": "ST-01",
+                  "version": 1
+                },
+                {
+                  "id": "ST-02",
+                  "version": 1
+                },
+                {
+                  "id": "ST-03",
+                  "version": 1
+                },
+                {
+                  "id": "ST-04",
+                  "version": 1
+                },
+                {
+                  "id": "GM-04",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "id": "OBJ-001-ACCESO-TRASC-B",
+              "texto": "No. Perdón por asumir que no lo leyeron. Según las condiciones aportadas, necesitas un cierre remunerado de Gain Matrix y una compra de NFT en tu estructura.",
+              "puntos": 2,
+              "tecnica": "Separar las condiciones",
+              "intencion": "Separar las condiciones en respuesta a «distinguir acceso y rango»",
+              "intencion_id": "OBJ-001-ACCESO-TRASC-B-INT",
+              "feedback": "Retomas la pregunta de Laura tras la suposición inicial. ST01. El acceso a la carrera no prueba que una colocación concreta genere un pago.",
+              "transiciones": [
+                {
+                  "id": "OBJ-001-ACCESO-TRASC-B-T1",
+                  "si": "*",
+                  "destino": "OBJ-001-REQUISITOS2"
+                }
+              ],
+              "conocimientos": [
+                {
+                  "id": "ST-01",
+                  "version": 1
+                },
+                {
+                  "id": "ST-02",
+                  "version": 1
+                },
+                {
+                  "id": "ST-03",
+                  "version": 1
+                },
+                {
+                  "id": "ST-04",
+                  "version": 1
+                },
+                {
+                  "id": "GM-04",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "id": "OBJ-001-ACCESO-TRASC-C",
+              "texto": "Yo empezaría a contar tu carrera desde que registras el NFT en la matriz. El primer cierre serviría para empezar a recibir las remuneraciones.",
+              "puntos": 0,
+              "tecnica": "Confundir programas",
+              "intencion": "Confundir programas en respuesta a «distinguir acceso y rango»",
+              "intencion_id": "OBJ-001-ACCESO-TRASC-C-INT",
+              "feedback": "Confundes el registro de Gain Matrix con la entrada a Sai’s Team. Repara antes de hablar de importes. Reconoce también la suposición que hiciste sobre su hermano.",
+              "transiciones": [
+                {
+                  "id": "OBJ-001-ACCESO-TRASC-C-T1",
+                  "si": "*",
+                  "destino": "OBJ-001-CORRIGE"
+                }
+              ],
+              "conocimientos": [
+                {
+                  "id": "ST-01",
+                  "version": 1
+                },
+                {
+                  "id": "ST-02",
+                  "version": 1
+                },
+                {
+                  "id": "ST-03",
+                  "version": 1
+                },
+                {
+                  "id": "ST-04",
+                  "version": 1
+                },
+                {
+                  "id": "GM-04",
+                  "version": 1
+                }
+              ]
+            }
+          ]
+        },
+        "OBJ-001-OTROREQUISITO": {
+          "id": "OBJ-001-OTROREQUISITO",
+          "emocion": "Atención",
+          "gesto": "Subraya la frase en sus notas.",
+          "intensidad": 2,
+          "emocion_id": "OBJ-001-OTROREQUISITO-EMO",
+          "gesto_id": "OBJ-001-OTROREQUISITO-GES",
+          "titulo": "Completar la condición de acceso",
+          "competencia": "Distinguir acceso y rango",
+          "intencion": "Identificar la segunda condición de acceso",
+          "intencion_id": "OBJ-001-OTROREQUISITO-INT",
+          "intervencion": "Dijiste «esa parte». Además del cierre con remuneración, ¿qué otra condición me falta?",
+          "editorial": {
+            "estado": "en_revision",
+            "nota": "Manual Maestro SAI v1.0 · Revisión. Copia de términos sin fecha de vigencia comprobada. Sin calificación jurídica ni previsión de ingresos."
+          },
+          "fuentes": [
+            "MMSAI",
+            "TST",
+            "TGM"
+          ],
+          "opciones": [
+            {
+              "id": "OBJ-001-OTROREQUISITO-A",
+              "texto": "Hay un requisito de actividad en tu estructura. Para entenderlo mejor podemos mirar cómo se cuentan las unidades de carrera y los mínimos por nivel.",
+              "puntos": 1,
+              "tecnica": "Generalizar la condición",
+              "intencion": "Generalizar la condición",
+              "intencion_id": "OBJ-001-OTROREQUISITO-A-INT",
+              "feedback": "La cantidad importa. Laura necesita saber que se exige al menos una compra en la estructura.",
+              "transiciones": [
+                {
+                  "id": "OBJ-001-OTROREQUISITO-A-T1",
+                  "si": "*",
+                  "destino": "OBJ-001-FILTRO"
+                }
+              ],
+              "conocimientos": [
+                {
+                  "id": "ST-01",
+                  "version": 1
+                },
+                {
+                  "id": "ST-02",
+                  "version": 1
+                },
+                {
+                  "id": "ST-03",
+                  "version": 1
+                },
+                {
+                  "id": "ST-04",
+                  "version": 1
+                },
+                {
+                  "id": "GM-04",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "id": "OBJ-001-OTROREQUISITO-B",
+              "texto": "Me faltó decir que hace falta al menos una compra de NFT en tu estructura. Con el cierre remunerado, esas son las dos condiciones de acceso que figuran en la copia.",
+              "puntos": 2,
+              "tecnica": "Completar la explicación",
+              "intencion": "Completar la explicación",
+              "intencion_id": "OBJ-001-OTROREQUISITO-B-INT",
+              "feedback": "La condición se explicita antes de hablar de avance. Aún falta verificar la versión aplicable.",
+              "transiciones": [
+                {
+                  "id": "OBJ-001-OTROREQUISITO-B-T1",
+                  "si": "*",
+                  "destino": "OBJ-001-REQUISITOS2"
+                }
+              ],
+              "conocimientos": [
+                {
+                  "id": "ST-01",
+                  "version": 1
+                },
+                {
+                  "id": "ST-02",
+                  "version": 1
+                },
+                {
+                  "id": "ST-03",
+                  "version": 1
+                },
+                {
+                  "id": "ST-04",
+                  "version": 1
+                },
+                {
+                  "id": "GM-04",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "id": "OBJ-001-OTROREQUISITO-C",
+              "texto": "Yo daría por cumplida la otra condición con tu compra inicial. Al fin y al cabo, tu NFT ya está registrado en el programa.",
+              "puntos": 0,
+              "tecnica": "Confundir compra propia y estructura",
+              "intencion": "Confundir compra propia y estructura",
+              "intencion_id": "OBJ-001-OTROREQUISITO-C-INT",
+              "feedback": "No acreditaste que la compra personal permita omitir la condición de compra en la estructura.",
+              "transiciones": [
+                {
+                  "id": "OBJ-001-OTROREQUISITO-C-T1",
+                  "si": "*",
+                  "destino": "OBJ-001-CORRIGE2"
+                }
+              ],
+              "conocimientos": [
+                {
+                  "id": "ST-01",
+                  "version": 1
+                },
+                {
+                  "id": "ST-02",
+                  "version": 1
+                },
+                {
+                  "id": "ST-03",
+                  "version": 1
+                },
+                {
+                  "id": "ST-04",
+                  "version": 1
+                },
+                {
+                  "id": "GM-04",
+                  "version": 1
+                }
+              ]
+            }
+          ]
+        },
+        "OBJ-001-CORRIGE2": {
+          "id": "OBJ-001-CORRIGE2",
+          "emocion": "Recelo",
+          "gesto": "Lee la primera cláusula.",
+          "intensidad": 2,
+          "emocion_id": "OBJ-001-CORRIGE2-EMO",
+          "gesto_id": "OBJ-001-CORRIGE2-GES",
+          "titulo": "Rectificar el acceso",
+          "competencia": "Rectificar el acceso",
+          "intencion": "Impugnar un acceso prematuro",
+          "intencion_id": "OBJ-001-CORRIGE2-INT",
+          "intervencion": "¿Dónde dice que mi propia compra ya cumple el requisito de compra en la estructura?",
+          "editorial": {
+            "estado": "en_revision",
+            "nota": "Manual Maestro SAI v1.0 · Revisión. Copia de términos sin fecha de vigencia comprobada. Sin calificación jurídica ni previsión de ingresos."
+          },
+          "fuentes": [
+            "MMSAI",
+            "TST"
+          ],
+          "opciones": [
+            {
+              "id": "OBJ-001-CORRIGE2-A",
+              "texto": "Lo interpreté así porque tu compra aparece registrada en tu cuenta. Yo la tendría en cuenta para los dos requisitos.",
+              "puntos": 0,
+              "tecnica": "Mantener el supuesto",
+              "intencion": "Mantener el supuesto en respuesta a «rectificar el acceso»",
+              "intencion_id": "OBJ-001-CORRIGE2-A-INT",
+              "feedback": "Una cuenta registrada no acredita el cómputo de una compra.",
+              "transiciones": [
+                {
+                  "id": "OBJ-001-CORRIGE2-A-T1",
+                  "si": "*",
+                  "destino": "OBJ-001-LIMITE"
+                }
+              ],
+              "conocimientos": [
+                {
+                  "id": "ST-01",
+                  "version": 1
+                },
+                {
+                  "id": "ST-02",
+                  "version": 1
+                },
+                {
+                  "id": "ST-03",
+                  "version": 1
+                },
+                {
+                  "id": "ST-04",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "id": "OBJ-001-CORRIGE2-B",
+              "texto": "No tengo respaldo para eso. Retiro lo que dije. Verifiquemos por separado el cierre remunerado y al menos una compra de NFT en tu estructura.",
+              "puntos": 2,
+              "tecnica": "Retirar el supuesto",
+              "intencion": "Retirar el supuesto en respuesta a «rectificar el acceso»",
+              "intencion_id": "OBJ-001-CORRIGE2-B-INT",
+              "feedback": "Corriges la equivalencia y distingues los dos requisitos.",
+              "transiciones": [
+                {
+                  "id": "OBJ-001-CORRIGE2-B-T1",
+                  "si": "*",
+                  "destino": "OBJ-001-FIN-REVISION",
+                  "replica_final": "Bien. Antes de seguir voy a pedir que me confirmen qué compra cuenta en mi caso."
+                }
+              ],
+              "conocimientos": [
+                {
+                  "id": "ST-01",
+                  "version": 1
+                },
+                {
+                  "id": "ST-02",
+                  "version": 1
+                },
+                {
+                  "id": "ST-03",
+                  "version": 1
+                },
+                {
+                  "id": "ST-04",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "id": "OBJ-001-CORRIGE2-C",
+              "texto": "No veo que se detalle ese supuesto. Pediría que me confirmen cómo identifican las compras en tu estructura antes de seguir.",
+              "puntos": 1,
+              "tecnica": "Corregir solo el cierre",
+              "intencion": "Corregir solo el cierre en respuesta a «rectificar el acceso»",
+              "intencion_id": "OBJ-001-CORRIGE2-C-INT",
+              "feedback": "Pedir confirmación es útil. Retira la afirmación anterior.",
+              "transiciones": [
+                {
+                  "id": "OBJ-001-CORRIGE2-C-T1",
+                  "si": "*",
+                  "destino": "OBJ-001-FILTRO"
+                }
+              ],
+              "conocimientos": [
+                {
+                  "id": "ST-01",
+                  "version": 1
+                },
+                {
+                  "id": "ST-02",
+                  "version": 1
+                },
+                {
+                  "id": "ST-03",
+                  "version": 1
+                },
+                {
+                  "id": "ST-04",
                   "version": 1
                 }
               ]

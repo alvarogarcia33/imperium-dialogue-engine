@@ -34,8 +34,11 @@ export function evaluateSAI(data, rubric, state) {
  })
  const base=weight?round(100*total/weight):null
  const score=base===null?null:pending.size?Math.min(49,base):base
+ const last=records.at(-1)
+ const retry=rubric.opciones[last.id].reensayo??null
  const label=score===null?'Sin cobertura':score>=90?'Dominio':score>=75?'Competente':score>=60?'En desarrollo':'Repetir'
+ if(retry)focus=last
  if(pending.size)focus=records.find(x=>pending.has(x.id))
- return {score,base,label,coverage:weight,dimensions,critical:Object.fromEntries(pending),records,states:Object.fromEntries(rubric.ejes.map((k,i)=>[k,vector[i]])),
-  strength:best.puntos===2?best:null,practice:focus,outcome:data.desenlaces[node].resultado,open:'La clasificación del programa y el origen económico de los pagos quedan sin acreditar. El cierre no autoriza contacto adicional.'}
+ return {score,base,label:pending.size?'Repetir':retry?'Reensayar · '+retry:label,retry,coverage:weight,dimensions,critical:Object.fromEntries(pending),records,states:Object.fromEntries(rubric.ejes.map((k,i)=>[k,vector[i]])),
+  strength:best.puntos===2?best:null,practice:focus,outcome:data.desenlaces[node].resultado,open:retry?last.explicacion:'La clasificación del programa y el origen económico de los pagos quedan sin acreditar. El cierre no autoriza contacto adicional.'}
 }

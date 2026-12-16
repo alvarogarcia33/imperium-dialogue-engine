@@ -48,7 +48,7 @@ Leer evaluacion.minimo y evaluacion.maximo del JSON. El rango de prospección si
 
 OBJ-002 reutiliza PER-JUAN y PER-ALVARO en ESC-OBJ-002, taller de Juan. Se carga por separado de PR-002. Perfiles plazo, interes y numeros. La elección C de INI conduce respectivamente a PLAZO, VENTAJA o GRUPOS. El texto de las hojas de cálculo es ficticio. Evitar exponer las respuestas o los plazos del turno siguiente antes de votar.
 
-## Complemento SAI para OBJ-001 v1.1
+## Complemento SAI para OBJ-001 v1.2
 
 Conservar el reductor de diálogo. Cargar knowledge/OBJ-001.rubrica.json junto al JSON de conversación desde la misma revisión. Verificar que sha256 del complemento coincide con el hash de la conversación en el índice y los bytes recibidos. Comprobar id y version. Ante divergencia, detener la calificación y pedir revisión. En el laboratorio se integran los datos al compilar. Solo se habilita en el piloto.
 
@@ -62,3 +62,5 @@ niveles sigue el orden de pesos. Cada evidencia observable aporta 0, 0.5 o 1 por
 Los cuatro ejes editoriales de 0 a 100 empiezan en inicio[profile]. Se aplican los delta con saturación en cada paso. records guarda frase, consecuencia, rectificación, alerta reparada, evidencia y respuesta de ensayo. critical enumera faltas vigentes. practice prioriza una falta abierta y luego la primera intervención más débil. open recuerda los límites generales. El historial de nodos retiene los puntos específicos pendientes. La memoria usa ramificaciones escritas para el modo de tres puertas. No hay clasificación automática de lenguaje libre. Los estados no son medidas psicológicas.
 
 Al revisar la rúbrica editar sus referencias por ID. Recalcular la huella únicamente tras revisar el cambio de texto con el nuevo contenido. Ejecutar tools/build.py y todas las pruebas. El archivo complementario también es necesario para trasladar la evaluación completa fuera del laboratorio.
+
+En 1.2, report.retry es una cadena o null. Presentar report.label sin recalcularlo a partir de score. Un error crítico pendiente tiene prioridad sobre el reensayo de cierre y este sobre la banda numérica. Usar practice para mostrar la intervención que requiere trabajo. Si hay error crítico y reensayo, open puede describir la duda final además del error anterior. Mantener partidas de versiones anteriores con su propia rúbrica.

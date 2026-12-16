@@ -4,7 +4,7 @@ Fuente central de conversaciones, conocimiento y evaluación de Imperium. La edi
 
 ## Módulo 02 · Manejo de objeciones · prioridad formativa
 
-El [Manual Maestro SAI v1.0](docs/Manual_Maestro_SAI_v1.0.md) es el documento rector. Consultar [instrucciones y discrepancias](docs/EDICION-SAI.md). Los términos oficiales vigentes prevalecen en hechos y condiciones. El piloto de Laura v1.1 sigue en revisión. Usar su [rúbrica de ocho dimensiones](knowledge/OBJ-001.rubrica.json) con [evaluateSAI](integration/evaluate-sai.mjs) al final. Los puntos por puerta siguen disponibles para compatibilidad.
+El [Manual Maestro SAI v1.0](docs/Manual_Maestro_SAI_v1.0.md) es el documento rector. Consultar [instrucciones y discrepancias](docs/EDICION-SAI.md). Los términos oficiales vigentes prevalecen en hechos y condiciones. El piloto de Laura v1.2 sigue en revisión. Usar su [rúbrica de ocho dimensiones](knowledge/OBJ-001.rubrica.json) con [evaluateSAI](integration/evaluate-sai.mjs) al final. Los puntos por puerta siguen disponibles para compatibilidad.
 
 [OBJ-001 · ¿Esto es una pirámide?](conversations/drafts/OBJ-001.json) · [Guía del instructor](docs/OBJ-001.md). Selecciona el módulo 02 en el laboratorio o abre lab/Imperium-MetaEdu.html#OBJ-001. Uso en ensayo mediante python tools/consume.py OBJ-001 --preview. Elige una clave de variantes del archivo y respeta sus límites de decisiones.
 
@@ -28,7 +28,7 @@ El [Manual Maestro SAI v1.0](docs/Manual_Maestro_SAI_v1.0.md) es el documento re
 | [PR-002 · El reencuentro](conversations/drafts/PR-002.json) | 27 | 81 | 159 | 315 |
 | [PR-003 · Un nuevo contacto](conversations/drafts/PR-003.json) | 25 | 75 | 129 | 237 |
 | [PR-010 · Crear la oportunidad](conversations/drafts/PR-010.json) | 21 | 63 | 129 | 237 |
-| [OBJ-001 · ¿Esto es una pirámide?](conversations/drafts/OBJ-001.json) | 70 | 210 | 752 | 1830 |
+| [OBJ-001 · ¿Esto es una pirámide?](conversations/drafts/OBJ-001.json) | 86 | 258 | 2004 | 2004 |
 | [OBJ-002 · Siempre ganan los que entran primero](conversations/drafts/OBJ-002.json) | 20 | 60 | 351 | 647 |
 
 ## Procedimiento para Codex en Cinematic Studio
